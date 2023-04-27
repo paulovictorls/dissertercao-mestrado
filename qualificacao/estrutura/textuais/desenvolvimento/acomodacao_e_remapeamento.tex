@@ -1,0 +1,116 @@
+% METODOS NUMÉRICOS PARA ENGENHARIA ESTRUTURAL------------------------------------------------------------------
+
+\chapter{ACOMODAÇÃO E REMAPEAMENTO}
+\label{chap:acomodacao_e_remapeamento}
+
+Em simulações computacionais utilizando o MPM, a quantidade de elementos na malha e o número de partículas influenciam de maneira significativa o custo computacional. Para realizar algumas simulações dinâmicas, a exemplo das simulações de centrífuga, é necessário sair do estado acomodado do sistema, atingido após uma simulação de acomodação. Portanto, para realizar um experimento de centrífuga completa, é necessário passar por duas etapas, a de acomodação e a dinâmica. 
+
+Nas simulações preliminares, ainda não se sabe os parâmetros corretos a serem utilizados, portanto são feitas várias simulações para testar os parâmetros nas duas etapas da simulação (acomodação e dinâmica), chamado de estudo paramétrico. Devido ao fato das simulações necessitarem de uma boa discretização, o custo computacional dessa etapa dos estudos é alta, levando muito tempo para o pesquisador conseguir os resultados. Visando melhorar a eficiência dessa seção do estudo, foi proposta uma nova metodologia para a etapa de acomodação.
+
+O simulador utilizado pelo LCCV utiliza um \textit{solver} dinâmico para simular também a etapa de  acomodação, que é um problema quasi-estático. Levando em consideração que o problema de acomodação nos experimentos de centrífuga são, de certa forma, simples pois estão confinados em um recipiente de geometria retangular, o que viabiliza a aplicação de uma metodologia diferente, mais eficiente.
+
+Utilizando particularidades já inerentes ao MPM, como a interpolação entre propriedades das partículas e nós, propomos uma nova metodologia para realizar a etapa de acomodação do sistema. No novo fluxo de trabalho (Figura \ref{fig:remaping_flux}), a etapa de acomodação é realizada com uma discretização mais pobre, após a acomodação do sistema, as propriedades das partículas são interpoladas para os nós da malha, e posteriormente interpoladas para novas partículas, tornando a discretização do sistema muito mais rica do que a simulação prévia. A diferença de tempo para chegar no mesmo estado final entre a metodologia nova e a anterior é muito grande, em um teste de experimento de centrífuga, enquanto utilizando a metodologia antiga levou 90 horas, a proposta demora cerca de 30 minutos, 15 minutos para simular e os outros 15 minutos para a interpolação partícula-nó-partícula.
+
+Para definir qual método de interpolação seria utilizado, entre o convencional do MPM e a interpolação de mínimos quadrados fizemos um script onde são criadas uma quantidade $x$ de partículas e elas carregam uma propriedade qualquer, que depende de sua posição, essa propriedade é interpolada para os nós e posteriormente são criadas uma quantidade $y$ de partículas, onde $y > x$, e as quantidades dos nós são interpoladas para as novas partículas. Como a propriedade das partículas depende unicamente de sua posição, podemos então verificar o erro dessa interpolação pois sabemos com precisão qual o valor que tal partícula deveria ter.
+
+Foram utilizadas 3 funções distintas para aplicação de propriedades das partículas e o erro médio das interpolações, foram:
+
+\begin{enumerate}
+    \item $f(x,y) = 1$
+        \begin{itemize}
+            \item MPM = $0 \%$;
+            \item Mínimos Quadrados = $0 \%$.
+        \end{itemize}
+    \item $f(x,y) = y$;
+        \begin{itemize}
+            \item MPM = $44.91 \%$;
+            \item Mínimos Quadrados = $0 \%$.
+        \end{itemize}
+    \item $f(x,y) = ax^2 + bxy + cy^2 + dx + ey + f$
+        \begin{itemize}
+            \item MPM = $22.68 \%$;
+            \item Mínimos Quadrados = $1.48 \%$.
+        \end{itemize}
+\end{enumerate}
+
+Os termos $a, b, c, d, e \; \text{e} \; f$ foram gerados aleatoriamente com a semente $3$ no MATLAB. Acreditamos que os erros das interpolações utilizando o método clássico do MPM ocorreram próximos aos limites dos elementos na malha, o que era esperado. Diante do fato de que o método dos mínimos quadrados se mostrou mais preciso, foi ele o escolhido para a realização dos estudos.
+
+\begin{figure}[H]
+	\centering
+	\caption{Fluxograma da metodologia proposta com a acomodação de uma simulação menos discretizada e interpolação para uma simulação com melhor discretização.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_flux.eps}
+	\fonte{Autor}
+	\label{fig:remaping_flux}
+\end{figure}
+
+Entretanto como essa foi uma metodologia nova e não se encontrou referência na literatura, é necessário tomar cuidado e validar essa estratégia. Foram feitas validações distintas, são elas:
+
+\begin{itemize}
+\item Validação 1: comparação de estado acomodado com discretização inicial pior e interpola-se o resultado para a mesma simulação. Posteriormente é feita a comparação da simulação dinâmica entre os modelos;
+\item Validação 2: comparação do estado estático entre um sistema acomodado com a metodologia antiga, sem interpolação para novas partículas, e a nova, com interpolação para novas partículas. Posteriormente é feita a comparação da simulação dinâmica entre os modelos.
+\end{itemize}
+
+Nas validações serão utilizados 2 tipos de discretização, um com 4 e outro com 16 partículas por elemento, essas discretizações serão referidas apenas por D1 e D2, respectivamente.
+
+\section{Validação 1}
+
+Para nossa validação, o primeiro passo necessário é validar que a interpolação utilizada está correta. Para a validação foi realizada uma simulação de acomodação com a discretização D1, após equilíbrio do sistema, aplicamos a metodologia de interpolação proposta, entretanto os dados das partículas acomodadas são interpolados para as mesmas partículas já simuladas (Figura \ref{fig:remaping_flux_validation}), ou seja, da nova metodologia foi utilizada apenas a seção da interpolação.
+
+\begin{figure}[H]
+	\centering
+	\caption{Fluxograma da metodologia proposta utilizada para validação da interpolação com a acomodação de uma simulação menos discretizada e interpolação para o mesmo \textit{set} de partículas.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_flux_validation.eps}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation}
+\end{figure}
+
+Comparando o arquivo de saída do \textit{script} com a saída original da simulação vemos que os resultados são muito semelhantes, validando essa etapa. O próximo passo é realizar uma comparação da simulação dinâmica entre esses dois modelos. Foi então dado inínio a simulação dinâmica, após a finalização foi feita análise comparativa e ficou constatado que as simulações são praticamente iguais, portanto, a interpolação da metodologia proposta está validada.
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação do estado acomodado das partículas para demonstrar a eficácia da interpolação da nova metodologia proposta.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_validation_1_static.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_1_static}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação da simulação dinâmica do problema, evidenciando a grande semelhança entre ambas as simulações.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_validation_1_dinamic.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_1_dinamic}
+\end{figure}
+
+
+\section{Validação 2}
+
+Para a nossa segunda valicação utilizaremos a nova metodologia interpolando os dados das partículas entre discretizações distintas, ou seja, dada uma simulação em equilíbrio com discretização D1, os dados das partícula são interpolados para uma nova simulação com discretização D2.
+
+Ao comparar os resultados no estado acomodado, percebemos uma diferença entre as cores que indicam o estado de tensão das partículas. Foi dado início a simulação dinâmica de ambos os modelos e os resultados comparados posteriormente. Na etapa dinâmica, ambos os modelos seguem um comportamento muito semelhante, o modelo de partículas interpoladas tem uma continuidade visual maior, menos espaços vazios, por conta de ter uma maior quantidade de partículas. Apesar da diferença visual, ambas as simulações seguem com um comportamente muito semelhante.
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação do estado acomodado das partículas para demonstrar a eficácia da interpolação da nova metodologia proposta.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/remaping_validation_2_static.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_2_static}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação da simulação dinâmica do problema, evidenciando a grande semelhança entre ambas as simulações.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/remaping_validation_2_dinamic.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_2_dinamic}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação da simulação dinâmica do problema, evidenciando a grande semelhança entre ambas as simulações.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/remaping_validation_2_dinamic_water.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_2_dinamic}
+\end{figure}
+
+Diante do exposto nas validações 1 e 2, a nova metodologia se mostrou capaz de superar o problema do custo computacional para realização de um estudo paramétrico correto e sem perda significativa de qualidade. De agora em diante o fluxo de trabalho adotará esse método de acomodação do sistema antes da simulação dinâmica.

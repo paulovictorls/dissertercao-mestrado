@@ -1,0 +1,551 @@
+% METODOS NUMÉRICOS PARA ENGENHARIA ESTRUTURAL------------------------------------------------------------------
+
+\chapter{MÉTODO DOS PONTOS MATERIAIS - MPM}
+\label{chap:mpm}
+
+A seção a seguir tem como referência o livro \textit{The Material Point Method: A Continuum-Based Particle Method for Extreme Loading Cases} de \citeonline{zhang2016material}.
+
+Na década de 1990, Zen Chen em seu PhD e seu orientador Buck Schreyer, precisavam simular um \textit{pin-hole} utilizando o FEM. Deborah Sulsky apresentou avanços utilizando PIC em processos de dinâmica dos fluidos. Devido a similaridades na simulação de fluido e na penetração em um solido, juntou-se um grupo de estudos com os três que culminou na criação do MPM em \citeonline{sulsky1994particle}. 
+
+O MPM é uma extensão do FLIP de dinâmica dos fluidos para dinâmica dos sólidos, entretanto com duas diferenças principais. As relações constitutivas são resolvidas nas partículas, não nos nós da malha. O MPM utiliza um equacionamento de forma fraca consistente com o FEM, possibilitando uma combinação orgânica entre os métodos.
+
+O Método dos Pontos Materiais é um método de partículas inteiramente Lagrangeano, utilizando vantagens de métodos Eulereanos e Lagrangeanos. O MPM elimina as principais perdas de energia causados em métodos Eulereanos, já em comparação a métodos Lagrangeanos convencionais, evita a possibilidade de distorções de malha e enrolamento entre elementos que inviabilizam simulações de grandes deslocamentos.
+
+
+\section{Resolução da conservação de momento}
+
+Assim como em diversos métodos numéricos, a exemplo do FEM, para solucionar algumas equações, precisamos transformar as mesmas da sua \textit{forma forte} para a sua \textit{forma fraca}. Como dito previamente, o MPM trata de maneira natural da equação de conservação de massa e de energia.
+
+A obtenção da \textit{forma fraca} da equação de conservação de momento linear se dá pela multiplicação da \textit{forma forte} (Equação \ref{eq:forma_forte}) por uma função teste $\delta \omega_i$ e integrando no domínio $\Omega$, portanto:
+
+\begin{equation}
+	\int_\Omega \delta \omega_i \rho \frac{\partial}{\partial t} v_i \; d\Omega = \int_\Omega \delta \omega_i \frac{\partial}{\partial t} \sigma_{ij} \; d\Omega + \int_\Omega \delta \omega_i \rho g_i \; d\Omega.
+	\label{eq:fraca_1}
+\end{equation}
+
+Simplificando o primeiro termo do lado direito através da regra da cadeia, temos:
+
+\begin{equation}
+	\int_\Omega \delta \omega_i \frac{\partial}{\partial t} \sigma_{ij} \; d\Omega = \int_\Omega \frac{\partial}{\partial x_j} (\delta \omega_i \sigma_{ij}) \; d\Omega - \int_\Omega \frac{\partial \delta \omega_i}{\partial x_j} \sigma_{ij} \; d\Omega. 
+\end{equation}
+
+Reescrevendo o segundo termo do lado direito da Equação \ref{eq:fraca_1} através do Teorema de Gauss, temos:
+
+\begin{equation}
+	\int_\Omega \delta \omega_i \rho g_i \; d\Omega = \int_{\partial\Omega} \delta \omega_i n_j \sigma_{ij} \; dS - \int_\Omega \frac{\partial \delta \omega_i}{\partial x_j} \sigma_{ij} \; d\Omega,
+\end{equation}
+
+\noindent onde $dS$ significa que a integral é feita sobre uma área, no caso, no domínio $\partial \Omega$. Sabendo que $\delta \omega_i = 0$ em $\partial \Omega_u$, a integral só é diferente de zero em $\partial \Omega_t$, logo, a Equação \ref{eq:fraca_1} toma, por fim, a \textit{forma fraca} da equação de conservação de momento em meios contínuos:
+
+\begin{equation}
+	\int_\Omega \delta \omega_i \rho \frac{\partial}{\partial t} v_i \; d\Omega = \int_{\partial \Omega_t} \delta \omega_i \tau_i dS + \int_\Omega \delta \omega_i \rho g_i d\Omega - \int_\Omega \frac{\partial (\delta \omega_i)}{\partial x_j} \sigma_{ij} d\Omega.
+	\label{eq:forma_fraca_momento}
+\end{equation}
+
+Utilizando a descrição Lagrangeana de um contínuo, o material é dividido em elementos de massa fixa. No MPM, a densidade pode ser definida como a soma das massas das partículas:
+
+\begin{equation}
+	\rho(X,t) = \sum_{p=1}^{n_p} m_p \delta (X_n-X_p(t)),
+\end{equation}
+
+\noindent onde $\delta$ é o delta de Dirac, $X_n$ é a posição do nó $n$ e $X_p(t)$ é a posição da partícula $p$ no instante de tempo $t$. Aplicando essa formulação da densidade na Equação \ref{eq:forma_fraca_momento}, temos:
+
+\begin{equation}
+	\begin{split}
+		\sum_{l=1}^{n_n} M_{el}(X_p) \frac{\partial}{\partial t} \hat{v}_l(t) = \sum_{e=1}^{n_n} \int_{\partial\Omega_t} N_e(X_n) \tau (X_n,t) dS + \sum_{p=1}^{n_p} m_p N_e (X_p) \vec{g} (X_p,t) \\
+		- \sum_{p=1}^{n_n} m_p \sigma_p^{n_p} m_p \sigma_p^s(t) \cdot \nabla N_e (X_p).
+	\end{split}
+\end{equation}
+
+Introduzindo os seguintes termos, poderemos simplificar a Equação acima fazendo uma manipulação pelos seguintes termos:
+
+\begin{equation}
+	\begin{split}
+	\hat{\tau}_e(t) = \int_{\partial\Omega_t} N_e(X_n)\tau(X_n,t) d\Omega;
+	\\
+	\vec{b}_e(t) = \sum_{p=1}^{n_n} m_p \vec{g}(X_p,t) N_e(X_p);
+	\\
+	\hat{a}_e(t) = \frac{\partial}{\partial t}\hat{v}_e (t);
+	\end{split}
+	\label{eq:forma_fraca_2}
+\end{equation}
+
+\begin{equation}
+	\vec{f}_e^{int} = -\sum_{p=1}^{n_p} m_p \sigma_p^s(t) \cdot \nabla N_e (X_p);
+\end{equation}
+
+\begin{equation}
+	\vec{f}_e^{ext} = \vec{b}_e(t) + \vec{\tau}_e (t),
+\end{equation}
+
+\noindent onde $\vec{f}^{int}$ e $\vec{f}^{ext}$ são o vetor de forças internas e externas, respectivamente. Substituindo os termos acima na Equação \ref{eq:forma_fraca_2}, temos:
+
+\begin{equation}
+	\sum_{l=1}^{n_n} M_{el}\hat{a}_l = \vec{f}_e^{int} + \vec{f}_e^{ext},
+\end{equation}
+
+\noindent chamada também de forma fraca simplificada das equações de movimento, uma EDO de difícil solução e dependente do tempo, portanto, uma maneira de solucionar essa equação é através da integração temporal.
+
+\section{Integração temporal}
+
+Uma técnica comum para solucionar equações diferenciais em um intervalo de tempo no contexto de métodos numéricos é a utilização de passos de tempo. Entretanto, para uma solução robusta, o passo de tempo tem um valor máximo, chamado de passo de tempo crítico ($\Delta t_c$), definido por:
+
+\begin{equation}
+	\Delta t_c = \frac{\Delta x}{c},
+\end{equation}
+
+\noindent onde $\Delta x$ é uma dimensão do elemento de malha e $c$ é a velocidade do som, definido pela raiz do módulo de elasticidade, dividida pela densidade do material ($c = \frac{\sqrt{E}}{\rho}$).
+
+No MPM, um elemento é uma porção fechada da malha de fundo, ou seja, a malha é composta de elementos. As arestas dos elementos são chamadas de nós. Em um elemento qualquer, com 4 nós, imagine que todas as partículas se concentrem próximo a apenas um nó, isso levaria a inconsistências devido a discrepância da massa nodal entre os nós do próprio elemento. Quando calculada a aceleração nodal nesses pontos, o nó onde a massa é muito maior teria, consequentemente, uma aceleração muito maior do que os outos. Para evitar esse problema, o mapeamento utiliza os momentos nodais, não as massas nodais, evitando divisões por números muito próximos a zero. 
+
+No MPM, toda a propriedade do material está nas partículas. Essas propriedades são interpoladas para os nós dos elementos para a solução das equações necessárias. Após a solução dessas equações, a aceleração e a velocidade nodal é mapeada novamente para as partículas, atualizando as velocidades e posições dos pontos materiais.
+
+A tensão de uma partícula pode ser atualizada com o uso de uma equação constitutiva, através da deformação da mesma. Na integração temporal explícita do MPM, podem ser utilizados 3 diferentes estratégias, o USF (\textit{Updated Stress First}), o USL (\textit{Updated Stress Last}) e o MUSL (\textit{Modified Updated Stress Last}). O código utilizado para realização desse trabalho fez uso do USL, portanto esse será o método a ser discutido com mais aprofundamento.
+
+Imaginemos um problema em uma dimensão (Figura \ref{fig:1d_Ne}), como no MPM as propriedades do material são alocadas nas partículas e a resolução da equação de conservação do momento é feita nos nós, é necessário a interpolação desses dados para os nós. A interpolação no MPM é realizada através das funções de forma ($N_e$), onde:
+
+\begin{figure}[H]
+	\centering
+	\caption{Representação de um problema genérico em 1 dimensão, onde a partículas está representada em vermelho.}
+	\includegraphics[width=0.4\textwidth]{dados/figuras/1d_Ne.eps}
+	\fonte{Autor}
+	\label{fig:1d_Ne}
+\end{figure}
+
+\begin{equation}
+	N_e(x) = \left \{   \begin{matrix}
+	0 & |x-x_e| \geq L, \\
+	1+(x-x_e)/L & -L < x - x_e \leq 0, \\
+	1-(x-x_e)/L & 0 < x - x_e < L.
+	\end{matrix}\right.,
+\end{equation}
+
+\noindent onde, $x$ é a posição da partícula, $x_e$ é a posição do nó e $L$ é a dimensão do elemento. No MPM, o mapeamento das massas e momentos nodais é dado por:
+
+\begin{equation}
+	M_e^i = \sum_p^{n_p} m_p N_e (X^i_p);
+\end{equation}
+
+\begin{equation}
+	(M \vec{v})_e^i = \sum_p^{n_p} (mv)^i_p N_e (X^i_p),
+\end{equation}
+
+\noindent onde $M_e^i$ é a massa no nó $e$ no instante de tempo $t_i$, $(M \vec{v})_e^i$ e $(mv)^i_p$ são o momento do nó $e$ e da partícula $p$ em $t_i$. A velocidade nodal é definida por:
+
+\begin{equation}
+	\vec{v}_e^i = \frac{(M \vec{v})_e^i}{M_e^i}
+\end{equation}
+
+Após o cálculo das forças internas e externas, as acelerações nodeais ($\vec{a}_e^i$) e as velocidades das partículas no tempo $t_i$ são dadas por:
+
+\begin{equation}
+	\vec{a}_e^i = \frac{1}{M_e} (\vec{f}_e^{int} + \vec{f}_e^{ext});
+\end{equation}
+
+\begin{equation}
+	\vec{v}_p^{i+1} = \vec{v}_p^i + \sum_e^{N_n} \frac{\vec{a}_e^i}{M_e} N_e (X_p^i) dt,
+\end{equation}
+
+\noindent onde $N_n$ é o número total de nós. As posições das partículas são então atualizadas utilizando o momento nodal, que nada mais é do que a multiplicação entre a massa ($M$) e o vetor de velocidades nodais ($\vec{v}$). O momento nodal é mapeado dos nós para as partículas, então a nova posição das partículas é dada através da Equação:
+
+\begin{equation}
+	X_p^{i+1} = X_p^i + \sum_e^{N_n} \frac{(M\vec{v})_e^{i+1}}{M_e^i} N_e(X_p^i).
+\end{equation}
+
+No USL, o algoritmo de integração utiliza as tensões no início do passo de tempo para calcular as forças nodais. Após o cálculo do momento nodal, a tensão é incrementada ao final do passo. O detalhamento do USL pode ser visto abaixo e acompanhado na Figura \ref{fig:integration_scheme}.
+
+\begin{enumerate}
+	\item Mapeamento das propriedades das partículas para os nós:
+	\begin{enumerate}[label=(\alph*)]
+		\item Cálculo das massas nodais;
+		\item Cálculo das velocidades nodais;
+		\item Cálculo das forças nodais;
+		\item Cálculo das acelerações nodais;
+	\end{enumerate}	
+	\item Mapeamento das propriedades dos nós para as partículas:
+	\begin{enumerate}[label=(\alph*)]
+		\item Atualização das velocidades das partículas;
+		\item Atualização das posições das partículas;
+		\item Atualização das tensões das partículas:
+		\begin{itemize}
+			\item Atualização das velocidades nodais;
+			\item Cálculo do tensor gradiente de deformação;
+			\item Atualização do tensor gradiente de deformação;
+			\item Atualização dos volumes das partículas;
+			\item Atualização das tensões das partículas.
+		\end{itemize}
+	\end{enumerate}	
+	\item Caso não tenha sido atingido o tempo final de simulação, voltar ao passo 1.
+\end{enumerate}
+
+\begin{figure}[H]
+	\centering
+	\caption{Esquema dos passos de integração temporal em uma simulação do MPM. A -  interpolação dos dados das partículas para os nós do elemento em que está inserida. B - cálculo das interações nodais. C - interpolação dos dados dos nós para as partículas e reestruturação da malha. D - exemplo de um passo de tempo total para 4 elementos em uma malha, mostrando que as partículas se movem, já a malha se mantém intacta entre os passos de tempo.}
+	\includegraphics[width=0.8\textwidth]{dados/figuras/integration_scheme.eps}
+	\fonte{Autor}
+	\label{fig:integration_scheme}
+\end{figure}
+
+%Esquema dos passos de integração temporal em uma simulação do MPM.(a) interpolação dos dados das partículas para os nós do elemento em que está inserida. (b) cálculo das interações nodais. (c) interpolação dos dados dos nós para as partículas. (d) reestruturação da malha de fundo para uma nova iteração do MPM.
+
+O tensor gradiente de velocidades é dado por:
+
+\begin{equation}
+	\vec{L}_p^{i+1} = \sum_e^{N_n} \nabla N_e (X_p^i) \vec{v}_e^{i+1}.
+\end{equation}
+
+O gradiente de deformação é dado por:
+
+\begin{equation}
+	\begin{split}
+		\frac{\vec{F}_p^{i+1} - \vec{F}_p^i}{\Delta t} = \vec{L}_p^{i+1} \vec{F}_p^i \;\; \Rightarrow \\
+		\vec{F}_p^{i+1} = (\vec{I} + \vec{L}_p^{i+1} \Delta t) \vec{F}_p^i,
+	\end{split}
+\end{equation}
+
+\noindent onde $\vec{I}$ é a matriz Identidade. O cálculo do volume das partículas é dado por:
+
+\begin{equation}
+	\Omega_p^{i+1} = |\vec{F}_p^{i+1}| \Omega_p^0,
+\end{equation}
+
+\noindent onde $|\vec{F}|$ é o determinante de $\vec{F}$ e $\Omega_p^0$ é o volume inicial de uma partícula $p$. O incremento da deformação é dado por:
+
+\begin{equation}
+	\Delta \varepsilon_p^i = \vec{L}^{i+1} \Delta t,
+\end{equation}
+
+\noindent e a tensão da partícula no instante de tempo $i+1$ é dada por:
+
+\begin{equation}
+	\sigma_p^{i+1} = \sigma_p^i + \Delta \sigma_p^i. 
+\end{equation}
+
+O fluxograma abaixo (Figura \ref{fig:integration_flowchart}) retrata esquematicamente os outros métodos de integração temporal explícita que podem ser utilizados no MPM.
+
+\begin{figure}[H]
+	\centering
+	\caption{Fluxograma demonstrando os diferentes métodos de integração temporal explícitos que podem ser utilizados em simulações com MPM.}
+	\includegraphics[width=0.6\textwidth]{dados/figuras/integration_flowchart.eps}
+	\fonte{Adaptado de \citeonline{zhang2016material}}
+	\label{fig:integration_flowchart}
+\end{figure}
+
+\section{GIMP - \textit{Generalized Interpolation Material Point Method}}
+
+Antes de falarmos sobre o GIMP, desenvolvido por \citeonline{bardenhagen2004generalized}, é necessário discorrer sobre o que ele se prepõe a solucionar que é o ruído de passagem de elemento (\textit{cell crossing noise}).
+
+\subsection{ruído de passagem de elemento}
+
+O MPM utiliza uma discretização de partículas para representação do domínio e funções de forma lineares para uma melhor eficiência, entretanto a linearidade dessas funções de forma causa descontinuidades, fazendo com que as partículas muito próximas às bordas do elemento não tenha uma aplicação correta nas funções de forma, causando um erro no equacionamento. Para uma melhor demonstração, tomemos um elelemento linear de dimensão $h_x$ com funções de forma lineares definidas por:
+
+\begin{equation}
+	N_i(x) = \left\{\begin{matrix}
+1-\frac{|x-x_i|}{h_x} && ,\text{se} \;\; \frac{|x-x_i|}{h_x} \leq 1\\ 
+0 && ,\text{se} \;\; \frac{|x-x_i|}{h_x} >  1
+\end{matrix}\right. 
+	\label{eq:func_forma}
+\end{equation}
+
+Podemos ver na Figura \ref{fig:graph_N} o formato de tenda na região do eixo das ordenadas, o que implica em uma descontinuidade da derivada nesse ponto mais acima.
+
+\begin{figure}[H]
+	\centering
+	\caption{Gráfico da função de forma em uma dimensão.}
+	\includegraphics[width=0.4\textwidth]{dados/figuras/graph_N(x).png}
+	\fonte{Autor}
+	\label{fig:graph_N}
+\end{figure}
+
+Derivando a Função de forma $N_1(x)$, temos:
+
+\begin{equation}
+\frac{d}{dx} N_i(x) = \left\{\begin{matrix}
+\frac{x-x_i}{h_x} && ,\text{se} \;\; \frac{|x-x_i|}{h_x} \leq 1\\ 
+0 && ,\text{se} \;\; \frac{|x-x_i|}{h_x} >  1
+\end{matrix}\right.
+\label{eq:dfunc_forma}
+\end{equation}
+
+Tomando $x_i = 0$ e $h_x = 1$, temos que o gráfico da derivada da função de forma (Figura \ref{fig:graph_dN}) possui uma grande descontinuidade no eixo $y$, onde $x = x_i$.
+
+\begin{figure}[H]
+	\centering
+	\caption{Gráfico da derivada da função de forma em uma dimensão.}
+	\includegraphics[width=0.4\textwidth]{dados/figuras/graph_dN(x).png}
+	\fonte{Autor}
+	\label{fig:graph_dN}
+\end{figure}
+
+Descrita a origem desse erro, agora imaginemos uma partícula $p$ qualquer localizada no elemento 1 no instante de tempo $t_n$ e no instante de tempo $t_{n+\Delta t}$ essa partícula está agora no elemento 2, em ambos os casos a condição $\frac{|x-x_i|}{h_x} \leq 1$ é satisfeita. Considerando que as tensões e volume da partícula podem ser desprezados entre $t$ e $t_{n+\Delta t}$. Sabendo então que a força interna nodal causada por essa partícula é proporcional ao gradiente da função de forma temos o problema localizado. Nesse intervalo de tempo a força interna muda de sinal, descontinuamente por conta da descontinuidade de $\frac{d}{dx} N_i(x)$. 
+
+O ruído de passagem de elemento se torna mais evidente quando temos um problema onde a mesma partícula fica permeando essa região de borda do elemento, como em simulações quase estáticas, acumulando e propagando esse erro.
+
+\subsection{GIMP}
+
+O GIMP é uma generalização do MPM, alterando algumas equações podendo remover o ruído de passagem de elemento. A implementação do GIMP ao MPM faz com que ele possa ser visto como uma aplicação do Método de Petrov-Halerkin na forma variacional da conservação de momento em meios contínuos CITAÇÃO. Essa junção dá uma grande robustez ao MPM, tornando possível uma comparação justa com outros métodos matemáticos já muito utilizados como o FEM. O uso do GIMP possibilita também que os volumes das partículas seja rastreado durante a simulação.
+
+A diferença entre o GIMP e o MPM convencional é a representação do domínio do contínuo, uma vez que as equações de construção do método tem a mesma origem. O GIMP utiliza uma função característica para definir a interpolação dos dados da partícula para os nós, removendo então os ruídos e inconsistências do MPM clássico. 
+
+A função característica ($\chi_p(\vec{X})$) possui a propriedade de partição de unidade. Essa função define o volume ocupado por uma partícula, na configuração inicial, temos:
+
+\begin{equation}
+ \sum_p \chi_p(\vec{X}) = 1.
+\end{equation}
+
+O valor corrente de volume dessa mesma partícula é dado por:
+
+\begin{equation}
+	V_p = \int_{\Omega_p \cap \Omega} \chi_p (\vec{X}) dV,
+\end{equation}
+
+\noindent onde $\Omega$ é o domínio do contínuo e $\Omega_p$ é o domínio da partícula. A massa ($m$) e o momento de uma partícula ($\vec{p}_p$), é dado por:
+
+\begin{equation}
+	\begin{split}
+		m_p = \int_\Omega \rho(\vec{X}) \chi_p(\vec{X}) dX; \\
+		\vec{p}_p = \int_\Omega \rho(\vec{X}) \vec{v}(\vec{X}) \chi_p(\vec{X}) dX,
+	\end{split}
+\label{eq:mp_pp}
+\end{equation} 
+
+\noindent onde $\rho(X)$ é a densidade inicial do corpo contínuo sendo discretizado e $\vec{v}(X)$ é a velocidade incial. Utilizando as Equações \ref{eq:mp_pp}, a massa e o momento das partículas na região limite do elemento da malha são inferiores às das pastículas mais próximas do centro do elemento, podendo causar inconsistências nos cálculos, portanto as Equações \ref{eq:mp_pp} serão redefinidas por:
+
+\begin{equation}
+	\begin{split}
+		\rho_p = \frac{m_p}{V_p}; \\
+		\vec{v}_p = \frac{\vec{p}_p}{m_p}.
+	\end{split}
+\end{equation}
+
+As tensões e deformações da partícula também podem ser iniciadas com o uso da função característica, como mostra a Equação abaixo:
+
+\begin{equation}
+	\begin{split}
+		\sigma_p = \int_\Omega \sigma (\vec{X})\frac{\chi(\vec{X})}{V_p} dX; \\
+		\varepsilon_p = \int_\Omega \varepsilon (\vec{X})\frac{\chi(\vec{X})}{V_p} dX
+	\end{split}
+\end{equation}
+
+Com a utilização da função característica, qualquer propriedade do material no contínuo ($f(x)$) pode ser representada pelos valores das partículas através da Equação abaixo:
+
+\begin{equation}
+ f(x) = \sum_p f_p \chi_p (\vec{X}).
+ \label{eq:fp_sum}
+\end{equation}
+
+O GIMP e o MPM convencional, como dito anteriormente, utilizam do mesmo princípio para seu equacionamento. Para resolver a formulação fraca utilizando o GIMP, precisamos substituir a \ref{eq:fp_sum} no equacionamento do MPM convencional, o que nos leva a:
+
+\begin{equation}
+	\hat{M}_e \vec{a}_e = \vec{f}_e^{int} + \vec{f}_e^{ext},
+	\label{eq:mpm_ma}
+\end{equation}
+
+\noindent onde a força externa é igual a utilizada convencionalmente, entretanto temos que:
+
+\begin{equation}
+	\begin{split}
+		\hat{M}_e = \sum_p m_p \bar{N}_{ep}; \\ 
+		\vec{f}_e^{int} = -\sum_p V_p \sigma_p \cdot \nabla \bar{N}_{ep},
+	\end{split}
+\end{equation}
+
+\noindent onde $\bar{N}_{ep}$ é a função peso e $\nabla \bar{N}_{ep}$ é a função peso gradiente, sendo definidas por:
+
+\begin{equation}
+	\bar{N}_{ep} = \frac{1}{V_p} \int_{\Omega_p \cap \Omega} \chi_p (\vec{X}) N_e(\vec{X}) d\Omega
+	\label{eq:peso}
+\end{equation}
+
+\begin{equation}
+	\nabla \bar{N}_{ep} = \frac{1}{V_p} \int_{\Omega_p \cap \Omega} \chi_p (\vec{X}) \nabla N_e(\vec{X}) d\Omega
+	\label{eq:nabla_peso}
+\end{equation}
+
+\citeonline{zhang2016material} nos dá que:
+
+\begin{equation}
+	\sum_e \bar{N}_{ep} = 1,
+\end{equation}
+
+\noindent ou seja, a função peso é uma partição de unidade. Para demonstrar essa particularidade podemos fazer um somatório de todas as funções peso de um elemento por determinada partícula, temos que:
+
+\begin{equation}
+	\sum_e \bar{N}_{ep} = \sum_e \left[ \frac{1}{V_p} \int_{\Omega_p \cap \Omega} \chi_p (\vec{X}) N_e(\vec{X}) d\Omega \right],
+\end{equation}
+
+\noindent como a função de forma é uma partição de unidade, assim como a função característica, temos:
+
+\begin{equation}
+	\begin{split}
+		\sum_e \bar{N}_{ep} = \frac{1}{V_p} \int_{\Omega_p \cap \Omega} \chi_p (\vec{X}) \left[ \sum_e N_e(\vec{X})  \right] d\Omega \;\; \Rightarrow \\
+		\sum_e \bar{N}_{ep} = \frac{1}{V_p} \int_{\Omega_p \cap \Omega} \chi_p (\vec{X}) d \Omega \;\; \Rightarrow \\
+		\sum_e \bar{N}_{ep} = 1
+	\end{split}		
+\end{equation}
+
+A diferença entre o GIMP e o MPM convencional na etapa de mapeamento está no fato de que o GIMP utiliza funções peso para determinar o quanto uma partícula dentro do elemento contribui para tal nó. A massa e o momento no elemento é dado por:
+
+\begin{equation}
+	m_e = \sum_p m_p \bar{N}_{ep};
+\end{equation}
+
+\begin{equation}
+	\vec{p}_e = \sum_p \vec{p}_p \bar{N}_{ep}.
+\end{equation}
+
+Assim como no MPM convencional, a velocidade nodal é definida pela divisão entre o momento e a massa nodal:
+
+\begin{equation}
+	\vec{v}_e = \frac{\vec{p}_e}{m_e}.
+\end{equation}
+
+Utilizando a Equação \ref{eq:mpm_ma} para definir as acelerações nodais, temos que as atualizações de velocidades e posição das partículas no tempo $t+1$ é dado por:
+
+\begin{equation}
+	\begin{split}
+		\vec{v}^{i+1}_p = \vec{v}^i_p + \sum_e^{N_n} \frac{\vec{a}_e^i}{M_e} \bar{N}_{ep};
+		\\
+		X^{i+1}_p = X^i_p + \sum^{N_n}_e \frac{(M \vec{v})^{i+1}_e}{M_e^i} \bar{N}_{ep}.
+	\end{split}
+\end{equation}
+
+O tensor gradiente de velocidade $L$ é utilizado para calcular as tensões e deformações de um ponto material. O gradiente de velocidade de uma partícula qualquer é dado por:
+
+\begin{equation}
+	L_p = \frac{1}{V_p} \int_{\Omega \cap \Omega_p} \chi_p(\vec{X}) L(\vec{X}) dX \; \Rightarrow \; L_p = \sum_e \nabla \bar{N}_{ep} \vec{v}_e.e
+\end{equation}
+
+
+\subsection{Função característica de degrau}
+
+A função característica mais simples a ser aplicada em uma dimensão é:
+
+\begin{equation}
+\chi_p(x) = \begin{cases}
+	1 & \text{se} \;\; x \in \Omega_p \\
+	0 & \text{se} \;\; x \notin \Omega_p	
+\end{cases}
+\end{equation}
+
+Reescrevendo a função característica em função de uma função degrau ($H(x)$), temos:
+
+\begin{equation}
+	\chi_p(x) = H(x-(x_p-l_p)) - H(x-(x_p+l_p));
+	\label{eq:func_carac}
+\end{equation}
+
+\noindent onde:
+
+\begin{equation}
+	H(x) = \begin{cases}
+		0 & \text{se} \;\; x<0 \\
+		1 & \text{se} \;\; x>1	
+	\end{cases},
+\end{equation}
+
+\noindent onde $2l_p$ é o tamanho atual da partícula. Aplicando a Equação \ref{eq:func_carac} nas Equações \ref{eq:peso} e \ref{eq:nabla_peso}, temos:
+
+\begin{equation}
+	\bar{N}_{ep} = \frac{1}{2 l_p} \int_{x_p-l_p}^{x_p+l_p} N_e(x) dx.
+	\label{eq:peso_2}
+\end{equation}
+
+\begin{equation}
+	\bar{\nabla N}_{ep} = \frac{1}{2 l_p} \int_{x_p-l_p}^{x_p+l_p} \nabla N_e(x) dx.
+	\label{eq:nabla_peso_2}
+\end{equation}
+
+Para determinar de maneira correta as funções peso e gradiente de peso no MPM, é necessário que se especifique os valores das funções de forma nodal em todas as condições possíveis. A função de forma $N-e$, em um problema de uma dimensão é dada por:
+
+\begin{equation}
+	N_e = \left\{\begin{matrix}
+		\frac{1+(x-x_e)}{L} & \text{se} \;\; -L < x - x_e \leq 0 \\
+		\frac{1-(x-x_e)}{L} & \text{se} \;\; 0 < x - x_e \leq L \\
+		0 & \text{se} \;\; \left | x - x_e \right | \geq L
+	\end{matrix}\right.
+	\label{eq:func_forma_nodal_1d}
+\end{equation}
+
+\noindent onde L é o tamanho de um elemento na malha. A função de forma em problemas bidimensionais é dada pela multiplicação da função de forma em cada uma das dimensões, ou seja:
+
+\begin{equation}
+	N_e(x,y) = N_e(\vec{X}) = N_{e1}(x) N_{e2}(y).
+\end{equation}
+
+Ao aplicarmos a Equação \ref{eq:func_forma_nodal_1d} nas Equações \ref{eq:peso_2} e \ref{eq:nabla_peso_2}, temos:
+
+\begin{equation}
+	\bar{N}_{ep} = \left\{\begin{matrix}
+		0		&		\text{se} \left | x_p-x_e \right | \geq -L-l_p \\
+		\frac{(L+l_p+(x_p-x_e))^2}{4 L l_p}		&		\text{se} -L-l_p < x_p - x_e \leq -L+l_p \\
+		1 + \frac{x_p-x_e}{L}		&		\text{se} -L+l_p < x_p-x_e \leq -l_p \\
+		1- \frac{(x_p-x_e)^2 + l_p^2}{2 L l_p}		&		\text{se} -l_p < x_p - x_e \leq l_p \\
+		1 - \frac{x_p-x_e}{L}		&		\text{se} l_p < x_p - x_e \leq L-l_p \\
+		\frac{(L+l_p-(x_p-x_e))^2}{4 L l_p}		&		\text{se} L-l_p < x_p - x_e \leq L+l_p
+	\end{matrix}\right.;
+	\label{eq:peso_3}
+\end{equation}
+
+\begin{equation}
+	\bar{N}_{ep} = \left\{\begin{matrix}
+		0		&		\text{se} \left | x_p-x_e \right | \geq -L-l_p \\
+		\frac{L+l_p+(x_p-x_e)}{2 L l_p}		&		\text{se} -L-l_p < x_p - x_e \leq -L+l_p \\
+		\frac{1}{L}		&		\text{se} -L+l_p < x_p-x_e \leq -l_p \\
+		- \frac{x_p-x_e}{L l_p}		&		\text{se} -l_p < x_p - x_e \leq l_p \\
+		- \frac{1}{L}		&		\text{se} l_p < x_p - x_e \leq L-l_p \\
+		\frac{L+l_p-(x_p-x_e)}{2 L l_p}		&		\text{se} L-l_p < x_p - x_e \leq L+l_p;					\end{matrix}\right..
+		\label{eq:nabla_peso_3}
+\end{equation}
+
+Quando plotamos as Equações \ref{eq:peso_3} e \ref{eq:nabla_peso_3} nas Figuras \ref{fig:graph_Ne} e \ref{fig:graph_dNe} podemos ver que a Função peso é contínua e derivável em toda a sua extensão, ao contrário da \ref{eq:func_forma} que possui 3 pontos onde não há derivada caracterizada (Figura \ref{fig:graph_N}). Em relação a derivada da função peso, podemos ver que não existem saltos de descontinuidade, corroborando com o que foi dito anteriormente, portanto a aplicação do GIMP na formulação original do MPM elimina o ruído de passagem de elemento.
+
+\begin{figure}[H]
+	\centering
+	\caption{Gráfico da função peso utilizada no GIMP.}
+	\includegraphics[width=0.4\textwidth]{dados/figuras/grafico_funcao_peso.png}
+	\fonte{Autor}
+	\label{fig:graph_Ne}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Gráfico da derivada da função peso utilizada no GIMP.}
+	\includegraphics[width=0.4\textwidth]{dados/figuras/grafico_derivada_funcao_peso.png}
+	\fonte{Autor}
+	\label{fig:graph_dNe}
+\end{figure}
+
+
+Outra característica importante de ser mencionada é que a partícula, mesmo fora do domínio do elemento, a partícula pode contribuir para os valores nodais ligados ao elemento em questão. Essa característica suaviza os valores de tensão e deformação dos pontos materiais.
+
+
+\section{Contato}
+
+No MPM, como as propriedades contidas nas partículas são interpoladas para os nós, o contato é tratado de maneira natural pelo método. Todas as partículas estão contidas em um campo de velocidades unicamente determinado, impossibilitando a interpenetração de partículas. Imaginando uma partícula, na posição $\vec{x}_c$ em um elemento, temos que a sua velocidade é descrita por:
+
+\begin{equation}
+	\vec{v}(\vec{x}_c) = \sum_e \vec{v}_e N_e(\vec{x}_c),
+\end{equation}
+
+\noindent o lado direito da equação é uma soma que resulta em um valor único, logo uma partícula possui apenas uma velocidade, inviabilizando a interpenetração entre pontos distintos. Um problema no tratamento natural do contato pelo MPM convencional é visto quando há a necessidade de uma definição do contato tangencial. Imagine que existem duas partículas em elementos vizinhos como mostra a Figura \ref{fig:tangential_particles}, e essas partículas possuem rugosidade, o contato entre elas diminuiria a velocidade tangencial relativa entre os corpos. Caso não tratado, o MPM convencional considera ambas as partículas de corpos diferentes como de um mesmo corpo. 
+
+\begin{figure}[H]
+	\centering
+	\caption{Representação de partículas de corpos diferentes sendo deslocadas em sentidos opostos.}
+	\includegraphics[width=0.25\textwidth]{dados/figuras/tangential_particles.eps}
+	\fonte{Autor}
+	\label{fig:tangential_particles}
+\end{figure}
+
+No código utilizado do MPM foram utilizadas duas soluções para o tratamento do contato tangencial, são elas: o atrito de Coulomb e a introdução de uma tensão cisalhante limite na superfície de contato. Foi utilizado o algoritmo de Bardenhagem \cite{bardenhagen2004generalized}. Com o uso deste algoritmo, torna-se possível o deslizamento e separação de diferentes corpos sem que haja interpenetração entre as partículas. 
+
+A idenficação do contato se dá pela criação de diversas malhas de fundo, uma para cada corpo e uma global com todos os corpos. Olhando a Figura \ref{fig:malhas_independentes_globais}, podemos ver a divisão das malhas. O contato ocorre quando, checada uma diferença entre a massa dos nós das malhas de corpo e a malha global, logo, o contato é aplicado nas partículas que influenciam as propriedades desse nó. Após a certificação de contato, é aplicada uma força para impedir a interpenetração entre os corpos demonstrados na Figura \ref{fig:malhas_independentes_globais}, assim como de um número $n$ de corpos em um outro exemplo qualquer.
+
+\begin{figure}[H]
+	\centering
+	\caption{Esquema de verificação de contato utilizado no algoritmo de Bardenhagem \cite{bardenhagen2004generalized}. O ponto verde representa o ponto de contato entre os dois corpos, azul e vermelho.}
+	\includegraphics[width=0.7\textwidth]{dados/figuras/malhas_independentes_globais.eps}
+	\fonte{Autor}
+	\label{fig:malhas_independentes_globais}
+\end{figure}
