@@ -1,0 +1,185 @@
+\chapter{EXPERIMENTOS DE CENTRÍFUGA}
+\label{chap:experimentos}
+
+Os deslizamentos submarinos podem acontecer a quilômetros de profundidade, transportando um volume imenso de solo. Outro fator importante é que os gatilhos para desencadeamento de escorregamentos podem acontecer em tempos variáveis, indo de minutos a centenas de anos. Diante do que foi dito, torna-se inviável o estudo em campo de escorregamentos submarinos, portanto é necessário um experimento controlado, realizado em laboratório onde possa ser possível relacionar o comportamento do solo em laboratório com o comportamento na natureza.
+
+De acordo com \citeonline{gue2012submarine}, existem estudos feitos em laboratório com gravidade de $1g$, sendo esses experimentos mais baratos e fáceis de fazer, entretanto deslizamentos submarinos podem chegar a quilômetros de extensão, onde um modelo reduzido em $1g$ não é capaz de fazer o solo chegar ao estado de tensão necessário. Portanto, experimentos de deslizamentos submarinos em $1g$ podem não representar o real comportamento do solo na natureza.
+
+A simulação de deslizamentos submarinos em gravidades maiores que representem melhor o comportamento real do solo é feito por meio de centrífugas. A premissa das centrífugas é aplicar, em um modelo de escala reduzido, um aumento da gravidade do sistema causado pelo esforço centrífugo da rotação do equipamento. A correlação entre o modelo reduzido e real é feito através das chamadas leis de escala que serão discutidas posteriormente. Na literatura, os esquemas reduzidos e reais são chamados de modelo e protótipo, respectivamente. Nessa seção o parâmetros do modelo serão referenciados pelo subscrito $m$, já os do protótipo pelo subscrito $p$.
+
+Em uma centrífuga, é possível aplicar $N$ vezes o valor da gravidade no sistema através da rotação do equipamento (Figura \ref{fig:centrifuge_initial}. Esse valor $N$ pode ser determinado através da aceleração centrífuga ($r \omega^2$):
+
+\begin{equation}
+	N g = r \omega^2.
+\end{equation}
+
+\begin{figure}[H]
+	\centering
+	\caption{Representação esquemática da influência exercida pela força centrífuga em uma centrífuga, assim como a relação do modelo com o protótipo nesse esquema de forças.}
+	\includegraphics[width=0.8\textwidth]{dados/figuras/centrifuge_initial.png}
+	\fonte{\citeonline{taylor1994geotechnical}}
+	\label{fig:centrifuge_initial}
+\end{figure}
+
+Atualmente, dois princípios básicos para a simulação de experimentos de centrífuga descritos por \citeonline{craig1988centrifuges} são: o aumento do peso próprio pela aceleração centrífuga é igual a redução em escala do modelo, e que a redução do tempo em modelo reduz a medida que a escala reduz. A seguir serão expostas as leis de escala utilizadas para modelagem centrífuga de deslizamento submarino. O trabalho utilizará as escalas propostas no trabalho de PhD de \citeonline{gue2012submarine}.
+
+\section{Leis de Escala}
+
+As leis de escala derivam da similaridade entre a tensão no modelo e no protótipo. \citeonline{fuglsang1988application} propõe três fundamentos básicos, são eles:
+
+\begin{itemize}
+\item Todas as influências significantes devem ser modeladas em similaridade;
+\item Todos os efeitos não modelado em similaridade devem ser provados por evidência experimental;
+\item Todo efeito desconhecido deve ser exposto ou provado insignificante por meio de testes.
+\end{itemize}
+
+De acordo com \citeonline{barker1988modelling}, as leis de escala para experimentos de centrífuga podem ser resumidos em:
+
+\begin{enumerate}
+\item Se dois corpos formados pelo mesmo material, geometrias similares onde um está escalado em relação ao outro por um fator $1/N$ e o corpo menor está em um abiente de gravidade $N$ vezes maior do que o corpo maior, então a tensão inicial em ambos os corpos é igual, dadas as mesmas condições de contorno; A prova pode ser feita por:
+
+\begin{equation}
+	\begin{split}
+		\sigma_{m} = \sigma_p \; \Rightarrow \\
+		\rho g_m h_m = \rho g_p h_p \; \Rightarrow \\
+		\rho N g_p h_m = \rho g_p h_p \; \Rightarrow \\
+		h_p = N h_m
+	\end{split}
+\end{equation}
+
+\item O incremento de tensão é uma função do incremento de deformação, ou seja, $\delta \sigma = f(\Delta \varepsilon)$, então o campo de deformações do modelo e do protótipo serão iguais. Portanto, podemos afirmar que: $\Delta x_{modelo} = \frac{1}{N} \Delta x_{prototipo}$, ou seja, o deslozamento no modelo é igual a $1/N$ vezes o deslocamento no protótipo;
+\item Se o excesso de poropressão se distribui de maneira similar entre o protótipo e o modelo, então o tempo de consolodiação no modelo será $N^2$ vezes mais rápido do que o tempo de consolidação no protótipo. Podemos provar essa escala do tempo utilizando o fator de tempo adimensional de Terzaghi ($T_v$):
+
+\begin{equation}
+\begin{split}
+	T_{v_m} = T_{v_p} \; \Rightarrow \\
+	\frac{c_{v_m} t_m}{H_m^2} = \frac{c_{v_p} t_p}{H_p^2} \; \Rightarrow \\
+	t_m = \frac{1}{N^2} \frac{c_{v_p}}{c_{v_m}} t_p \; \Rightarrow \\
+	t_m = \frac{1}{N^2} t_p.
+\end{split}
+\label{eq:time_consolidation}
+\end{equation}
+
+\end{enumerate}
+
+Uma comparação entre as escalas de protótipo de modelo pode ser vista na Tabela \ref{table:scale} e na Figura \ref{fig:prototipoxmodelo}.
+
+\begin{table}[H]
+\caption{Leis de escala clássicas de Barker e as leis propostas por Gue.}
+\begin{tabular}{c|c|c|c}
+\hline
+\textbf{Parâmetro}      & \textbf{Protótipo}         & \textbf{Leis de escala (Barker)} & \textbf{Leis de escala (Gue)} \\ \hline
+Aceleração da gravidade & $1$                         & $N$                               &$ N                            $ \\ \hline/
+Comprimento             &$ L        $                  & $L/N                 $             &$ L/N                          $ \\ \hline
+Distância de fluxo      &$ L    $                      &$ L/N    $                          & $L/N^3$        \\ \hline
+Área                    & $A$                          & $A/N^2$           & $A/N^2$        \\ \hline
+Volume                  & $V$                        & $V/N^3$         & $V/N^3$      \\ \hline
+Tensão                  & $\sigma$      & $\sigma$            & $\sigma$         \\ \hline
+Deformação              & $\varepsilon$ & $\varepsilon$       & $\varepsilon$    \\ \hline
+Deslocamento            & $\delta L$    & $\delta L/N$        & $\delta L/N$     \\ \hline
+Poropressão             & $u$                          & $u$                                & $u$                             \\ \hline
+Gradiente hidráulico    & $i$                          & $Ni$                               & $Ni$                            \\ \hline
+Tempo (consolidação)    & $t$                          & $t/N^2$           & $t/N^2$        \\ \hline
+Tempo (dinâmico)        & $t$                          & $t/N$                              & $t/N$                           \\ \hline
+Velocidade de fluxo     & $v$                          & $N$                                & $v/N$                           \\ \hline
+\end{tabular}
+\fonte{\citeonline{gue2012submarine}}
+\label{table:scale}
+\end{table}
+
+\begin{figure}[H]
+	\centering
+	\caption{Representação gráfica das leis de escala de comprimento e volume entre um protótipo e um modelo submetido a uma força de gravidade $N$ vezes maior do que no protótipo.}
+	\includegraphics[width=0.8\textwidth]{dados/figuras/prototipoxmodelo.png}
+	\fonte{\citeonline{gue2012submarine}}
+	\label{fig:prototipoxmodelo}
+\end{figure}
+
+O grande diferencial na proposta de \citeonline{gue2012submarine} é a mudança na correlação entre o alcance do deslizamento no modelo e no protótipo. Como dito por \citeonline{barker1998physical}, a deformação em ambos os corpos se comportam da mesma maneira, portanto, o alcance ($L$) do fluxo é escalado da seguinte maneira:
+
+\begin{equation}
+	L_{prototipo} = N L_{modelo}.
+\end{equation}
+
+Assumindo que o solo está em um estado crítico, repleto de falhas, o estado de tensões começa a ficar independente da deformação, então a relação de $L$ fica indeterminada. Se levarmos em consideração que a resistência ao cisalhamento de uma mistura solo-fluido tem um efeito viscoso, é possível determinar uma nova relação do alcance do fluxo. A predição da velocidade do fluxo ($v_x$) de acordo com os parâmetros do material é dada por:
+
+\begin{equation}
+	v_x = \frac{(\rho-\rho_w) g_z h^2}{3 \upsilon_f \mu} \Theta \left[1-\exp\left(-t/ \frac{(\rho-\rho_w) g_z h^2}{3 \upsilon_f \mu}\right)\right] + v_0 \exp\left(-t/ \frac{(\rho-\rho_w) g_z h^2}{3 \upsilon_f \mu}\right),
+	\label{eq:vx_flow}
+\end{equation}
+
+\noindent onde, $\upsilon_f$ é a fração de volume do fluido, $\mu$ é a viscosidade da mistura, $\rho$ é a densidade da mistuda e $\rho_w$ é a densidade da água, $t$ é o instante de tempo, $v_0$ a velocidade inicial, $g_z$ é a componente da gravidade perpendicular a base, $h$ a altura do fluxo e $\Theta = \tan \theta-(1-\lambda) \tan \phi_{base}$, onde $\theta$ é o ângulo de inclinação da base, $\lambda$ é a taxa de poro pressão e $\phi_{base}$ é o ângulo de fricção da base. Comparando os parâmetros adimensionais da Equação \ref{eq:vx_flow}, temos:
+
+\begin{equation}
+	\begin{split}
+		\left[ v_x \frac{3 \upsilon_f \mu}{(\rho - \rho_w) g_z h^2} \right]_{modelo} = \left[ v_x \frac{3 \upsilon_f \mu}{(\rho - \rho_w) g_z h^2} \right]_{prototipo} \; \Rightarrow \\ \\
+		v_{modelo} \frac{K}{g_{modelo}} = v_{prototipo} \frac{K}{g_{prototipo}} \; \Rightarrow \\ \\
+		v_{modelo} \frac{K}{g_{modelo}} - v_{prototipo} \frac{K}{g_{prototipo}} =  \alpha;
+	\end{split}
+	\label{eq:dimensionless_1}
+\end{equation}
+
+\begin{equation}
+	\begin{split}
+		\left[ t \frac{3 \upsilon_f \mu}{(\rho - \rho_w) h^2} \right]_{modelo} = \left[ t \frac{3 \upsilon_f \mu}{(\rho - \rho_w) h^2} \right]_{prototipo} \; \Rightarrow \\ \\
+		t_{modelo} K = t_{prototipo} K \; \Rightarrow \\ \\
+		t_{modelo} K - t_{prototipo} K =  \alpha,
+	\end{split}
+	\label{eq:dimensionless_2}
+\end{equation}
+
+\noindent combinando as Equações \ref{eq:dimensionless_1} e \ref{eq:dimensionless_2}, temos:
+
+\begin{equation}
+	\frac{t_{modelo} g_{modelo}}{v_{modelo}} = \frac{t_{prototipo} g_{prototipo}}{v_{prototipo}}
+	\label{eq:dimensionless_3}
+\end{equation}
+
+Assumindo:
+
+\begin{equation}
+	v_p = N v_m,
+	\label{eq:scale_velocity}
+\end{equation}
+
+\noindent temos então que o incremento da distância percorrida pelo fluxo ($dL$) por intervalo de tempo ($dt$) é dado por:
+
+\begin{equation}
+	\delta L_m = v_m dt_m,
+	\label{eq:dL_1}
+\end{equation}
+
+\noindent usando as Equações \ref{eq:time_consolidation} e \ref{eq:scale_velocity} na Equação \ref{eq:dL_1}, temos:
+
+\begin{equation}
+	N^3 \delta L_m = N v_m N^2 t_m, 
+\end{equation}
+
+\noindent finalmente, temos a relação entre a distância de fluxo do protótipo e do modelo, dado por:
+
+\begin{equation}
+	\delta L_p = N^3 \delta L_m
+\end{equation}
+
+\section{Experimentos de centrífuga}
+
+O estudo de deslizamentos submarinos por meio de experimentos de centrífuga tem como base a ideia proposta por \citeonline{phillips1869mouvement}, onde na observação experimental do comportamento elástico de materiais de aço utilizados em pontes. Phillips percebeu que o comportamento do corpo variava de acordo com forças relacionadas ao peso próprio, portanto ele desenvolveu correlações de dados para essas variações. Essas correlações são as chamadas Leis de Escala, largamente utilizadas pela modelagem de experimentos de centrífuga, baseando-se na similiraridade do campo de tensão entre o modelo e o protótipo.
+
+Após as proposições de Phillips, as suas ideias só foram postas em prática por \citeonline{bucky1931centrifuge} (Figura \ref{fig:bucky}), na Universidade de Columbia, utilizando experimentos centrífugos para avaliar a integridade das rochas nos tetos de minas de exploração. De acordo com \citeonline{craig2002seven}, em 1933 Pokrovsky e Davidenkov utilizaram experimentos de centrífuga para investigar problemas de estabilidade de taludes e aterros. Nas próximas décadas, o uso de centrífugas para experimentos geotécnicos foi sendo difundido na sociedade científica, com experimentos na Europa, Estados Unidos e até na África do Sul \cite{hoek1965design, ramberg1968instability, ng2014state}. 
+
+\begin{figure}[H]
+	\centering
+	\caption{Imagem da centrífuga utilizada por Bucky, desenvolvida na Universidade de Columbia. Itens a e b representam o mesmo equipamento por diferentes pontos de vista.}
+	\includegraphics[width=0.5\textwidth]{dados/figuras/bucky.jpg}
+	\fonte{\citeonline{bucky1931centrifuge}}
+	\label{fig:bucky}
+\end{figure}
+
+Um dos princípios utilizados nos experimentos de centrífuga é a equiparação entre o campo de tensões do modelo e protótipo. De acordo com \citeonline{ko1988summary}, as quatro principais aplicações de experimentos de centrífuga são:
+
+\begin{enumerate}
+	\item Modelagem de protótipo - simulação de problemas de engenharia através de corpos em escala reduzida;
+	\item Investigação de novos fenômenos - estudo de fenômenos de difícil observação e entendimento, como movimentos de placas tectônicas e terremotos;
+	\item Estudos paramétricos - diante da facilidade de modelagem de um experimento em centrífuga quando comparado a um experimento em tamanho real, a possibilidade de variar parâmetros do corpo para entender e conceber posteriormente um modelo real se torna uma vantagem.
+	\item Validação de métodos numéricos - uma implementação de um método numérico voltado a simulação de problemas de engenharia precisa ser validado. A validação pode ocorrer na comparação entre o experimento simulado computacionalmente com um experimento feito pelo mesmo grupo utilizando centrífugas, como feito por \citeonline{gue2012submarine}, ou pode ser feita uma comparação com experimentos relatados na literatura, como é o caso do presente trabalho.
+\end{enumerate}

@@ -1,0 +1,469 @@
+\providecommand{\abntreprintinfo}[1]{%
+ \citeonline{#1}}
+\setlength{\labelsep}{0pt}\begin{thebibliography}{}
+\providecommand{\abntrefinfo}[3]{}
+\providecommand{\abntbstabout}[1]{}
+\abntbstabout{v-1.9.7 }
+
+\bibitem[Antoci, Gallati e Sibilla 2007]{antoci2007numerical}
+\abntrefinfo{Antoci, Gallati e Sibilla}{ANTOCI; GALLATI; SIBILLA}{2007}
+{ANTOCI, C.; GALLATI, M.; SIBILLA, S. Numerical simulation of fluid--structure
+  interaction by sph.
+\textbf{Computers \& structures}, Elsevier, v.~85, n. 11-14, p. 879--890,
+  2007.}
+
+\bibitem[Bardenhagen e Kober 2004]{bardenhagen2004generalized}
+\abntrefinfo{Bardenhagen e Kober}{BARDENHAGEN; KOBER}{2004}
+{BARDENHAGEN, S.~G.; KOBER, E.~M. The generalized interpolation material point
+  method.
+\textbf{Computer Modeling in Engineering and Sciences}, Tech Science Press,
+  v.~5, n.~6, p. 477--496, 2004.}
+
+\bibitem[Barker 1988]{barker1988modelling}
+\abntrefinfo{Barker}{BARKER}{1988}
+{BARKER, H.~R.
+\textbf{Physical Modelling Of Construction Processes In The Mini-Drum
+  Centrifuge}.
+Tese (Doutorado) --- University of Cambridge, 1988.}
+
+\bibitem[Barker 1998]{barker1998physical}
+\abntrefinfo{Barker}{BARKER}{1998}
+{BARKER, H.~R.
+\textbf{Physical modelling of construction processes in the mini-drum
+  centrifuge}.
+Tese (Doutorado) --- University of Cambridge, 1998.}
+
+\bibitem[Bingham 1917]{bingham1917investigation}
+\abntrefinfo{Bingham}{BINGHAM}{1917}
+{BINGHAM, E.~C. \textbf{An investigation of the laws of plastic flow}. [S.l.]:
+  US Government Printing Office, 1917.}
+
+\bibitem[Bird, Stewart e Lightfoot 2006]{bird2006transport}
+\abntrefinfo{Bird, Stewart e Lightfoot}{BIRD; STEWART; LIGHTFOOT}{2006}
+{BIRD, R.~B.; STEWART, W.~E.; LIGHTFOOT, E.~N. \textbf{Transport phenomena}.
+  [S.l.]: John Wiley \& Sons, 2006. v.~1.}
+
+\bibitem[Bonet et al. 2004]{bonet2004variational}
+\abntrefinfo{Bonet et al.}{BONET et al.}{2004}
+{BONET, J. et al. Variational formulation for the smooth particle hydrodynamics
+  (sph) simulation of fluid and solid problems.
+\textbf{Computer Methods in Applied Mechanics and Engineering}, Elsevier,
+  v.~193, n. 12-14, p. 1245--1256, 2004.}
+
+\bibitem[Boylan et al. 2009]{boylan2009geotechnical}
+\abntrefinfo{Boylan et al.}{BOYLAN et al.}{2009}
+{BOYLAN, N. et al. Geotechnical centrifuge modelling techniques for submarine
+  slides. In:  \textbf{International Conference on Offshore Mechanics and
+  Arctic Engineering}. [S.l.: s.n.], 2009. v. 43475, p. 65--72.}
+
+\bibitem[Brackbill, Kothe e Ruppel 1988]{brackbill1988flip}
+\abntrefinfo{Brackbill, Kothe e Ruppel}{BRACKBILL; KOTHE; RUPPEL}{1988}
+{BRACKBILL, J.~U.; KOTHE, D.~B.; RUPPEL, H.~M. Flip: a low-dissipation,
+  particle-in-cell method for fluid flow.
+\textbf{Computer Physics Communications}, Elsevier, v.~48, n.~1, p. 25--38,
+  1988.}
+
+\bibitem[Bucky 1931]{bucky1931centrifuge}
+\abntrefinfo{Bucky}{BUCKY}{1931}
+{BUCKY, P. Use of models for the study of mining problems.
+\textbf{American Institution of Mining and Metallur- gical Engineers}, v.~425,
+  p. 3--28, 1931.}
+
+\bibitem[Cermak et al. 1999]{cermak1999wind}
+\abntrefinfo{Cermak et al.}{CERMAK et al.}{1999}
+{CERMAK, J.~E. et al. Wind tunnel studies of buildings and structures. In:
+  AMERICAN SOCIETY OF CIVIL ENGINEERS. [S.l.], 1999.}
+
+\bibitem[Cornforth 2004]{cornforth2004observations}
+\abntrefinfo{Cornforth}{CORNFORTH}{2004}
+{CORNFORTH, D. Observations and analyses of the 1994 submarine landslide at
+  skagway, alaska. In:  THOMAS TELFORD PUBLISHING. \textbf{Advances in
+  geotechnical engineering: The Skempton conference: Proceedings of a three day
+  conference on advances in geotechnical engineering, organised by the
+  Institution of Civil Engineers and held at the Royal Geographical Society,
+  London, UK, on 29--31 March 2004}. [S.l.], 2004. p. 822--833.}
+
+\bibitem[Coulter 2008]{coulter2008seismic}
+\abntrefinfo{Coulter}{COULTER}{2008}
+{COULTER, S.~E.
+\textbf{Seismic initiation of submarine slope failures using physical modelling
+  in a geotechnical centrifuge}.
+Tese (Doutorado) --- Memorial University of Newfoundland, 2008.}
+
+\bibitem[Craig 2002]{craig2002seven}
+\abntrefinfo{Craig}{CRAIG}{2002}
+{CRAIG, W. The seven ages of centrifuge modelling. In:  \textbf{Proc. Workshop
+  on Constitutive and Centrifuge Modelling: Two Extremes}. [S.l.: s.n.], 2002.
+  p. 165--174.}
+
+\bibitem[Craig, James e Schofield 1988]{craig1988centrifuges}
+\abntrefinfo{Craig, James e Schofield}{CRAIG; JAMES; SCHOFIELD}{1988}
+{CRAIG, W.~H.; JAMES, R.~G.; SCHOFIELD, A.~N. \textbf{Centrifuges in soil
+  mechanics}. [S.l.]: CRC Press, 1988.}
+
+\bibitem[Cruchaga, Celentano e Tezduyar 2007]{cruchaga}
+\abntrefinfo{Cruchaga, Celentano e Tezduyar}{CRUCHAGA; CELENTANO;
+  TEZDUYAR}{2007}
+{CRUCHAGA, M.~A.; CELENTANO, D.~J.; TEZDUYAR, T.~E. Collapse of a liquid
+  column: numerical simulation and experimental validation.
+\textbf{Computational Mechanics}, Springer, v.~39, n.~4, p. 453--476, 2007.}
+
+\bibitem[Dal et al. 2017]{dal2017validation}
+\abntrefinfo{Dal et al.}{DAL et al.}{2017}
+{DAL, K. et al. Validation of dam-break problem over dry bed using sph.
+\textbf{International Journal of Advanced Engineering Research and Science}, AI
+  Publications, v.~4, n.~12, p. 209--213, 2017.}
+
+\bibitem[Donea, Giuliani e Halleux 1982]{donea1982arbitrary}
+\abntrefinfo{Donea, Giuliani e Halleux}{DONEA; GIULIANI; HALLEUX}{1982}
+{DONEA, J.; GIULIANI, S.; HALLEUX, J.-P. An arbitrary lagrangian-eulerian
+  finite element method for transient dynamic fluid-structure interactions.
+\textbf{Computer methods in applied mechanics and engineering}, Elsevier,
+  v.~33, n.~1-3, p. 689--723, 1982.}
+
+\bibitem[Dong, Wang e Randolph 2017]{dong2017investigation}
+\abntrefinfo{Dong, Wang e Randolph}{DONG; WANG; RANDOLPH}{2017}
+{DONG, Y.; WANG, D.; RANDOLPH, M.~F. Investigation of impact forces on pipeline
+  by submarine landslide using material point method.
+\textbf{Ocean engineering}, Elsevier, v.~146, p. 21--28, 2017.}
+
+\bibitem[Ekins 2006]{ekins}
+\abntrefinfo{Ekins}{EKINS}{2006}
+{EKINS, S. \textbf{Computer applications in pharmaceutical research and
+  development}. Hoboken, New Jersey: John Wiley \& Sons, Inc., 2006. v.~1.}
+
+\bibitem[Fuglsang e Ovesen 1988]{fuglsang1988application}
+\abntrefinfo{Fuglsang e Ovesen}{FUGLSANG; OVESEN}{1988}
+{FUGLSANG, L.; OVESEN, N.~K. The application of the theory of modelling to
+  centrifuge studies. In:  \textbf{Centrifuges in soil mechanics}. [S.l.]: CRC
+  Press, 1988. p. 119--138.}
+
+\bibitem[Greaves 2004]{greaves2004simulation}
+\abntrefinfo{Greaves}{GREAVES}{2004}
+{GREAVES, D. Simulation of interface and free surface flows in a viscous fluid
+  using adapting quadtree grids.
+\textbf{International Journal for Numerical Methods in Fluids}, Wiley Online
+  Library, v.~44, n.~10, p. 1093--1117, 2004.}
+
+\bibitem[Gue 2012]{gue2012submarine}
+\abntrefinfo{Gue}{GUE}{2012}
+{GUE, C.~S.
+\textbf{Submarine landslide flows simulation through centrifuge modelling}.
+Tese (Doutorado) --- University of Cambridge, 2012.}
+
+\bibitem[Hamilton 1960]{hamilton1960ocean}
+\abntrefinfo{Hamilton}{HAMILTON}{1960}
+{HAMILTON, E.~L. Ocean basin ages and amounts of original sediments.
+\textbf{Journal of Sedimentary Research}, SEPM Society for Sedimentary Geology,
+  v.~30, n.~3, p. 370--379, 1960.}
+
+\bibitem[Hampton, Lee e Locat 1996]{hampton1996submarine}
+\abntrefinfo{Hampton, Lee e Locat}{HAMPTON; LEE; LOCAT}{1996}
+{HAMPTON, M.~A.; LEE, H.~J.; LOCAT, J. Submarine landslides.
+\textbf{Reviews of geophysics}, Wiley Online Library, v.~34, n.~1, p. 33--59,
+  1996.}
+
+\bibitem[Hance 2003]{hance2003development}
+\abntrefinfo{Hance}{HANCE}{2003}
+{HANCE, J.~J.
+\textbf{Development of a database and assessment of seafloor slope stability
+  based on published literature}.
+Tese (Doutorado) --- University of Texas at Austin, 2003.}
+
+\bibitem[Harris et al. 2016]{harris2016offshore}
+\abntrefinfo{Harris et al.}{HARRIS et al.}{2016}
+{HARRIS, P. et al. Offshore hydrocarbon industries.
+\textbf{The First Global Integrated Marine Assessment. United Nations, New
+  York}, 2016.}
+
+\bibitem[Hayashi et al. 2003]{hayashi2003simulation}
+\abntrefinfo{Hayashi et al.}{HAYASHI et al.}{2003}
+{HAYASHI, M. et al. Simulation of ultrasonic-vibration drawing using the finite
+  element method (fem).
+\textbf{Journal of Materials Processing Technology}, Elsevier, v.~140, n.~1-3,
+  p. 30--35, 2003.}
+
+\bibitem[Henkel 1970]{henkel1970role}
+\abntrefinfo{Henkel}{HENKEL}{1970}
+{HENKEL, D. The role of waves in causing submarine landslides.
+\textbf{Geotechnique}, Thomas Telford Ltd, v.~20, n.~1, p. 75--80, 1970.}
+
+\bibitem[Herschel e Bulkley 1926]{herschel1926konsistenzmessungen}
+\abntrefinfo{Herschel e Bulkley}{HERSCHEL; BULKLEY}{1926}
+{HERSCHEL, W.~H.; BULKLEY, R. Konsistenzmessungen von gummi-benzoll{\"o}sungen.
+\textbf{Kolloid-Zeitschrift}, Springer, v.~39, n.~4, p. 291--300, 1926.}
+
+\bibitem[Hoek 1965]{hoek1965design}
+\abntrefinfo{Hoek}{HOEK}{1965}
+{HOEK, E. The design of a centrifuge for the simulation of gravitational force
+  fields in mine models.
+\textbf{Journal of the Southern African Institute of Mining and Metallurgy},
+  Southern African Institute of Mining and Metallurgy, v.~65, n.~9, p.
+  455--487, 1965.}
+
+\bibitem[Hotta 2019]{hotta}
+\abntrefinfo{Hotta}{HOTTA}{2019}
+{HOTTA, M.~M.
+\textbf{Estudos de fluxo de detritos submarinos atrav\'{e}s de m\'{e}todos
+  experimentais, anal\'{i}ticos e num\'{e}ricos}.
+Tese (Doutorado) --- COPPE - Universidade Federal do Rio de Janeiro - UFRJ,
+  2019.}
+
+\bibitem[Huang e Garc{\'\i}a 1997]{huang1997perturbation}
+\abntrefinfo{Huang e Garc{\'\i}a}{HUANG; GARC{\'I}A}{1997}
+{HUANG, X.; GARC{\'I}A, M.~H. A perturbation solution for bingham-plastic
+  mudflows.
+\textbf{Journal of hydraulic Engineering}, American Society of Civil Engineers,
+  v.~123, n.~11, p. 986--994, 1997.}
+
+\bibitem[Huang e Garcia 1998]{huang1998herschel}
+\abntrefinfo{Huang e Garcia}{HUANG; GARCIA}{1998}
+{HUANG, X.; GARCIA, M.~H. A herschel--bulkley model for mud flow down a slope.
+\textbf{Journal of fluid mechanics}, Cambridge University Press, v.~374, p.
+  305--333, 1998.}
+
+\bibitem[Idelsohn, O{\~n}ate e Pin 2003]{idelsohn2003lagrangian}
+\abntrefinfo{Idelsohn, O{\~n}ate e Pin}{IDELSOHN; O{\~N}ATE; PIN}{2003}
+{IDELSOHN, S.; O{\~N}ATE, E.; PIN, F. D. A lagrangian meshless finite element
+  method applied to fluid--structure interaction problems.
+\textbf{Computers \& Structures}, Elsevier, v.~81, n.~8-11, p. 655--671, 2003.}
+
+\bibitem[Ilstad et al. 2004]{ilstad2004subaqueous}
+\abntrefinfo{Ilstad et al.}{ILSTAD et al.}{2004}
+{ILSTAD, T. et al. Subaqueous debris flow behaviour and its dependence on the
+  sand/clay ratio: a laboratory study using particle tracking.
+\textbf{Marine Geology}, Elsevier, v.~213, n.~1-4, p. 415--438, 2004.}
+
+\bibitem[Ko 1988]{ko1988summary}
+\abntrefinfo{Ko}{KO}{1988}
+{KO, H.-Y. Summary of the state-of-the-art in centrifuge model testing.
+\textbf{Centrifuges in soil mechanics}, Balkema Rotterdam, p. 11--18, 1988.}
+
+\bibitem[Koshizuka e Oka 1996]{koshizuka1996moving}
+\abntrefinfo{Koshizuka e Oka}{KOSHIZUKA; OKA}{1996}
+{KOSHIZUKA, S.; OKA, Y. Moving-particle semi-implicit method for fragmentation
+  of incompressible fluid.
+\textbf{Nuclear science and engineering}, Taylor \& Francis, v.~123, n.~3, p.
+  421--434, 1996.}
+
+\bibitem[Krajzewicz 2002]{KRAJZEWICZ}
+\abntrefinfo{Krajzewicz}{KRAJZEWICZ}{2002}
+{KRAJZEWICZ, D. Sumo (simulation of urban mobility): an open-source traffic
+  simulation.
+\textbf{Proceedings Of The 4th Middle East Symposium On Simulation And
+  Modelling}, v.~1, n.~1, p. 183--187, 2002.}
+
+\bibitem[Kvalstad et al. 2005]{kvalstad2005storegga}
+\abntrefinfo{Kvalstad et al.}{KVALSTAD et al.}{2005}
+{KVALSTAD, T.~J. et al. The storegga slide: evaluation of triggering sources
+  and slide mechanics. In:  \textbf{Ormen Lange--an Integrated Study for Safe
+  Field Development in the Storegga Submarine Area}. [S.l.]: Elsevier, 2005. p.
+  245--256.}
+
+\bibitem[Locat e Lee 2002]{locat2002submarine}
+\abntrefinfo{Locat e Lee}{LOCAT; LEE}{2002}
+{LOCAT, J.; LEE, H.~J. Submarine landslides: advances and challenges.
+\textbf{Canadian Geotechnical Journal}, NRC Research Press Ottawa, Canada,
+  v.~39, n.~1, p. 193--212, 2002.}
+
+\bibitem[Locat e Lee 2005]{locat2005subaqueous}
+\abntrefinfo{Locat e Lee}{LOCAT; LEE}{2005}
+{LOCAT, J.; LEE, H.~J. Subaqueous debris flows. In:  \textbf{Debris-flow
+  hazards and related phenomena}. [S.l.]: Springer, 2005. p. 203--245.}
+
+\bibitem[Lohr 2012]{lohr}
+\abntrefinfo{Lohr}{LOHR}{2012}
+{LOHR, S. The age of big data: Big data's impact in the world.
+\textbf{New York Times}, 2012.}
+
+\bibitem[Lynch 2008]{lynch}
+\abntrefinfo{Lynch}{LYNCH}{2008}
+{LYNCH, P. The origins of computer weather prediction and climate modeling.
+\textbf{Journal Of Computational Physics}, v.~227, n.~7, p. 3431--3444, 2008.}
+
+\bibitem[Mase, Smelser e Mase 2009]{mase2009continuum}
+\abntrefinfo{Mase, Smelser e Mase}{MASE; SMELSER; MASE}{2009}
+{MASE, G.~T.; SMELSER, R.~E.; MASE, G.~E. \textbf{Continuum mechanics for
+  engineers}. [S.l.]: CRC press, 2009.}
+
+\bibitem[Masson et al. 2006]{masson2006submarine}
+\abntrefinfo{Masson et al.}{MASSON et al.}{2006}
+{MASSON, D. et al. Submarine landslides: processes, triggers and hazard
+  prediction.
+\textbf{Philosophical Transactions of the Royal Society A: Mathematical,
+  Physical and Engineering Sciences}, The Royal Society London, v.~364,
+  n.~1845, p. 2009--2039, 2006.}
+
+\bibitem[McTavish, Feszty e Nitzsche 2013]{mctavish2013evaluating}
+\abntrefinfo{McTavish, Feszty e Nitzsche}{MCTAVISH; FESZTY; NITZSCHE}{2013}
+{MCTAVISH, S.; FESZTY, D.; NITZSCHE, F. Evaluating reynolds number effects in
+  small-scale wind turbine experiments.
+\textbf{Journal of Wind Engineering and Industrial Aerodynamics}, Elsevier,
+  v.~120, p. 81--90, 2013.}
+
+\bibitem[Mohrig et al. 1998]{mohrig1998hydroplaning}
+\abntrefinfo{Mohrig et al.}{MOHRIG et al.}{1998}
+{MOHRIG, D. et al. Hydroplaning of subaqueous debris flows.
+\textbf{Geological Society of America Bulletin}, Geological Society of America,
+  v.~110, n.~3, p. 387--394, 1998.}
+
+\bibitem[Mohrig e Marr 2003]{mohrig2003constraining}
+\abntrefinfo{Mohrig e Marr}{MOHRIG; MARR}{2003}
+{MOHRIG, D.; MARR, J.~G. Constraining the efficiency of turbidity current
+  generation from submarine debris flows and slides using laboratory
+  experiments.
+\textbf{Marine and Petroleum Geology}, Elsevier, v.~20, n.~6-8, p. 883--899,
+  2003.}
+
+\bibitem[Mohrig et al. 1998]{mohrig_98}
+\abntrefinfo{Mohrig et al.}{MOHRIG et al.}{1998}
+{MOHRIG, D. et al. Hydroplaning of subaqueous debris flows.
+\textbf{GSA Bulletin}, v.~110, n.~3, p. 387--394, 1998.
+Https://doi.org/10.1130/0016-7606(1998)110<0387:HOSDF>2.3.CO;2.}
+
+\bibitem[Monaghan 2012]{monaghan2012smoothed}
+\abntrefinfo{Monaghan}{MONAGHAN}{2012}
+{MONAGHAN, J.~J. Smoothed particle hydrodynamics and its diverse applications.
+\textbf{Annual Review of Fluid Mechanics}, Annual Reviews, v.~44, p. 323--346,
+  2012.}
+
+\bibitem[Moore 1961]{moore1961submarine}
+\abntrefinfo{Moore}{MOORE}{1961}
+{MOORE, D.~G. Submarine slumps.
+\textbf{Journal of Sedimentary Research}, SEPM Society for Sedimentary Geology,
+  v.~31, n.~3, p. 343--357, 1961.}
+
+\bibitem[Najafgholipour et al. 2017]{najafgholipour2017finite}
+\abntrefinfo{Najafgholipour et al.}{NAJAFGHOLIPOUR et al.}{2017}
+{NAJAFGHOLIPOUR, M. et al. Finite element analysis of reinforced concrete
+  beam-column connections with governing joint shear failure mode.
+\textbf{Latin American Journal of Solids and Structures}, SciELO Brasil, v.~14,
+  p. 1200--1225, 2017.}
+
+\bibitem[Ng 2014]{ng2014state}
+\abntrefinfo{Ng}{NG}{2014}
+{NG, C.~W. The state-of-the-art centrifuge modelling of geotechnical problems
+  at hkust.
+\textbf{Journal of Zhejiang University SCIENCE A}, Springer, v.~15, n.~1, p.
+  1--21, 2014.}
+
+\bibitem[Pardo 2015]{acosta_2015}
+\abntrefinfo{Pardo}{PARDO}{2015}
+{PARDO, E. A.~A.
+\textbf{Simulação de instabilidade de taludes submarinos usando modelagem
+  centrífuga}.
+Disserta\c{c}\~{a}o (Mestrado) --- Universidade Federal do Rio de Janeiro -
+  UFRJ, Rio de Janeiro - RJ, março 2015.}
+
+\bibitem[Pelissaro et al. 2017]{pelissaro2017estudo}
+\abntrefinfo{Pelissaro et al.}{PELISSARO et al.}{2017}
+{PELISSARO, D.~T. et al. Estudo da movimenta{\c{c}}{\~a}o de detritos
+  submarinos em centr{\'\i}fuga geot{\'e}cnica.
+2017.}
+
+\bibitem[Petersen e Martins 1997]{petersen1997finite}
+\abntrefinfo{Petersen e Martins}{PETERSEN; MARTINS}{1997}
+{PETERSEN, S.; MARTINS, P. Finite element remeshing: a metal forming approach
+  for quadrilateral mesh generation and refinement.
+\textbf{International Journal for Numerical Methods in Engineering}, Wiley
+  Online Library, v.~40, n.~8, p. 1449--1464, 1997.}
+
+\bibitem[Phillips 1869]{phillips1869mouvement}
+\abntrefinfo{Phillips}{PHILLIPS}{1869}
+{PHILLIPS, E. Du mouvement des corps solides elastiques semblables.
+\textbf{CR Acad. Sci., Paris}, v.~69, p. 911--912, 1869.}
+
+\bibitem[Psakhie et al. 2001]{psakhie1}
+\abntrefinfo{Psakhie et al.}{PSAKHIE et al.}{2001}
+{PSAKHIE, S.~G. et al. Movable cellular automata method for simulating
+  materials with mesostructure.
+\textbf{Theoretical And Applied Fracture Mechanics}, v.~37, n.~1-3, p.
+  311--334, 2001.}
+
+\bibitem[Ramberg 1968]{ramberg1968instability}
+\abntrefinfo{Ramberg}{RAMBERG}{1968}
+{RAMBERG, H. Instability of layered systems in the field of gravity. i.
+\textbf{Physics of the Earth and Planetary Interiors}, Elsevier, v.~1, n.~7, p.
+  427--447, 1968.}
+
+\bibitem[Reyes 2006]{reyes}
+\abntrefinfo{Reyes}{REYES}{2006}
+{REYES, A. de L.
+\textbf{{The Role of Computer-Aided Drafting, Analysis, and Design Software in
+  Structural Engineering Practice}}.
+Disserta\c{c}\~{a}o (Mestrado) --- Massachusetts Institute Of Technology - MIT,
+  Cambridge, 2006.}
+
+\bibitem[Santos 2018]{santos}
+\abntrefinfo{Santos}{SANTOS}{2018}
+{SANTOS, T. M. F.~B.
+\textbf{Modelagem centr\'{i}fuga de duto sujeito a impacto de deslizamento
+  submarino}.
+Disserta\c{c}\~{a}o (Mestrado) --- Universidade Estadual do Norte Fluminense -
+  UENF, 2018.}
+
+\bibitem[Schwarz 1982]{schwarz1982subaqueous}
+\abntrefinfo{Schwarz}{SCHWARZ}{1982}
+{SCHWARZ, H.-U. Subaqueous slope failures, experiments and modern occurrences.
+Schweizerbart'sche Verlagsbuchhandlung, 1982.}
+
+\bibitem[Scruton 1955]{scruton1955sediments}
+\abntrefinfo{Scruton}{SCRUTON}{1955}
+{SCRUTON, P. Sediments of the eastern mississippi delta.
+Special Publications of SEPM, 1955.}
+
+\bibitem[Seng 2014]{seng}
+\abntrefinfo{Seng}{SENG}{2014}
+{SENG, W.~D. Application of computer in material science and engineering.
+\textbf{Applied Mechanics And Materials}, v.~189, p. 482--485, 2014.}
+
+\bibitem[Sohn, Choe e Jo 2002]{sohn2002transition}
+\abntrefinfo{Sohn, Choe e Jo}{SOHN; CHOE; JO}{2002}
+{SOHN, Y.~K.; CHOE, M.~Y.; JO, H.~R. Transition from debris flow to
+  hyperconcentrated flow in a submarine channel (the cretaceous cerro toro
+  formation, southern chile).
+\textbf{Terra Nova}, Wiley Online Library, v.~14, n.~5, p. 405--415, 2002.}
+
+\bibitem[Sulsky, Chen e Schreyer 1994]{sulsky1994particle}
+\abntrefinfo{Sulsky, Chen e Schreyer}{SULSKY; CHEN; SCHREYER}{1994}
+{SULSKY, D.; CHEN, Z.; SCHREYER, H.~L. A particle method for history-dependent
+  materials.
+\textbf{Computer methods in applied mechanics and engineering}, Elsevier,
+  v.~118, n.~1-2, p. 179--196, 1994.}
+
+\bibitem[Synolakis et al. 2002]{synolakis2002slump}
+\abntrefinfo{Synolakis et al.}{SYNOLAKIS et al.}{2002}
+{SYNOLAKIS, C.~E. et al. The slump origin of the 1998 papua new guinea tsunami.
+\textbf{Proceedings of the Royal Society of London. Series A: Mathematical,
+  Physical and Engineering Sciences}, The Royal Society, v.~458, n.~2020, p.
+  763--789, 2002.}
+
+\bibitem[Taylor 1994]{taylor1994geotechnical}
+\abntrefinfo{Taylor}{TAYLOR}{1994}
+{TAYLOR, R.~e. \textbf{Geotechnical centrifuge technology}. [S.l.]: CRC Press,
+  1994.}
+
+\bibitem[Terzaghi 1956]{terzaghi1956}
+\abntrefinfo{Terzaghi}{TERZAGHI}{1956}
+{TERZAGHI, K. \textbf{Varieties of submarine slope failures}. [S.l.]: Harvard
+  University, 1956.}
+
+\bibitem[Thapa et al. 2014]{thapa2014fabrication}
+\abntrefinfo{Thapa et al.}{THAPA et al.}{2014}
+{THAPA, S. et al. Fabrication and analysis of small-scale thermal energy
+  storage with conductivity enhancement.
+\textbf{Energy conversion and management}, Elsevier, v.~79, p. 161--170, 2014.}
+
+\bibitem[Yang et al. 2016]{yang2016}
+\abntrefinfo{Yang et al.}{YANG et al.}{2016}
+{YANG, X. et al. Numerical modeling of dam-break flow impacting on flexible
+  structures using an improved sph--ebg method.
+\textbf{Coastal Engineering}, Elsevier, v.~108, p. 56--64, 2016.}
+
+\bibitem[Zhang, Chen e Liu 2016]{zhang2016material}
+\abntrefinfo{Zhang, Chen e Liu}{ZHANG; CHEN; LIU}{2016}
+{ZHANG, X.; CHEN, Z.; LIU, Y. \textbf{The material point method: a
+  continuum-based particle method for extreme loading cases}. [S.l.]: Academic
+  Press, 2016.}
+
+\end{thebibliography}

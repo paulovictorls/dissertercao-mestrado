@@ -1,0 +1,484 @@
+% RESULTADOS-------------------------------------------------------------------
+
+\chapter{RESULTADOS PRELIMINARES E DISCUSSÕES}
+
+No capítulo de Resultados e discussões será mostrado e discutido os experimentos numéricos de centrífuga realizados até o momento, bem como também serão expostas validações e uma metodologia nova necessária para a realização de um estudo mais eficiente.
+
+\section{Experimentos de centrífuga}
+
+\subsection{Santos - UENF}
+
+Os experimentos realizados por \citeonline{santos} foram desenvolvidos na Universidade Estadual do Norte Fluminense Darcy Ribeiro (UENF), em Campos do Goytacazes - RJ. Seu principal objetivo foi a utilização de ensaios em centrífuga para quantificar o impacto do deslizamento submarino em estruturas de dutos. A Centrífuga utilizada foi desenvolvida em 1995 pela \textit{Wyle Laboratories Scientific Services \& System Group} (Figura \ref{fig:pv_centrifuga_uenf}). Baseado na dissertação de \citeonline{santos}, pretende-se realizar os mesmos ensaios através do utilizando o Método dos Pontos Materiais, afim de validar a utilização do MPM na simulação de escorregamentos submarinos modelados em centrífugas. 
+
+\begin{figure}[H]
+	\centering
+	\caption{Centrífuga geotécnica de viga do Laboratório de Engenharia Civil da UENF.}
+	\includegraphics[width=1\textwidth]{dados/figuras/centrifuga_uenf.png}
+	\fonte{\citeonline{santos}}
+	\label{fig:pv_centrifuga_uenf}
+\end{figure}
+
+Um compartimento com dimensões definidas utilizando as leis de escala é criado e colocado em um dos braços da centrífuga. Após levantamento dos braços, começa a ocorrer a rotação do equipamento faz com que seja criada uma força centrífuga no sentido da base do compartimento, aumentando a gravidade do sistema. O compartimento é dividido em dois reservatórios, um deles com a lama e o outro com a rampa para escorregamento, duto e um absorvedor de ondas para evitar esforços indesejados (Figuras \ref{fig:pv_compartimento_santos} e \ref{fig:pv_duto_santos}). 
+
+\begin{figure}[H]
+	\centering
+	\caption{Compartimento de testes utilizado na centrífuga para estudo do escorregamento submarino.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/compartimento_santos.png}
+	\fonte{\citeonline{santos}}
+	\label{fig:pv_compartimento_santos}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Duto utilizado para medição da força de impacto do escorregamento.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/duto_santos.png}
+	\fonte{\citeonline{santos}}
+	\label{fig:pv_duto_santos}
+\end{figure}
+
+A lama utilizada é uma mistura entre caulim e meta-caulim, na proporção de 40/60. Durante o escorregamento na rampa do sistema, os dados da simulação física são obtidos através de transdutores localizados na rampa, além de um acelerômetro e de um \textit{strain gauge}, utilizado para medir deformações, localizados no duto que sofre o impacto da lama.
+
+\citeonline{santos} diz que através de estudos realizados previamente, os melhores resultados obtidos utilizaram a aceleração centrífuga de 40 vezes a gravidade, o que corresponde a uma velocidade angular constante nesse tipo de centrífuga igual a 109 rpm.
+
+Um importante fenômeno que ocorre em problemas de deslizamentos submarinos é a hidroplanagem, definida como o descolamento da frente do deslizamento com a base do leito submarino. Na hidroplanagem, ocorre a entrada de uma camada de água entre o fluxo de lama e a base, realizando um esforço na direção contrária da base, levantando o fluxo. Resumidamente, a hidroplanagem ocorre quando a pressão do fluido exercida no fluxo de lama é maior do que a pressão que a lama exerce em direção a base. Para verificação da ocorrência de hidroplanagem, foram analisadas imagens do experimento capturadas através de uma câmera colocada na lateral do compartimento. De acordo com essas imagens, \citeonline{santos} afirma que em todos os testes ocorreu um levantamento da parte frontal do escorregamento submarino, o que é uma característica do fenômeno de hidroplanagem, evidenciado no teste 7 (Figura \ref{fig:pv_teste7_santos}). As análises não foram apenas a qualitativas por meio de imagens, mas também quantitativas, através da verificação da pressão de estagnação do fluido ($\rho_{f}$), da tensão normal equivalente ($\rho_{d}$) e do cálculo do número densimétrico de Froude ($F_{rd}$), onde a hidroplanagem ocorre quando $F_{rd}>0.3$.
+
+\begin{figure}[H]
+	\centering
+	\caption{Evidenciamento por meio da linha vermelha do acontecimento de hidroplanagem no teste de número 7.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/teste7_santos.png}
+	\label{fig:pv_teste7_santos}
+	\fonte{\citeonline{santos}}
+\end{figure}
+
+\subsubsection{Resultados preliminares}
+
+A modelagem do experimento numérico utilizando o MPM utilizou as dimensões reais que o problema de centrífuga se propôs a simular. A escolha da simulação em grande escala se deu pelo fato da instabilidade nos primeiros estudos ao utilizar um valor de gravidade 40 vezes maior do que o atmosférico. Portanto, para contornar esse problema reproduzimos a escala real.
+
+Devido a carência de dados necessários para a simulação, foram realizados estudos paramétricos tomando como base parâmetros físicos utilizados por outros autores que trabalharam com problemas de deslizamento submarino \cite{dong2017investigation}.
+
+Entretanto ainda se enfrentava problemas com o grande deslocamento vertical da lama em seu compartimento no início da simulação, instável, incoerente com a realidade física do experimento. Para correção, foi decidido utilizar a estratégia de acomodação da lama antes da liberação da comporta e o deslizamento pela rampa. Ao utilizar esse procedimento, a qualidade da resposta melhorou consideravelmente e já foi possível realizar uma análise qualitativa da simulação.
+
+Utilizando as imagens geradas pelo experimento numérico (Figura \ref{fig:pv_lccv_uenf}) é possível verificar a ocorrência de uma tendência de hidroplanagem com o levantamento da parte frontal do escorregamento.
+
+\begin{figure}[H]
+	\centering
+	\caption{Resultado obtido tendo como base o experimento físico de \citeonline{santos}.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/LCCV_uenf.png}
+	\label{fig:pv_lccv_uenf}
+	\fonte{Autor}
+\end{figure}
+
+O tempo necessário para que a lama entre em contato com o duto é outro parâmetro analisado por \citeonline{santos}. No momento, com as simulações numéricas realizadas não foi possível validar essa grandeza. Neste contexto, decidiu-se estudar os experimentos apresentados por outros autores, especificamente os realizados por \citeonline{hotta}. Em seu trabalho, \citeonline{hotta} realiza simulações numéricas, além das modelagens físicas. Isso fornece mais informações sobre a modelagem do problema, o que possibilita que particularidades necessárias para a correta simulação de experimentos de centrífuga possam ser obtidas do trabalho de \citeonline{hotta}, posteriormente utilizadas para a reprodução dos experimentos de \citeonline{santos}.
+
+\subsection{Hotta - COPPE/UFRJ}
+
+Pelo fato de que os desenvolvimentos feitos por \citeonline{santos} foram realizados experimentalmente sentiu-se a necessidade de buscar uma referência na literatura onde o autor realizava tanto experimentos físicos quanto simulações computacionais, para que fosse possível solucionar algumas dúvidas referentes a modelagem numérica feita do exemplo da UENF. Portanto, foi utilizado como referência a tese de doutorado de \citeonline{hotta}.
+
+Os estudos realizados por Hotta foram desenvolvidos na Universidade Federal do Rio de Janeiro (UFRJ), Rio de Janeiro - RJ. Baseou seus experimentos físicos em \citeonline{acosta_2015}, que utiliza a  proporção entre caulim e meta-caulim de 40/60, variando a umidade da lama e pressão de lançamento na centrífuga. Hotta teve, como um de seus objetivos, a comparação entre dois métodos numéricos (SPH e MPM) na modelagem de simulações em centrífuga. Com o sucesso de Hotta em simular numericamente escorregamentos submarinos em problemas de centrífuga, decidiu-se reproduzir seus experimentos com as metodologias do autor, mesmo que não tenha sido utilizado o MPM em toda a tese.
+
+Para os estudos de deslizamento submarino, Hotta utilizou a centrífuga de tambor da UFRJ (Figura \ref{fig:pv_centrifuga_hotta}), que possui 2 compartimentos distintos interligados, um para armazenamento da lama e o outro com uma rampa onde o fluxo desliza. Para a visualização dos resultados do experimento foram utilizadas câmeras e transdutores para verificação de tensão e poropressão no meio (Figura \ref{fig:pv_transdutores_hotta}).
+
+\begin{figure}[H]
+	\centering
+	\caption{A - Centrífuga tambor localizada na UFRJ. B - Sistema utilizado para o lançamento da lama em voo. (i) reservatório de água para o contrapeso (ii) entrada de água da caixa de ensaios (iii) válvula de segurança (iv) conector da válvula de ar comprimido (v) câmara hiperbárica (vi) válvula de lançamento da lama (vii) válvula para impedir o retorno da lama pelo sistema de alimentação de água (vii) rolamento (ix) conector curvo de metal (x) caixa de ensaios (xi) caixa de contrapeso.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/centrifuga_hotta.png}
+	\label{fig:pv_centrifuga_hotta}
+	\fonte{\citeonline{hotta}}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Posição da instrumentação, sistema de dissipação de energia e das câmeras.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/transdutores_hotta.png}
+	\label{fig:pv_transdutores_hotta}
+	\fonte{\citeonline{hotta}}
+\end{figure}
+
+Como resultado de um dos seus experimentos, \citeonline{hotta} faz uma comparação entre a morfologia obtida com a disposta na literatura, encontrando semelhanças e validando a análise qualitativa de aquaplanagem em seu escorregamento submarino (Figura \ref{fig:pv_aquaplanagem_hotta}). Especificamente, ele utiliza a caracterização da aquaplanagem detalhada por Parker et. al. \cite{mohrig_98} como ponto de partida de seu estudo.
+
+\begin{figure}[H]
+	\centering
+	\caption{A - Caracterização da aquaplanagem do fluxo conforme descrito por Parker et. al. \cite{mohrig_98}; B - Aquaplanagem observada no ensaio w90\_p0.9 \cite{pelissaro2017estudo}.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/aquaplanagem_hotta.png}
+	\label{fig:pv_aquaplanagem_hotta}
+	\fonte{\citeonline{hotta}}
+\end{figure}
+
+Para análise quantitativa, foi utilizado o fluxograma na Figura \ref{fig:pv_fluxograma}, através da verificação dos números adimensionais de Reynolds e de Froude. Com esses valores é possível classificar o comportamento do fluxo submarino simulado.
+
+\begin{figure}[H]
+	\centering
+	\caption{Fluxograma utilizado para caracterização do fluxo submarino.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/fluxograma.eps}
+	\label{fig:pv_fluxograma}
+	\fonte{Inspirado em \citeonline{hotta}.}
+\end{figure}
+
+\subsubsection{Experimentos numéricos de Hotta}
+
+O autor optou por realizar simulações primárias para determinar qual método numérico iria utilizar posterior para seus estudos. Foi elaborada uma simulação utilizando MPM e outra SPH (\textit{Smooth Particle Hydrodynamics}) (Figura \ref{fig:pv_comparativo_hotta}). Acredita-se que pelo fato do SPH ser um método voltado para simulação numérica com a presença de fluidos e com uma vasta documentação na literatura, foi possível obter resultados mais favoráveis em um primeiro momento. Entretanto como o próprio autor deixa evidente, a utilização do MPM para simulação de problemas dessa natureza não foi descartada, sugerindo ajustes dos parâmetros utilizados.
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação das simulações numéricas utilizando SPH e MPM.}
+	\includegraphics[width=1\textwidth]{dados/figuras/comparativo_hotta.png}
+	\label{fig:pv_comparativo_hotta}
+	\fonte{\citeonline{hotta}}
+\end{figure}
+
+Diante da escolha do SPH, foram conduzidos 3 simulações, variando entre si a tensão de escoamento e a viscosidade imposta à lama, como mostra a Tabela \ref{tab:pv_ensaios_hotta}.
+
+\begin{table}[H]
+	\caption{Tabela com parâmetros utilizados nas simulações com SPH.}
+	\begin{tabular}{c|c|c|c|c} \hline
+		\textbf{Ensaio} & \textbf{m} & \textbf{n} & \textbf{Tensão de escoamento (Pa)} & \textbf{Viscosidade (Pa.s)} \\ \hline
+		w100\_p0.8      & 100        & 1          & 200                                & 4,57                        \\ \hline
+		w90\_p0.9       & 100        & 1          & 231                                & 5,89                        \\ \hline
+		w85\_p1.1       & 100        & 1          & 300                                & 4,05                       
+\\ \hline
+	\end{tabular}
+	\label{tab:pv_ensaios_hotta}
+	\fonte{\citeonline{hotta}}
+\end{table}
+
+Na simulação numérica foi utilizada uma caixa com dimensões distintas interligadas por uma abertura entre elas (Figura \ref{fig:pv_caixa_hotta}). A caixa com lama tem dimensão de 40 cm x 40 cm. A caixa de rampa com água tem 1,1 m de comprimento e uma rampa de 5 graus.
+
+\begin{figure}[H]
+	\centering
+	\caption{Caixa utilizada para simulação com SPH.}
+	\includegraphics[width=1\textwidth]{dados/figuras/modelo_hotta_pv.eps}
+	\label{fig:pv_caixa_hotta}
+	\fonte{\citeonline{hotta}}
+\end{figure}
+
+Uma metodologia utilizada por \citeonline{hotta} e que será replicada futuramente nas simulações de \citeonline{santos} é a abertura variável entre as caixas e a velocidade inicial em x da lama (Tabela \ref{tab:pv_vx_hotta}). Esses parâmetros são definidos a partir da altura e velocidade do fluxo no ponto do primeiro transdutor, tornando então esse o ponto de partida do fluxo numérico. Acreditamos que aplicando essa metodologia, conseguiremos validar quantitativamente as outras simulações.
+
+\begin{table}[H]
+	\centering
+	\caption{Tabela com as condições iniciais impostas na modelagem numérica.}
+	\begin{adjustbox}{width=1\textwidth}
+	\begin{tabular}{c|c|c|c|c}
+	\hline
+		\textbf{Ensaio} & \textbf{Velocidade inicial em x (fluxo)} & \textbf{Dimensão de abertura entre as caixas} & \textbf{Altura da coluna de lama} & \textbf{Altura da coluna d'água} \\ \hline
+		w100\_p0.8      & 1,00 m/s        & 4,0 cm          & 20 cm                                & 15 cm                        \\ \hline
+		w90\_p0.9       & 0,40 m/s        & 1,5 cm          & 20 cm                                & 15 cm                        \\ \hline
+		w85\_p1.1       & 0,09 m/s        & 1,2 cm          & 20 cm                                & 15 cm                       
+\\ \hline
+	\end{tabular}
+	\end{adjustbox}
+	\label{tab:pv_vx_hotta}
+	\fonte{\citeonline{hotta}}
+\end{table}
+
+Ao simular os três ensaios propostos, foi possível obter diferentes padrões de escorregamento submarino. Para o ensaio w85\_p1.1, não ocorreu uma força ascendente significativa do fluido na lama, não conseguindo provocar o levantamento da cabeça do mesmo, logo, não houve aquaplanagem, como pode ser visto na Figura \ref{fig:pv_w85}.
+
+\begin{figure}[H]
+	\centering
+	\caption{Modelagem numérica para simular o comportamento do material no ensaio centrífugo w85\_p1.1. Tempo transcorrido no modelo numérico, t = 0,15 s (a) Velocidade horizontal da lama, (b) velocidade vertical da fase aquosa.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/w85.png}
+	\label{fig:pv_w85}
+	\fonte{\citeonline{hotta}}
+\end{figure}
+
+Já no caso w90\_p0.9, diferentemente da simulação anterior, teve uma saída mais turbulenta do compartimento onde estava armazenada, decorrente de variações na velocidade da porção superior do fluido, causadas pela força de arrasto da iteração com o meio aquoso. Outra característica importante para o estudo proposto é o levantamento da cabeça do fluido causado pela entrada de água na porção inferior do deslizamento, provocando uma força acendente e consequentemente o fenômeno de aquaplanagem, como pode ser visto na Figura \ref{fig:pv_w90}.
+
+\begin{figure}[H]
+	\centering
+	\caption{Modelagem numérica para simular o comportamento do material no ensaio centrífugo w90\_p0.9. Tempo transcorrido no modelo numérico, t = 0,08 s (a) Velocidade horizontal da lama, (b) velocidade vertical da fase aquosa.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/w90.png}
+	\label{fig:pv_w90}
+	\fonte{\citeonline{hotta}}
+\end{figure}
+
+No caso w100\_p0.8, com a imposição de uma velocidade inicial maior (1 m/s) e uma abertura maior entre as caixas, o fluxo se inicia com uma elevação da parte frontal e turbulência devido a entrada e mistura de água na lama, além de um desprendimento de material na região de turbilhonamento, como pode ser visto na Figura \ref{pvw100}.
+
+\begin{figure}[H]
+	\centering
+	\caption{Modelagem numérica para simular o comportamento do material no ensaio centrífugo w100\_p0.8. Tempo transcorrido no modelo numérico, t = 0,10 s (a) Velocidade horizontal da lama, (b) velocidade vertical da fase aquosa.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/w100.png}
+	\label{pvw100}
+	\fonte{\citeonline{hotta}}
+\end{figure}
+
+\subsubsection{Resultados preliminares}
+
+Uma das grandes etapas em simulações numéricas com o MPM onde utiliza-se fluidos em um estado dinâmico é assegurar que ele parta do repouso, para isso precisa-se realizar a etapa de acomodação da água. A acomodação é feita com a criação das partículas de água na mesma posição onde elas serão utilizadas posteriormente, em seguida é aplicado um algoritmo onde ocorre a dissipação de energia de maneira gradual, fazendo com que a água chegue ao estadio acomodado. Em seguida foram realizadas diversas simulações utilizando-se da metodologia da referência, entretanto sempre ficou evidente a constante necessidade de aprimoramente no refinamento da discretização do sistema, seja pelo aumento no número de elementos ou de partículas. Um melhor refinamento é necessário para que a lama consiga passar pela abertura entre as caixas, para que haja um contato correto da lama com o fluido e para o cálculo correto das forças normais no sistema.
+
+Ainda na fase de estudos paramétricos onde são realizadas diversas simulações com parâmetros distintos, percebeu-se que o fluxograma de trabalho convencional adotado não era eficiente o suficiente para a realização do trabalho em tempo hábil, isso se dá pelo fato de que a implementação do MPM utilizado não conta com um \textit{solver} estático, apenas dinâmico. Portanto a etapa de acomodação do sistema tem um custo computacional elevadíssimo para sua correta execução, dificultando um pouco os desenvolvimentos até o momento.
+
+Com esses ajustes realizados, foi possível verificar que a lama desliza de maneira coerente com o exemplo w85\_p1.1, onde não ocorre aquaplanagem. Diante de nossos estudos, foi percebido que a aquaplanagem não pode ocorrer sem a presença de fluido, ou seja, utilizando apenas a densidade submersa na lama, isso se dá pelo fato da ausência de um fluido que faça uma pressão ascendente na cabeça do deslizamento, elevando-o, fazendo com que ocorra aquaplanagem (Figura \ref{fig:pv_simulaca_hotta_sem_agua}).
+
+\begin{figure}[H]
+	\centering
+	\caption{Resultado numérico obtido na simulação numérico do experimento de \citeonline{hotta} sem a modelagem da água no segundo compartimento.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/LCCV_hotta_semagua.png}
+	\label{fig:pv_simulaca_hotta_sem_agua}
+	\fonte{Autor}
+\end{figure}
+
+Uma vez validada a capacidade de simulação do problema sem a água, fluido foi modelado no sistema. Contudo, essa técnica ainda necessita de ajustes. Realizamos a metodologia de iniciar por modelagens menos discretizadas. Através dessas simulações, foi possível perceber que a iteração da lama com a água ocorre de maneira condizente com a física do problema, entretanto ainda existem vazios no contato entre a água e a lama pois ainda é necessária a melhor discretização do sistema, ou seja, uma malha com elementos menores e mais partículas, elevando ainda mais o custo computacional do sistema. Outra dificuldade enfrentada é o fato de que a água não está sendo modelada com os parâmetros corretos para o modelo. Portanto, é necessário um estudo paramétrico da água para se chegar aos parâmetros corretos à modelagem. Todos esses ajustes requerem um tempo maior de simulação, na ordem de 10 vezes a mais, o que faz com que esse tipo de estudo absorva um tempo maior para ser desenvolvido de maneira correta.
+
+Das simulações realizadas com os ajustes, podemos destacar a da Figura \ref{fig:pv_simuacao_hotta_com_agua}. Nessa simulação é possível observar um princípio de aquaplanagem logo ao passar pela abertura entre as caixas, o que nos dá bons indícios de que a simulação ocorrerá de maneira satisfatória, entretanto é necessário ainda um melhor estudo dos parâmetros físicos do material no modelo reológico de \textit{Herschel-Bulkley-Papanastasiou} (HBP).
+
+\begin{figure}[H]
+	\centering
+	\caption{Resultado numérico obtido na simulação numérico do experimento de \citeonline{hotta} com a modelagem da água no segundo compartimento.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/LCCV_hotta.png}
+	\label{fig:pv_simuacao_hotta_com_agua}
+	\fonte{Autor}
+\end{figure}
+
+\section{Acomodação e remapeamento}
+
+Como citado na seção sobre os experimentos de Hotta, é necessário uma acomodação prévia do sistema para que possa ocorrer a simulação da dinâmica. O fluxo de trabalho prévio era ineficiente pois é utilizado um \textit{solver} dinâmico para simular a acomodação, um problema quasi-estático. Levando em consideração que o problema de acomodação é, de certa forma, simples, tornou possível a aplicação de uma metodologia diferente.
+
+Em simulações computacionais utilizando o MPM a quantidade de elementos na malha e o número de partículas influenciam de maneira significativa no custo computacional. Devido ao fato de que os problemas se encontram em fase de ajuste de parâmetros, são necessárias várias simulações distintas com uma grande quantidade de elementos de malha e partículas, o que leva a um grande problema, sempre que for feita qualquer alteração nos parâmetros físicos do material, é necessária uma nova acomodação para a simulação do problema dinâmico. A simulação de acomodação com os parâmetros atuais dura cerca de 90 horas. Portanto, fica evidente a necessidade de uma nova abordagem para contornar esse problema.
+
+O novo fluxo de trabalho (Figura \ref{fig:remaping_flux}) toma vantagem da simplicidade do problema quasi-estático de acomodação e da etapa de interpolação do método do MPM. A simulação de acomodação é feita com uma discretização mais pobre, ou seja, com uma quantidade menor de elementos e partículas, obviamente o custo computacional é altamente reduzido, passando de 90 horas para cerca de 15 minutos. Após o sistema atingir o estado final, é gerado um \textit{output} do estado final das partículas. É criado então um novo arquivo de simulação com a discretização final a ser utilizada no problema dinâmico. Os dados das partículas da simulação menos discretizada são importados por um script em python onde eles ficam armazenados na memória e são interpolados para os nós da malha, em seguida se importa as posições das novas partículas e utilizando o método dos mínimos quadrados, esses dados são interpolados para as novas partículas que estão prontas para a simulação dinâmica do problema. Com a utilização dessa metodologia o tempo total até o estado final de acomodação foi reduzido de cerca de 90 horas para cerca de 30 minutos (15 minutos para simular mais 15 minutos para interpolação).
+
+\begin{figure}[H]
+	\centering
+	\caption{Fluxograma da metodologia proposta com a acomodação de uma simulação menos discretizada e interpolação para uma simulação com melhor discretização.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_flux.eps}
+	\fonte{Autor}
+	\label{fig:remaping_flux}
+\end{figure}
+
+Entretanto como essa foi uma metodologia nova e não se encontrou referência na literatura, é necessário tomar cuidado e validar essa estratégia. Foram feitas validações distintas, são elas:
+
+\begin{itemize}
+\item Validação 1: comparação de estado acomodado com discretização pior e interpola-se o resultado para a mesma simulação. Posteriormente sendo feita a comparação da simulação dinâmica;
+\item Validação 2: comparação do estado estático entre um sistema acomodado com a metodologia antiga e a nova. Posteriormente sendo feita a comparação da simulação dinâmica.
+\end{itemize}
+
+Nas validações serão utilizados 2 tipos de discretização, um com 4 e outro com 16 partículas por elemento, essas discretizações serão referidas apenas por D1 e D2.
+
+\subsection{Validação 1}
+
+Primeiro é necessário validar a interpolação que está sendo utilizada, para isso é necessário utilizar apenas esse módulo da nova metodologia. Foi realizada uma simulação de acomodação com a discretização D1, então é aplicada a metodologia proposta, entretanto na interpolação é feita para as mesmas partículas já simuladas (Figura \ref{fig:remaping_flux_validation}), ou seja, da nova metodologia foi utilizada apenas a seção da interpolação.
+
+\begin{figure}[H]
+	\centering
+	\caption{Fluxograma da metodologia proposta utilizada para validação da interpolação com a acomodação de uma simulação menos discretizada e interpolação para o mesmo \textit{set} de partículas.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_flux_validation.eps}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation}
+\end{figure}
+
+Comparando o arquivo de saída do \textit{script} com a saída original da simulação vemos que os resultados são muito semelhantes. O próximo passo é realizar uma comparação da simulação dinâmica entre esses dois arquivos, feita essa análise, foi constatado que as simulações são praticamente iguais, portanto, a interpolação dessa metodologia está validada.
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação do estado acomodado das partículas para demonstrar a eficácia da interpolação da nova metodologia proposta.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_validation_1_static.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_1_static}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação da simulação dinâmica do problema, evidenciando a grande semelhança entre ambas as simulações.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_validation_1_dinamic.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_1_dinamic}
+\end{figure}
+
+
+\subsection{Validação 2}
+
+A próxima validação realizada é feita utilizando a nova metodologia por completo, ou seja, é feita a acomodação com uma discretização D1 e o resultado é interpolado para uma nova simulação com discretização D2.
+
+Comparando os resultados existe uma leve diferença entre ambas as acomodações, entretanto elas seguem o mesmo comportamento com uma leve diferença nos valores que pode ser visto através da diferença de cor. É seguido então para a comparação da simulação dinâmica de ambos os arquivos acomodados. Comparando os resultados dinâmicos também percebemos leves diferenças na resposta com vantagem para o modelo interpolado por conter mais partículas o problema tem menos espaços vazios, entretanto como dito anteriormente, ambas as simulações seguem com o mesmo comportamento, apenas com diferenças pontuais.
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação do estado acomodado das partículas para demonstrar a eficácia da interpolação da nova metodologia proposta.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_validation_2_static.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_2_static}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação da simulação dinâmica do problema, evidenciando a grande semelhança entre ambas as simulações.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_validation_2_dinamic.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_2_dinamic}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação da simulação dinâmica do problema, evidenciando a grande semelhança entre ambas as simulações.}
+	\includegraphics[width=1\textwidth]{dados/figuras/remaping_validation_2_dinamic_water.png}
+	\fonte{Autor}
+	\label{fig:remaping_flux_validation_2_dinamic}
+\end{figure}
+
+Diante do exposto nas validações a nova metodologia se mostrou capaz de sobrepassar o problema do custo computacional para realização de um estudo paramétrico correto e sem perda de qualidade. De agora em diante o fluxo de trabalho adotará esse método de acomodação do sistema antes da simulação dinâmica.
+
+\section{Experimentos de fluido}
+
+Para um melhor entendimento do comportamento de fluidos em simulações utilizando o MPM foram realizadas simulações numéricas de experimentos bem documentados na literatura. Foram escolhidos dois exemplos amplamente utilizados como \textit{benchmarks}, um deles é o \textit{Dam-Break} de uma coluna de água para verificação do comportamento da água em movimento livre \cite{koshizuka1996moving, bonet2004variational, greaves2004simulation, idelsohn2003lagrangian, dal2017validation}, já o outro é um experimento de comporta flexível para verificação da interação fluido/estrutura que é um dos objetivos na simulação de escorregamentos submarinos onde há a interação da lama com a água.
+
+Para simulação dinâmica de fluidos, foi utilizada a equação de estado de Cole, dada por:
+
+\begin{equation}
+	P = B \left[ \left(\frac{\rho}{rho_0}\right)^\gamma - 1\right],
+\end{equation}
+
+\noindent onde $P$ é a pressão do fluido, $\rho$ é a densidade do fluido, $\rho_0$ é a densidade inicial do fluido, $\gamma$ é o índice adiabático, onde em todas as simulações será usado $\gamma = 7$, pois o fluido é simulado como quase incompressível \cite{monaghan2012smoothed}. O módulo volumétrico ($B$) é dado por:
+
+\begin{equation}
+	B = \frac{\rho_0 c^2}{\gamma},
+\end{equation}
+
+\noindent onde $c$ é a velocidade do som atribuida ao fluido. Um ponto importante a ser falado é o fato de que a velocidade do som utilizada não é a real, isso se dá pelo fato de que quanto maior for a velocidade do som, maior será o módulo volumétrico e consequentemente menor deverá ser o incremento de tempo para que a simulação seja estável, então para contornar esse problema é necessário que usemos um valor de velocidade do som menor, mas que mantenha características similares ao valor real de $c = 340,29 m/s$.
+
+\subsection{Dam-Break}
+
+O experimento de Dam-Break da água foi baseado em \citeonline{cruchaga}. Na referência foram utilizadas experimentações físicas e numéricas para calibrar o parâmetro de fluidos. Foram realizadas simulações de água e shampoo, para variar a viscosidade do fluido, entretanto o presente trabalho se ateve a simulação de água.
+
+A simulação física foi realizada em uma caixa com as dimensões determinadas (Figura \ref{dambreak_box}), suas paredes foram feitas de material com atrito baixo para que não haja influência sobre a água. A caixa é dotada de uma portão com movimentação mecânica em velocidade média de $0.86 m/s$ para que a água seja liberada e assim ocorra o escorregamento. Cruchaga realiza o experimento com duas proporções entre altura e base da coluna de fluido, foi escolhida a proporção de 2:1 (altura:base).
+
+\begin{figure}[H]
+	\centering
+	\caption{Esquema utilizdo para simulação numérica do experimento de \citeonline{cruchaga}}
+	\includegraphics[width=0.7\textwidth]{dados/figuras/db_esquema.eps}
+	\fonte{Autor}
+	\label{dambreak_box}
+\end{figure}
+
+\subsubsection{Resultados preliminares}
+
+Foram realizadas simulações variando a velocidade do som e o módulo volumétrico da água, além da dimensão da malha e do número de partículas na simulação. O módulo volumétrico ($K$) foi assumido como uma função da velocidade do som ($v_{som}$) e da densidade da água ($\rho_{agua}$) ( Equação \ref{eq:k_agua}).
+
+\begin{equation}
+	K = \rho_{agua} v_{som}^2
+	\label{eq:k_agua}
+\end{equation}
+
+Já a velocidade do som foi baseada em \citeonline{dal2017validation}, onde utiliza-se a hipótese de que a velocidade do som não ultrapassa 10 vezes o valor da velocidade máxima ($v_{max}$) de quando se iguala a energia cinética ($E_c$) e a energia potencial gravitacional ($E_{pg}$), o desenvolvimento dessa igualdade é dado na Equação \ref{eq:ecepg}.
+
+\begin{equation}
+\begin{split}
+	E_c =  E_{pg} \; \Rightarrow \;	\frac{m v_{max}^2}{2} = m g h \\
+	v_{max} = \sqrt{2 g h}
+\end{split}
+\label{eq:ecepg}
+\end{equation}
+
+Entretanto para ter uma melhor liberdade quanto aos parâmetros, o fator de multiplicação de $v_{max}$ foi trocado de 10 por $\alpha$, onde esse valor foi variado em um estudo paramétrico para tentar chegar a resposta dada pelo experimento físico de Cruchaga. Portanto, a velocidade do som é dada pela Equação \ref{eq:v_som}.
+
+\begin{equation}
+	v_{som} = \alpha v_{max} \; \Rightarrow \; v_{som} = \alpha \sqrt{2 g h}
+	\label{eq:v_som}
+\end{equation}
+
+Após diversas simulações com vários parâmetros distintos chegou-se a conclusão de que para uma melhor simulação do comportamento da água, independentemente de qualquer parâmetro físico necessita-se de um grande número de elementos na malha e cerca de 25 partículas por elemento, sendo o número de partículas muitas vezes mais importante do que o de elementos, uma vez que com o grande dinamismo do problema, pode ocorrer a subrepresentação de um elemento, contendo apenas uma partícula que se afastou das demais, uma vez ocorrido isso, os valores nodais daquele elemento não são mais confiáveis.
+
+Variando $\alpha$ na velocidade do som na água foi percebido que quanto maior o seu valor, mais rígida é a água, foi percebido que variando o valor de $\alpha$ entre 5 e 15 obtém-se bons resultados e semelhantes aos da literatura, possibilitando uma "margem de segurança" na mudança desses valores em problemas futuros
+
+Os dados utilizados na simulação foram:
+
+\begin{table}[H]
+\centering
+\begin{tabular}{c|c}
+\hline
+\textbf{Dado}                  & \textbf{Valor}               \\ \hline
+$\rho_{agua}$         & $1000 \; kg/m^3$    \\ \hline
+$g$                   & $9.81 \; m/s^2$    \\ \hline
+$\alpha$              & $10$                     \\ \hline
+$h$                   & $0.228 \; m$               \\ \hline
+$L_{elemento}$        & $0.05 \; m$                \\ \hline
+\textit{Quantidade de partículas por elemento} & $25$  \\ \hline
+$\Delta t_{crítico}$     & $0.2$       \\ \hline    
+\end{tabular}
+\end{table}
+
+Comparando a simulação obtida utilizando o MPM na Figura \ref{fig:dambreak_comparison} é possível perceber a grande semelhança entre o experimento físico conduzido por Cruchaga. Alguns problemas ainda estão presentes como a necessidade de um maior número de partículas, pois, como dito anteriormente, devido ao sistema ser altamente dinâmico alguns elementos ficam com poucas partículas, subrepresentando o problema.
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação da simulação de um experimento de \textit{dam-break} em MPM com a referência \cite{cruchaga} ao longo do tempo. O fluido em laranja se trata de água colorida e o azul é a representação computacional da água.}
+	\includegraphics[width=1\textwidth]{dados/figuras/dambreak_comparison.png}
+	\fonte{Autor}
+	\label{fig:dambreak_comparison}
+\end{figure}
+
+Analisando graficamente a resposta (Figura \ref{fig:dambreak_graphs}), temos a concordância do que foi mostrado na Figura \ref{fig:dambreak_comparison}, ou seja, que o experimento numérico está condizente com o experimento realizado por \citeonline{cruchaga}, entretanto os gráficos tem algumas instabilidades devido às partículas se soltaram das demais e acabaram em elementos vazios, daí em diante o comportamente dessas partículas é distinto das demais. Os valores de deslocamento são normalizados em função da base da coluna de água, ou seja, todos os valores obtidos na simulação foram divididos por $0.114$.
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação gráfica entre o experimento \textit{dam-break} de referência e o simulado utilizando MPM.}
+	\includegraphics[width=1\textwidth]{dados/figuras/dambreak_graphs.png}
+	\fonte{Autor}
+	\label{fig:dambreak_graphs}
+\end{figure}
+
+Visto a qualidade da resposta conseguida pela simulação e o aprendizado com o estudo paramétrico, decidiu-se tomar essa etapa como concluída e passar para a próxima etapa de calibração de parâmetros do fluido, o próximo passo é validar a interação fluido e estrutura.
+
+\subsection{Comporta flexível}
+
+Após validação da simulação numérica da água em um problema de \textit{dam-break}, decidiu-se realizar o estudo paramétrico do fluido utilizando uma simulação baseada em \citeonline{yang2016}. Em seu artigo, Yang utilizou experimentos físicos de \citeonline{antoci2007numerical} para validar a sua proposição de uma variação do método SPH clássico. 
+
+O experimento consiste de maneira similar ao \textit{dam-break}, entretanto a coluna de água, para escorrer, deve passar por um portão flexível que se movimenta apenas na parte inferior, pois a superior está presa (Figura \ref{fig:flex_scheme}). O deslocamento da base do portão depende da força que a água exerce no mesmo. Todos os deslocamentos são anotados e posteriormente comparados com os resultados da simulação numérica para validação.
+
+\citeonline{yang2016} já determina alguns dos parâmetros que foram utilizados e podem ser aplicados na formulação do MPM, outros foram determinados tomando o portão feito de borracha e a Equação \ref{eq:k_agua}. Os parâmetros utilizados na simulação podem ser vistos na Tabela \ref{tab:pv_flex}.
+
+\begin{table}[H]
+\centering
+\caption{Tabela de dados utilizado na validação da interação água e estrutura}
+\begin{tabular}{c|c}
+																			\hline
+\textbf{Dado}                  & \textbf{Valor}               			\\ \hline
+\multicolumn{2}{c}{\textbf{Água}} 										\\ \hline
+$\rho$ - \textit{densidade}        & $1\mathrm{e}{3} \; kg/m^3$    				\\ \hline
+$\nu$ - \textit{viscosidade dinâmica}          & $1\mathrm{e}{-3} \; kg/s/m$ 		\\ \hline
+$v_{som}$ - \textit{velocidade do som}			  & $50.0 \; m/s$ 		\\ \hline
+$K$ - \textit{módulo volumétrico} & $2\mathrm{e}{6} \; N/m^2$ 						\\ \hline
+\multicolumn{2}{c}{\textbf{Portão}}										\\ \hline
+$E$ - \textit{módulo de elasticidade}		  & $1.2\mathrm{e}{7} \; N/m^2$ 		\\ \hline
+$\rho$ - \textit{densidade}  & $1.1\mathrm{e}{3} \; kg/m^3$ 						\\ \hline
+$\nu$ - \textit{poisson}   & $0.4$ 										\\ \hline
+\multicolumn{2}{c}{\textbf{Geral}} 										\\ \hline
+$g$ - \textit{gravidade}                   & $9.81 \; m/s^2$    		\\ \hline
+$L_{elemento}$        & $0.025 \; m$                					\\ \hline
+\textit{Quantidade de partículas por elemento} & $25$  					\\ \hline    
+\end{tabular}
+\fonte{Autor}
+\label{tab:pv_flex}
+\end{table}
+
+\begin{figure}[H]
+	\centering
+	\caption{Esquema utilizdo para simulação numérica do experimento de \citeonline{antoci2007numerical}.}
+	\includegraphics[width=.6\textwidth]{dados/figuras/flex_esquema.eps}
+	\fonte{Autor}
+	\label{fig:flex_scheme}
+\end{figure}
+
+\subsubsection{Validação}
+
+A comparação entre o resultado experimental de referência pode ser visto na Figura \ref{fig:flex_comparison}. O experimento foi conduzido utilizando os parâmetros na Tabela \ref{tab:pv_flex}. Foram utilizados tamanhos de elemento baseados na espessura do portão ($5 cm$), foi percebido que um tamanho de elemento de $2.5 cm$ é suficiente e tamanhos de elementos menores não geram necessariamente respostas melhores quando analisamos graficamente os resultados do experimento.
+
+A coluna de água é colocada em pressão hidrostática e então liberada, após isso ocorre a interação do fluido com o portão, onde o mesmo tende a voltar ao seu estado original e a água tende a escorrer por baixo dele.
+
+A análise qualitativa do experimento não é de grande ajuda na calibração fina dos parâmetros pois falta uma referência mais detalhada. Utilizando os dados de deslocamento do portão no experimento de \citeonline{antoci2007numerical} é possível verificar se a simulação está condizente com a realidade. O deslocamento do portão na simulação numérica é calculado como uma média do deslocamento nas partículas da base do portão para evitar uma influência maior das partículas das quinas. Os resultados obtidos foram satisfatórios pois como pode ser visto na Figura \ref{fig:flex_graphs}, os dados experimentais e numéricos estão próximos e seguem a mesma tendência.
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação dos experimentos físicos conduzidos por \citeonline{antoci2007numerical} com as simulações computacionais realizadas para validação desse experimento.}
+	\includegraphics[width=.8\textwidth]{dados/figuras/flex_comparison.png}
+	\fonte{Autor}
+	\label{fig:flex_comparison}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\caption{Comparação gráfica entre o experimento de referência da comporta flexível e o simulado utilizando MPM.}
+	\includegraphics[width=1\textwidth]{dados/figuras/flex_graphs.png}
+	\fonte{Autor}
+	\label{fig:flex_graphs}
+\end{figure}
+
+Diante dos resultados obtidos nas validações e aprendizados dos experimentos de fluidos, concluiu-se o objetivo de entender a influência dos parâmetros físicos da água nas simulações numéricas.

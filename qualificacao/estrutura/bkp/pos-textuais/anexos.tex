@@ -1,0 +1,388 @@
+% ANEXO------------------------------------------------------------------------
+
+\begin{anexosenv}
+\partanexos
+
+% Primeiro anexo---------------------------------------------------------------
+\chapter{TEORIA DA ELASTICIDADE}     % edite para alterar o título deste anexo
+\label{chap:anexoA}
+
+O Anexo a seguir sobre Teoria da elasticidade tem como referência \citeonline{landau}. 
+
+Nesse anexo será utilizada a notação indicial, introduzida por Einstein, que nada mais é que uma forma mais compacta de representar manipulações de sistemas de equações. Tomemos como exemplo um vetor qualquer de velocidades $v$, onde $v = (v_x, v_y, v_z)$, ao se utilizar da notação indicial pode-se representar qualquer um de seus elementos por um sobrescrito ou subscrito $i$, onde $i = x, y, z$, logo o vetor de velocidade pode ser escrito simplesmente como $v_i$. Portanto, quando usamos esse tipo de notação simplificamos a demonstração de operações matemáticas, como o produto escalar entre dois vetores, onde $v . v = v_x v_x + v_y v_y + v_z v_z$, toda essa expressão pode ser escrita como um somatório $\sum_{i=1}^3 v_i v_i$, que, através da notação indicial, pode ser reduzido a $v_{ii}$.
+
+Corpos sólidos exibem deformação quando submetidos a forças externas, podendo alterar sua forma e volume. Portanto, essa deformação que foi causada por forças externas pode ser descrita matematicamente ao se comparar as posições de elementos do corpo sólido antes e depois da aplicação da força. Tomando como análise a Figura \ref{fig:def}, temos que a posição da esfera vermelha no instante arbitrário $t$ pode ser definida por um vetor posição $x_i$ (com as componentes $x_1, x_2$ e $x_3$). Quando o corpo sólido sofre uma deformação, a posição da esfera vermelha é alterada, seu novo vetor de posição é chamado de $x_i^{'}$. O deslocamento do elemento devido a deformação é dado pelo vetor $u_i$.
+
+\begin{equation} \label{eq:el1}
+u_i = x_i^{'} - x_i.
+\end{equation}
+
+\begin{figure}[htb!]
+\centering
+\caption{Representação da deformação em um corpo sólido.}
+\includegraphics[width=.5\textwidth]{./dados/figuras/AnexoAdef1.png} 
+\fonte{Elaborada pelo autor}
+\label{fig:def}
+\end{figure}
+
+Como o vetor $u_i$ é uma função de $x_i$, portanto a deformação do corpo pode ser determinada matematicamente. A diferença entre a posição na direção $i$ entre elementos distintos antes e depois da deformação é dada por $dx_i$. Quando um corpo é deformado a distância entre os pontos também é alterada, essa distância é dada por $dl = (dx_1, dx_2, dx_3)$ no primeiro instante, já no segundo ela é dada por $dl^{'} =  (dx_1^{'}, dx_2^{'}, dx_3^{'})$. Tomando como exemplo os dois elementos pequenos mostrados na Figura \ref{fig:def}, temos que $dl = \sqrt{{dx_1}^2 + {dx_2}^2 + {dx_3}^2}$ é a distância entre os elementos antes da deformação e após a deformação a distância entre os mesmos dois elementos é dada por $dl^{'} =  \sqrt{{dx_1^{'}}^2 + {dx_2^{'}}^2 + {dx_3^{'}}^2}$. Partindo da Equação \ref{eq:el1}, podemos reescrever os termos da seguinte maneira, $dl^2 = dx_i^2$, ${dl^{'}}^2 = {dl^{'}}^2 = (dx_i + du_i)^2$. Substituindo $du_i = (\partial u_i / \partial x_k) dx_k$, ${dl^{'}}^2$ pode ser reescrito como:
+
+\begin{equation} \label{eq:el2}
+\begin{aligned}
+{dl^{'}}^2 = dl^2 + 2 \frac{\partial u_i}{\partial x_k} dx_i dx_k + \frac{\partial u_i}{\partial x_k} \frac{\partial u_i}{\partial x_l} dx_l dx_k \;  \Rightarrow 
+\\
+{dl^{'}}^2 = dl^2 + (\frac{\partial u_i}{\partial x_k} + \frac{\partial u_i}{\partial x_k})dx_i dx_k + \frac{\partial u_i}{\partial x_k} \frac{\partial u_i}{\partial x_l} dx_l dx_k \;  \Rightarrow 
+\\
+{dl^{'}}^2 = dl^2 + (\frac{\partial u_i}{\partial x_k} + \frac{\partial u_k}{\partial x_i})dx_i dx_k + \frac{\partial u_i}{\partial x_k} \frac{\partial u_k}{\partial x_i} dx_i dx_k \;  \Rightarrow 
+\\
+{dl^{'}}^2 = dl^2 + 2 u_{ik} dx_i dx_k.
+\end{aligned}
+\end{equation}
+
+Uma vez que utiliza-se a notação indicial, pode-se substituir, na parte da esquerda da Equação \ref{eq:el2}, os sufixos $i$ e $k$ no segundo termo, além dessa alteração, troca-se os sufixos $i$ e $l$ do terceiro termo. O tensor de deformações é definido por:
+
+%No TCC é melhor abrir essa conta. Coloca uma linha falando que vc consegue simetrizar o segundo termo, e mostrando o pq.
+
+%(Abre o termo se for necessário, explica que é um somatório em i e k, e ai mostra que a versão simetrizada é idêntica, só muda a notação indicial).
+
+\begin{equation} \label{eq:el3}
+\varepsilon_{ik} = \frac{1}{2} (\frac{\partial u_i}{\partial dx_k} + \frac{\partial u_k}{\partial dx_i} + \frac{\partial u_l}{\partial dx_i} \frac{\partial u_l}{\partial dx_k}) \;  \Rightarrow \;\varepsilon_{ik} = \frac{1}{2} (\frac{\partial u_i}{\partial dx_k} + \frac{\partial u_k}{\partial dx_i}).
+\end{equation}
+
+Em quase todos os casos estudados têm-se deformações pequenas. Como essas deformações são pequenas, $\frac{\partial u_i}{\partial dx_k}$, variação do deslocamento com a posição, também é pequeno. Portanto, a multiplicação de dois termos pequenos ($\frac{\partial u_l}{\partial dx_i} \frac{\partial u_l}{\partial dx_k}$) é muito menor do que $\frac{\partial u_i}{\partial dx_k}$, logo, pode ser removido da Equação \ref{eq:el3}.
+
+Por análise da Equação \ref{eq:el3}, com o uso da notação indicial, podemos trocar os subscritos $i$ por $k$ sem mudar o significado da equação, portanto o tensor $\varepsilon_{ik}$ é simétrico ($\varepsilon_{ik} = \varepsilon_{ki}$), portanto pode ser diagonalizado. A partir dessa condição, é possível alterar os eixos de coordenadas, fazendo com que as tensões ocorram apenas nos eixos principais. Como todo tensor simétrico pode ser diagonalizado \cite{steinbruch} o tensor de tensões é diagonalizável, a Equação \ref{eq:el2} é reescrita apenas com os termos $dx_i dx_i$:
+
+\begin{equation} \label{eq:el4}
+\begin{aligned}
+{dl^{'}}^2 = (\delta_{ik} + 2 \varepsilon_{ik}) dx_i dx_k \;  \Rightarrow 
+\\
+{dl^{'}}^2 = (\delta_{11} + 2 \varepsilon_{11} + \delta_{22} + 2 \varepsilon_{22} + \delta_{33} + 2 \varepsilon_{33}) dx_i dx_k \;  \Rightarrow
+\\
+{dl^{'}}^2 = (1 + 2\varepsilon^{(1)}){dx_1}^2 + (1 + 2\varepsilon^{(2)}){dx_2}^2 + (1 + 2\varepsilon^{(3)}){dx_3}^2.
+\end{aligned}
+\end{equation}
+
+Se o tensor $\varepsilon_{ik}$ for diagonalizado, $\varepsilon_{ik} = 0$, se $i \ne k$, portanto esses termos podem ser removidos da Equação \ref{eq:el4}. $\delta_{ik}$ é o delta de kronecker, onde:
+
+\begin{equation}
+\begin{aligned}
+\delta_{ik} = 1, \; se i=k;
+\\
+\delta_{ik} = 0, \; se i \ne k.
+\end{aligned}
+\end{equation}
+
+Pode-se observar pela Equação \ref{eq:el4}, que a deformação é uma soma de 3 termos independentes. Isso significa que a tensão em qualquer região do elemento pode ser descrita como um composto de 3 termos independetes mutualmente perpendiculares, nomeados de eixos principais do tensor de deformações. Cada um desses termos pode ser definido como uma simples deformação em sua direção correspondente. Para o primeiro termo, podemos escrevê-lo como ${dx_1^{'}} = \sqrt{1+2\varepsilon^{(1)}}$, os outros 2 termos são escritos de maneira análoga. De uma maneira geral, podemos considerar que $(dx_i^{'} - dx_i)/dx_i = \sqrt{1+2\varepsilon^{(i)}} - 1$.
+
+
+%explica quem ta zerando, mesma coisa feita anteriormente, diz que como dxi é muito pequeno dxi^2 é muito menor que dxi, desse modo da pra considerar ele 0, o mesmo é verdade pra dxi*dxj, etc... Se ficar melhor, vale ate apena abrir essa equação, mostrando linha por linha
+
+
+Para o cálculo do volume $dV^{'}$ (volume após a deformação), é preciso definir o valor do volume infinitesimal $dV$ que é definido pelo produto entre $dx_1, dx_2$ e $dx_3$. Enquanto $dV^{'}$ é, de maneira análoga, definido pelo produto entre $dx_1^{'}, dx_2^{'}$ e $dx_3^{'}$. O valor de $dx_i$ após a elongação é dado por ${dx_i}^{'} = (1+\varepsilon^{(i)})dx_i$.
+
+\begin{equation}\label{eqq}
+\begin{aligned}
+dV^{'} = [(1+\varepsilon^{(1)})dx_1] [(1+\varepsilon^{(2)})dx_2] [(1+\varepsilon^{(3)})dx_3] \; \Rightarrow
+\\
+dV^{'} = (1 + \varepsilon^{(1)}) + (1 + \varepsilon^{(2)}) + (1 + \varepsilon^{(3)}) = (1 + \varepsilon^{(1)} + \varepsilon^{(2)} + \varepsilon^{(3)}).
+\end{aligned}
+\end{equation}
+
+Como $dx_i$ é um valor muito pequeno $dx_i dx_i$ é um valor bem menor, portanto pode ser removido da equação, isso ocorre na passagem da primeira para a segunda linha na Equação \ref{eqq}. A soma de $\varepsilon^{(1)} + \varepsilon^{(2)} + \varepsilon^{(3)}$ pode ser substituída pela soma dos elementos da diagonal principal $\varepsilon_{ii} = \varepsilon_{11} + \varepsilon_{22} + \varepsilon_{33}$, portanto, $dV^{'}$ pode ser escrito como:
+
+\begin{equation} \label{eq:el5}
+dV{'} = dV (1 + \varepsilon_{ii}).
+\end{equation}
+
+Na teoria da elasticidade as forças moleculares tem um pequeno raio de alcance, estendendo-se apenas a sua vizinhança, portanto os elementos de dentro do meio não geram forças entre si (como por exemplo os elementos vermelho e amarelo, na Figura \ref{fig:def}), logo a força que atua sobre o meio pode ser entendida como uma força atuante na superfície do meio. Para fins didáticos, vamos considerar a força total em uma região como a soma de todas as forças que atuam nessa região, podendo ser escrito como $\int FdV$, onde $F$ é a força por unidade de volume e $FdV$ é a força em todo o volume $dV$. A força total pode ser dada como a soma de todas as forças que agem em determinada parte do corpo sólido, portanto essas forças agem na superfície e podem ser representadas como uma integral na superfície do elemento.
+
+%Portanto para qualquer parte do corpo, cada uma das três componentes de $\int F_i dV$ da resultante de toda a tensão interna pode ser transformada em uma integral de superfície. Através do uso do teorema da divergência, que diz que o fluxo externo de um campo vetorial que passa por uma superfície fechada pode ser dado como uma integral do volume da divergência sobre a região dentro da superfície \cite{aa}. Fazendo uma analogia ao problema da Força que atua sobre um volume de corpo qualquer, temos que, para satisfazer a condição do teorema da divergência, 
+
+%Por análise vetorial, se o escalar for a DIVERGÊNCIA de um vetor, a integral dele sobre um volume qualquer pode ser transformado em uma integral sobre a superfície. Portanto, o vetor $F_i$ pode ser escrito como:
+
+\begin{equation} \label{eq:el6}
+\begin{aligned}
+\int F_idV = \int \frac{\partial \sigma_{ik}}{\partial x_k} dV = \int \sigma_{ik} df_k \; \Rightarrow
+\\
+F_i = \partial \sigma_{ik} / \partial x_k.
+\end{aligned}
+\end{equation}
+
+\section{Lei de Hooke}
+
+Para que seja possível a aplicação de uma formulação geral para qualquer caso é necessário considerar que o corpo se deforma em pequenas quantidades. Fazendo uma analogia a problemas da termodinâmica, temos que a energia livre $F$ de um corpo é uma função do tensor de tensões. Como $F$ é um escalar, cada termo da expansão de $F$ também é um escalar. $F$ pode ser escrito em função de $\varepsilon_{ik}$. A expressão geral para a energia livre de um corpo isotrópico deformado é dado pela Equação \ref{eq:el7}, onde $\lambda$ e $\mu$ são coeficientes de \textit{Lamé}.
+
+\begin{equation} \label{eq:el7}
+F = F_0 + \frac{1}{2} \lambda \varepsilon_{ll}^2 = \mu \varepsilon_{ik}^2.
+\end{equation}
+
+Qualquer deformação no corpo pode ser representada como a soma de um cisalhamento puro e de uma compressão hidrostática. Portanto, $\varepsilon_{ik}$ pode ser escrito como:
+
+\begin{equation} \label{eq:el8}
+\varepsilon_{ik} = (\varepsilon_{ik} - \frac{1}{3} \delta_{ik}\varepsilon_{ll}) + \frac{1}{3} \delta_{ik}\varepsilon_{ll}.
+\end{equation}
+
+\noindent Onde o primeiro termo é referente ao cisalhamento pura e o segundo termo a pressão hidrostática. Substituindo a Equação \ref{eq:el8} na \ref{eq:el7}, temos:
+
+\begin{equation} \label{eq:el8}
+F = \mu (\varepsilon_{ik} - \frac{1}{3} \delta_{ik}\varepsilon_{ll})^2 + \frac{1}{2} K \varepsilon_{ll}^2.
+\end{equation}
+
+\noindent Onde $K$ e $\mu$ são o módulo volumétrico e módulo de cisalhamento, respectivamente. Sabendo que, através da relação geral da termodinâmica para determinar o tensor de tensões, temos que $\sigma_{ik} = \partial F / \partial \varepsilon_{ik}$. Portanto podemos escrever  o diferencial total $dF$ através da Equação \ref{eq:el9}.
+
+\begin{equation} \label{eq:el9}
+dF = K \varepsilon_{ll} d\varepsilon_{ll} + 2\mu(\varepsilon_{ik} - \frac{1}{3} \varepsilon_{ll}\delta_{ik})d(\varepsilon_{ik} - \frac{1}{3}\varepsilon_{ll}\delta_{ik}) \; \Rightarrow \; dF = [ K \varepsilon_{ll} d\varepsilon_{ll} + 2\mu(\varepsilon_{ik} - \frac{1}{3} \varepsilon_{ll}\delta_{ik})]d\varepsilon_{ik}.
+\end{equation}
+
+Portanto, o tensor de tensões por ser escrito como:
+
+\begin{equation} \label{eq:el9}
+\sigma_{ik} = K \varepsilon_{ll} d\varepsilon_{ll} + 2\mu(\varepsilon_{ik} - \frac{1}{3} \varepsilon_{ll}\delta_{ik}).
+\end{equation}
+
+Essa expressão determina o tensor de tensões em função do tensor de deformaçãos para um corpo isotrópico. Para determinar a fórmula inversa, ou seja, o tensor de deformações em função do tensor de tensões precisamos determinar o valor de $\sigma_{ii}$. Como a soma é nula para o segundo termo da Equação \ref{eq:el9}, temos que $\sigma_{ii} = 3K\varepsilon_{ii}$, portanto $\varepsilon_{ii} = \sigma_{ii}/3K$, substituindo esse valor de $\varepsilon_{ii}$ na Equação \ref{eq:el9}, tempos que o tensor de deformações em função do tensor de tensões é dado por:
+
+\begin{equation} \label{eq:el10}
+\varepsilon_{ik} = \delta_{ik}\sigma_{ll}/9K + (\sigma_{ik}-\frac{1}{3}\delta_{ik}\sigma_{ll})/2\mu.
+\end{equation}
+
+A relação $\varepsilon_{ii} = \sigma_{ii}/3K$, mostra que a mudança relativa de volume em qualquer deformação no corpo isotrópico depende apenas da soma $\sigma_{ii}$. A partir da Equação \ref{eq:el10} temos que a deformação é proporcional as forças aplicadas àquele corpo. Essa lei, válida para pequenas deformações, é chamada de Lei de Hooke.  
+
+De acordo com o Teorema de Euler, e pelo fator da energia livre $F$ ser quadrático no tensor de deformações, temos que $\varepsilon_{ik} \partial F / \partial \varepsilon_{ik} = 2F$, portanto:
+
+\begin{equation} \label{eq:el11}
+F = \frac{1}{2} \sigma_{ik} \varepsilon_{ik}.
+\end{equation}
+
+\section{Deformações Homogêneas}
+
+Consideremos um caso simples de deformação uniforme no qual o tensor de deformaçãos é constante ao longo de todo o volume do corpo. Utilizando o exemplo de uma simples extensão de um graveto (Figura \ref{fig:rod}) provocada por forças atuantes em suas extremidades no eixo $z$. Essas forças atuam de forma uniforme nas superfíceis das pontas do graveto, portanto podemos dizer que a tensão naquela área é $p$. Como a deformação é homogênea ao longo do corpo, o tensor de tensões $\sigma_{ik}$ também é constante, então pode ser determinado por condições de contorno. Como não existem forças atuantes nas laterais do graveto todas os componentes do tensor de tensões são 0, exceto por $\sigma_{zz}$. Portanto na superfície da ponta temos que $\sigma_{zz} = p$.
+
+\begin{figure}[htb!]
+\centering
+\caption{Representação da deformação de um graveto.}
+\includegraphics[width=1\textwidth]{./dados/figuras/rod2.png} 
+\fonte{Elaborada pelo autor}
+\label{fig:rod}
+\end{figure}
+
+Da Equação \ref{eq:el10} que relaciona os componentes do tensor de deformação aos do tensor de tensões, temos que todos todos os componentes de $\varepsilon_{ik}$ com $i \ne k$ são $0$. Os componentes da diagonal principal podem ser determinados através da Equação abaixo.
+
+\begin{equation} \label{eq:el12}
+\varepsilon_{xx} = \varepsilon_{yy} = -\frac{1}{3}(\frac{1}{2\mu}-\frac{1}{3K})p, \; \varepsilon_{zz} = \frac{1}{3} (\frac{1}{3K} + \frac{1}{\mu})p.
+\end{equation}
+
+A componente $\varepsilon_{zz}$ nos dá a extensão do graveto. O coeficiente $p$ é chamado de coeficiente de extensão, seu correspondente é o módulo de Young ($E$), portanto temos que $\varepsilon_{zz} = p/E$, logo podemos definir $E$ como:
+
+\begin{equation} \label{eq:el13}
+E = 9K\mu / (3K+\mu).
+\end{equation}
+
+Podemos relacionar as componentes $\varepsilon_{xx}$ e $\varepsilon_{yy}$ ao valor de poisson, uma vez que esses valores nos dão a deformação no eixo transversal a direção da força que foi aplicada. Logo, $\varepsilon_{xx} = -\nu \varepsilon_{zz}$, portanto:
+
+\begin{equation} \label{eq:el14}
+\nu = \frac{1}{2} (3K - 2\mu)/(3K + \mu).
+\end{equation}
+
+O aumento de volume no graveto é dado por $\varepsilon_{ii} = p/3K$. Já a energia livre do graveto alongado pode ser obtido diretamente da utilização da Equação \ref{eq:el11}. Uma vez que apenas $\sigma_{zz}$ não é $0$, temos que $F = \frac{1}{2} \sigma_{zz} \varepsilon_{zz}$, portanto:
+
+\begin{equation} \label{eq:el15}
+F = p^2 / 2E.
+\end{equation}
+
+Utilizando $E$ e $\sigma$ no lugar de $K$ e $\mu$. Temos que os coeficientes de \textit{Lamé} são dados, em termos de $E$ e $\nu$, como mostra a equação abaixo.
+
+\begin{equation} \label{eq:el16}
+\lambda = E\sigma/(1-2\nu)(1+\nu), \;  \mu = E/2(1+\nu) \; \& \; K = E/3(1-2\nu).
+\end{equation}
+
+Logo, podemos definir $F$ em termos de $E$ e $\nu$.
+
+\begin{equation} \label{eq:el17}
+F = \frac{E}{2(1+\nu)}({\varepsilon_{ik}}^2 + \frac{\nu}{1-2\nu} {\varepsilon_{ll}}^2).
+\end{equation}
+
+Por fim, o tensor de tensões e o tensor de deformações são definidos através das equações abaixo.
+
+\begin{equation} \label{eq:el18}
+\sigma_{ik} = \frac{E}{1+\nu}(\varepsilon_{ik} + \frac{\nu}{1-2\nu} {\varepsilon_{ll}}\delta_{ik}).
+\end{equation}
+
+\begin{equation} \label{eq:el19}
+\varepsilon_{ik} = \frac{(1+\nu)\sigma_{ik} - \nu \sigma_{ll} \delta_{ik}}{E}.
+\end{equation}
+
+% Novo anexo-------------------------------------------------------------------
+\chapter{TEMPLATES}
+\label{chap:anexoB}
+
+Problemas de geomecânica normalmente envolvem fenômenos com escalas na ordem de quilômetros e a quantidade de detalhes necessários para o cálculo da evolução do sistema utilizando o método dos autômatos celulares móveis é extremamente grande. Somado a isso, muitos outros detalhes precisam ser fornecidos (velocidade de movimentação do obstáculo, modelo reológico, posição de fraturas pré-existentes, dentre outras)  para que a evolução do modelo seja modelada de maneira concordante com a realidade. Tendo em vista a dificuldade da técnica utilizada atualmente, a montagem de modelos \textit{sandbox} para simulação de problemas geológicos é demorado e, as vezes, complicado. Visando uma maior eficiência na geração de modelos com diferentes geometrias e parâmetros mecânicos, criou-se templates que possuem dados pré definidos para problemas específicos, necessitando somente de ajustes básicos para que casos similares sejam tratados. Por exemplo, o problema de formação de falhas de cavalgamento é extremamente comum, mas o comportamento do problema muda de acordo com os parâmetros definidos pelo usuário, tais como: escala temporal e espacial, modelo reológico, arranjo do meio, etc. Na busca por tornar a geração de modelos a serem simulados uma tarefa mais simples, o template atua como um simplificador dessa tarefa, sendo então um modelo de arquivo que irá conter boa parte dos dados para casos de estudo pré-determinados. Portanto, o usuário só precisa entrar com dados mais específicos do problema, simplificando todo o processo de geração do arquivo de entrada, para que a simulação seja realizada. As Figuras \ref{fig:fluxograma_atual} e \ref{fig:fluxograma_proposto} demonstram a metodologia passada e a metodologia utilizada atualmente, respectivamente. 
+
+\begin{figure}[htb!]
+\centering
+\caption{Fluxograma demostrando o método utilizado anteriormente para simulação de experimentos \textit{sandbox}.}
+\includegraphics[width=1\textwidth]{./dados/figuras/fluxograma_atual.png} 
+\fonte{Elaborada pelo autor}
+\label{fig:fluxograma_atual}
+\end{figure}
+
+\begin{figure}[htb!]
+\centering
+\caption{Fluxograma demostrando o método utilizado atualmente para simulação de experimentos \textit{sandbox}, nele pode ser visto a inclusão do uso de templates, o que agiliza todo esse processo.}
+\includegraphics[width=1\textwidth]{./dados/figuras/fluxograma_proposto.png} 
+\fonte{Elaborada pelo autor}
+\label{fig:fluxograma_proposto}
+\end{figure}
+
+Antigamente era necessário que o usuário criasse, ou modifica-se manualmente o arquivo de entrada, o que requeria um tempo significativo que foi economizado através do uso de templates. O programa utilizado para geração desses arquivos de entrada é o MATLAB. Ao terminar de realizar a simulação modelada pelo arquivo de entrada, o simulador gera um arquivo de saída que é lido pelo pós processador gráfico, permitindo a visualização de tensões, deslocamentos, deformações e geometria. O trabalho se limitou a tratar dois problemas geológicos que são importantes no estudo da investigação e extração de óleos e gás, são eles: falhas de cavalgamento e falhas do sistema de \textit{Horsts} e \textit{Grabens}.
+
+\section{Sistema de Falhas: \textit{Horsts} e \textit{Grabens}}
+
+Considerando o caso desse tipo de sistema de falhas, com escolha do modelo apresentado por \citeonline{ynae}, foi desenvolvido um template onde se pudesse determinar todas as características geométricas dos obstáculos do experimento \textit{sandbox} ($L_1, L_2, L_3, H_1, H_2$ e $\theta$), fosse possível escolher o tipo de arranjo das partículas que seria escolhido (hexagonal ou quadrado), o que influenciava diretamente em qual tipo de \textit{packing} utilizar no MCA (\textit{square} ou \textit{hexagon}), raio e características do material das partículas. Após escolhidos esses parâmetros, as partículas são geradas automaticamente através de um \textit{script} implementado no MATLAB, o arquivo de saída é criado e pronto para ser utilizado pelo simulador. 
+
+Na Figura \ref{fig:graben_geo} pode ser visto como é a geometria do modelo gerado no template concebido, composto por 7 obstáculos distintos. Na mesma imagem também estão demonstradas os movimentos que os obstáculos fazem durante a simulação para que seja produzida a falha esperada pelo modelo. Os movimentos dos obstáculos estão descritos na Tabela \ref{tab:graben_mov}.
+
+\begin{figure}[htb!]
+\centering
+\caption{Representação da caixa gerada pelo template para realização do experimento de \textit{sandbox} numérico de falhas do sistema de \textit{Horsts} e \textit{Grabens}.}
+\includegraphics[width=1\textwidth]{./dados/figuras/graben_geo1.png} 
+\fonte{Elaborada pelo autor}
+\label{fig:graben_geo}
+\end{figure}
+
+% Table generated by Excel2LaTeX from sheet 'Plan1'
+\begin{table}[htbp]
+  \centering
+  \caption{Tabela com a descrição dos movimentos realizados no modelo exibido na Figura \ref{fig:graben_geo}.}
+    \begin{tabular}{c|c}
+    \hline
+    \rowcolor[rgb]{ .906,  .902,  .902} Obstáculo & Movimento \\
+    \hline
+    \rowcolor[rgb]{ .957,  .69,  .518} 1, 2 e 3 & Esquerda \\
+    \hline
+    \rowcolor[rgb]{ .973,  .796,  .678} 4, 5 e 6 & Direita \\
+    \hline
+    \rowcolor[rgb]{ .957,  .69,  .518} 7     & Baixo \\
+    \hline
+    \end{tabular}%
+  \label{tab:graben_mov}%
+\fonte{Elaborada pelo autor}
+\end{table}%
+
+\section{Falhas de Cavalgamento}
+
+De maneira semelhante ao template para geração do modelo demonstrado anteriormente, foi feito o template para geração do arquivo de entrada para simular exemplos de falhas de cavalgamento. Na caixa gerada, as características geométricas a serem definidas são: $L_1, L_2, L_3, H$ e $\theta$. Também é necessário determinar o arranjo das partículas, raio e características do material do meio. Na Figura \ref{fig:cavalg_geo} é exibida a geometria do modelo gerado por esse template, o modelo é composto por 4 obstáculos distintos, sendo um deles uma rampa com a sua angulação definida para onde as partículas são empurradas pelo movimento para a direita imposto no obstáculo 1. A Tabela \ref{tab:cavalg_mov} mostra os movimentos dos obstáculos da simulação.
+
+\begin{figure}[htb!]
+\centering
+\caption{Representação da caixa gerada pelo template para realização do experimento de \textit{sandbox} numérico de falhas de cavalgamento.}
+\includegraphics[width=1\textwidth]{./dados/figuras/cavalg_geo1.png} 
+\fonte{Elaborada pelo autor}
+\label{fig:cavalg_geo}
+\end{figure}
+
+% Table generated by Excel2LaTeX from sheet 'Plan1'
+\begin{table}[htbp]
+  \centering
+  \caption{Tabela com a descrição dos movimentos realizados no modelo exibido na Figura \ref{fig:cavalg_geo}.}
+    \begin{tabular}{c|c}
+    \hline
+    \rowcolor[rgb]{ .906,  .902,  .902} Obstáculo & Movimento \\
+    \hline
+    \rowcolor[rgb]{ .957,  .69,  .518} 1     & Direita \\
+    \hline
+    \rowcolor[rgb]{ .973,  .796,  .678} 2, 3 e 4 & Parado \\
+    \hline
+    \end{tabular}%
+\fonte{Elaborada pelo autor}
+  \label{tab:cavalg_mov}%
+\end{table}%
+
+\section{Modelo de Template Utilizado}
+
+Como citado anteriormente, o template utilizado foi uma implementação no MATLAB. Alguns dados são escolhidos pelo usuário, outros foram definidos previamente pelo autor e, portanto, são comuns a todas simulações concebidas através do uso desses templates.
+
+O template é dividido em 5 arquivos (\textit{scripts} de extensão .m), sendo eles: 1 para ``funcionamento'' do template e atribuição dos dados, 1 para geração da caixa, 2 para geração das partículas (sendo um para \textit{packing} hexagonal e outro para \textit{packing} quadrado) e o último para impressão do arquivo de entrada (de extensão .ofs) para o DEMOOP.
+
+\subsection{Atribuição de dados e ``funcionamento'' do template}
+
+Esse arquivo é dividio em duas partes distintas, na primeira são determinados pelo usuário os dados que podem ser alterados para criação de diferentes simulações, são eles: nome do arquivo de saída, módulo de Young ($E$), coeficiente de poison ($\nu$), tipo de \textit{packing}, raio, material e densidade das partículas, valores dos amortecimentos de forças e das gravidades, pode-se escolher entre um material com possibilidade de quebra ou não e os valores de resistências dos \textit{links} entre as partículas, as características geométricas da caixa, tempo inicial, final, passos de tempo a serem impressos e o passo de tempo utilizado entre cada instante da simulação ($dt$).
+
+Apesar de ser possível a definição de diversas características da simulação, algumas são implementadas pelo próprio template a fim de que a simulação sirva seu propósito pensado previamente e gere o tipo de falha que se deseje estudar. As principais características impostas são: número de linhas de obstáculo, definição e amplitude dos movimentos para os obstáculos, tipo de função do movimento (\textit{stepcosine} para falhas de \textit{Graben} e \textit{piecewise} para falhas de cavalgamento), região de busca de contato das partículas, tipo de busca (utiliza-se o \textit{direct mapping}), dentre outros.
+
+A segunda parte desse arquivo serve para ``chamar'' as funções de geração da caixa, geração de partícula e impressão do arquivo de entrada para o DEMOOP.
+
+\subsection{Geração da caixa}
+
+Nessa função para geração dos obstáculos da caixa tem como \textit{input} os dados geométricos determinados no arquivo de atribuição de dados. Como \textit{output} são dados os obstáculos, número de movimentos, tipo e amplitude dos mesmos.
+
+Através do uso desses templates e simulação de diversos modelos distintos, alguns obstáculos são gerados com dimensões distintas das que foram definidas previamente pelo usuário, porém essa alteração serve apenas para que as partículas se mantenham dentro da caixa durante toda a simulação. Um exemplo de alteração é a altura $H$ determinada para geração do modelo de falhas de cavalgamento (Figura \ref{fig:cavalg_geo}) não é a mesma utilizada na altura do obstáculo 1 desse modelo, a altura desse obstáculo é 2,5 vezes o valor $H$, essa alteração serve para que as partículas localizadas na extremidade da esquerda não saiam da caixa.
+
+\subsection{Geração de partículas}
+
+Devido as características do MCA são utilizados dois scripts distintos que tem a mesma função, porém com métodos diferentes. Na atribuição dos dados também é escolhido o tipo de \textit{packing} que se quer utilizar para simulação no MCA, \textit{square} ou \textit{hexagon}. A partir disso o \textit{script} utiliza os dados geométricos da caixa para gerar as partículas, no template de falhas de \textit{Graben} são geradas as partículas em uma simples caixa devido a geometria da própria caixa, entretando no templatede falhas de cavalgamento um problema crucial é a rampa (obstáculo 3) da caixa, para contornar esse problema foi tomada a seguinte solução (que pode ser visualizada na Figura \ref{fig:solucao}): em um primeiro momento são geradas partículas em uma caixa retangular simples, em seguida são retiradas as partículas em uma área retangular menor após a rampa e abaixo do obstáculo 4, por final sobraram partículas em uma área triangular logo após a rampa, essas são retiradas utilizando geometria simples, definindo uma equação de reta para a rampa e, utilizando a distância entre a reta e o centro das partículas é possível determinar quais estão nessa área triangular sobressalente e excluir as mesmas posteriormente.
+
+\begin{figure}[htb!]
+\centering
+\caption{Representação dos 3 instantes distintos na solução utilizada na geração de partículas do modelo de falhas de cavalgamento, onde a região colorida representa o local da caixa onde existem partículas.}
+\includegraphics[width=.8\textwidth]{./dados/figuras/solucao1.png} 
+\fonte{Elaborada pelo autor}
+\label{fig:solucao}
+\end{figure}
+
+\subsection{Impressão do arquivo}
+
+Esse arquivo tem a função de juntar todos os dados dos outros \textit{scripts} e criar um arquivo .ofs de nome definido pelo usuário. Esse arquivo .ofs contém todos os dados necessários ao simulador para que sejam realizados todos os cálculos de toda a simulação.
+
+\subsection{Modelo de template para simulação de falhas de cavalgamento com MCA}
+
+Nessa área serão exibidos os \textit{scripts} no MATLAB utilizados para concepção de um arquivo de entrada .ofs necessário ao DEMOOP para realização dos cálculos da simulação numérica.
+
+\subsubsection{engine.m - Atribuição de dados e ``funcionamento'' do template}
+
+\lstinputlisting{./dados/algoritmos/engine.m}
+
+\subsubsection{\texttt{cavalgamento\_box\_gen.m} - geração da caixa}
+
+\lstinputlisting{./dados/algoritmos/cavalgamento_box_gen.m}
+
+\subsubsection{\texttt{part\_gen\_hexagon.m} - geração de partículas em \textit{hexagon packing}}
+
+\lstinputlisting{./dados/algoritmos/part_gen_hexagon.m}
+
+\subsubsection{\texttt{part\_gen\_square.m} - geração de partículas \textit{square packing}}
+
+\lstinputlisting{./dados/algoritmos/part_gen_square.m}
+
+\subsubsection{printer.m - impressão do arquivo .ofs}
+
+\lstinputlisting{./dados/algoritmos/printer.m}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\end{anexosenv}

@@ -1,0 +1,2364 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 22.3) (preloaded format=pdflatex 2022.6.12)  27 APR 2023 08:29
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./Qualificacao_Paulo_Victor.tex
+(Qualificacao_Paulo_Victor.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-05-04> (configuracoes/utfpr-abntex2.cls
+Document Class: configuracoes/utfpr-abntex2 2016/07/07 v1.0
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/abntex2\abntex2.cls
+Document Class: abntex2 2018/11/24 v-1.9.7 abnTeX2
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2020/11/24 v1.1c Standard LaTeX ifthen package (DPC)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/memoir\memoir.cls
+Document Class: memoir 2022/02/20 v3.7q configurable book, report, article docu
+ment class
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count185
+)
+\onelineskip=\skip47
+\lxvchars=\skip48
+\xlvchars=\skip49
+\@memcnta=\count186
+\c@@memmarkcntra=\count187
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+)
+\stockheight=\skip50
+\stockwidth=\skip51
+\trimtop=\skip52
+\trimedge=\skip53
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/memoir\mem12.clo
+File: mem12.clo 2010/10/19 v0.4b memoir class 12pt size option
+)
+\binding=\skip54
+\spinemargin=\skip55
+\foremargin=\skip56
+\uppermargin=\skip57
+\lowermargin=\skip58
+\headdrop=\skip59
+\normalrulethickness=\skip60
+\mem@maxheadheight=\skip61
+\mem@maxfootheight=\skip62
+\headwidth=\skip63
+\c@storedpagenumber=\count188
+\memPD=\dimen138
+\m@mabparskip=\skip64
+\thanksmarkwidth=\skip65
+\thanksmarksep=\skip66
+\droptitle=\skip67
+\c@book=\count189
+\c@part=\count190
+\c@chapter=\count191
+\c@section=\count192
+\c@subsection=\count193
+\c@subsubsection=\count194
+\c@paragraph=\count195
+\c@subparagraph=\count196
+\beforechapskip=\skip68
+\midchapskip=\skip69
+\afterchapskip=\skip70
+\chapindent=\skip71
+\bottomsectionskip=\skip72
+\secindent=\skip73
+\beforesecskip=\skip74
+\aftersecskip=\skip75
+\subsecindent=\skip76
+\beforesubsecskip=\skip77
+\aftersubsecskip=\skip78
+\subsubsecindent=\skip79
+\beforesubsubsecskip=\skip80
+\aftersubsubsecskip=\skip81
+\paraindent=\skip82
+\beforeparaskip=\skip83
+\afterparaskip=\skip84
+\subparaindent=\skip85
+\beforesubparaskip=\skip86
+\aftersubparaskip=\skip87
+\pfbreakskip=\skip88
+\c@@ppsavesec=\count197
+\c@@ppsaveapp=\count198
+\ragrparindent=\dimen139
+\everylistparindent=\dimen140
+\parsepi=\skip89
+\topsepi=\skip90
+\itemsepi=\skip91
+\parsepii=\skip92
+\topsepii=\skip93
+\topsepiii=\skip94
+\itemsepii=\skip95
+\itemsepiii=\skip96
+\partopsepii=\skip97
+\partopsepiii=\skip98
+\m@msavetopsep=\skip99
+\m@msavepartopsep=\skip100
+\@enLab=\toks16
+\abstitleskip=\skip101
+\absleftindent=\skip102
+\abs@leftindent=\dimen141
+\absrightindent=\skip103
+\absparindent=\skip104
+\absparsep=\skip105
+\c@vslineno=\count199
+\c@poemline=\count266
+\c@modulo@vs=\count267
+\c@memfvsline=\count268
+\vleftskip=\skip106
+\vrightskip=\skip107
+\stanzaskip=\skip108
+\versewidth=\skip109
+\vgap=\skip110
+\vindent=\skip111
+\vleftmargin=\dimen142
+\c@verse=\count269
+\c@chrsinstr=\count270
+\beforepoemtitleskip=\skip112
+\afterpoemtitleskip=\skip113
+\c@poem=\count271
+\beforePoemTitleskip=\skip114
+\midPoemTitleskip=\skip115
+\afterPoemTitleskip=\skip116
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2021/10/04 v2.5f Tabular extension package (FMi)
+\col@sep=\dimen143
+\ar@mcellbox=\box50
+\extrarowheight=\dimen144
+\NC@list=\toks17
+\extratabsurround=\skip117
+\backup@length=\skip118
+\ar@cellbox=\box51
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/tools\dcolumn.sty
+Package: dcolumn 2014/10/28 v1.06 decimal alignment package (DPC)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/tools\delarray.sty
+Package: delarray 2014/10/28 v1.01 array delimiter package (DPC)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2020/01/15 v2.11c `tabularx' package (DPC)
+\TX@col@width=\dimen145
+\TX@old@table=\dimen146
+\TX@old@col=\dimen147
+\TX@target=\dimen148
+\TX@delta=\dimen149
+\TX@cols=\count272
+\TX@ftn=\toks18
+)
+\heavyrulewidth=\dimen150
+\lightrulewidth=\dimen151
+\cmidrulewidth=\dimen152
+\belowrulesep=\dimen153
+\belowbottomsep=\dimen154
+\aboverulesep=\dimen155
+\abovetopsep=\dimen156
+\cmidrulesep=\dimen157
+\cmidrulekern=\dimen158
+\defaultaddspace=\dimen159
+\@cmidla=\count273
+\@cmidlb=\count274
+\@aboverulesep=\dimen160
+\@belowrulesep=\dimen161
+\@thisruleclass=\count275
+\@lastruleclass=\count276
+\@thisrulewidth=\dimen162
+\ctableftskip=\skip119
+\ctabrightskip=\skip120
+\abovecolumnspenalty=\count277
+\@linestogo=\count278
+\@cellstogo=\count279
+\@cellsincolumn=\count280
+\crtok=\toks19
+\@mincolumnwidth=\dimen163
+\c@newflo@tctr=\count281
+\mem@margin@floatbox=\box52
+\@contcwidth=\skip121
+\@contindw=\skip122
+\abovecaptionskip=\skip123
+\belowcaptionskip=\skip124
+\subfloattopskip=\skip125
+\subfloatcapskip=\skip126
+\subfloatcaptopadj=\skip127
+\subfloatbottomskip=\skip128
+\subfloatlabelskip=\skip129
+\subfloatcapmargin=\dimen164
+\c@@contsubnum=\count282
+\m@mscap@capbox=\box53
+\m@mscap@fbox=\box54
+\sidecapsep=\dimen165
+\sidecapwidth=\dimen166
+\m@m@tempdima=\dimen167
+\m@mscapraise=\dimen168
+\sidecapraise=\dimen169
+\m@mscapmainwidth=\dimen170
+\m@mscaplkern=\dimen171
+\beforeepigraphskip=\skip130
+\afterepigraphskip=\skip131
+\epigraphwidth=\skip132
+\epigraphrule=\skip133
+LaTeX Info: Redefining \em on input line 7655.
+LaTeX Info: Redefining \emph on input line 7663.
+\tocentryskip=\skip134
+\tocbaseline=\skip135
+\cftparskip=\skip136
+\cftbeforebookskip=\skip137
+\cftbookindent=\dimen172
+\cftbooknumwidth=\dimen173
+\cftbeforepartskip=\skip138
+\cftpartindent=\skip139
+\cftpartnumwidth=\skip140
+\cftbeforechapterskip=\skip141
+\cftchapterindent=\skip142
+\cftchapternumwidth=\skip143
+\cftbeforesectionskip=\skip144
+\cftsectionindent=\skip145
+\cftsectionnumwidth=\skip146
+\cftbeforesubsectionskip=\skip147
+\cftsubsectionindent=\skip148
+\cftsubsectionnumwidth=\skip149
+\cftbeforesubsubsectionskip=\skip150
+\cftsubsubsectionindent=\skip151
+\cftsubsubsectionnumwidth=\skip152
+\cftbeforeparagraphskip=\skip153
+\cftparagraphindent=\skip154
+\cftparagraphnumwidth=\skip155
+\cftbeforesubparagraphskip=\skip156
+\cftsubparagraphindent=\skip157
+\cftsubparagraphnumwidth=\skip158
+\prechapterprecisshift=\dimen174
+\c@maxsecnumdepth=\count283
+\bibindent=\dimen175
+\bibitemsep=\skip159
+\indexcolsep=\skip160
+\indexrule=\skip161
+\indexmarkstyle=\toks20
+\@indexbox=\insert252
+\glossarycolsep=\dimen176
+\glossaryrule=\dimen177
+\sideparvshift=\skip162
+\sideins=\insert251
+\sidebartopsep=\skip163
+\sidebarhsep=\skip164
+\sidebarvsep=\skip165
+\sidebarwidth=\skip166
+\footmarkwidth=\skip167
+\footmarksep=\skip168
+\footparindent=\skip169
+\footinsdim=\skip170
+\footinsv@r=\insert250
+\@mpfootinsv@r=\insert249
+\m@m@k=\count284
+\m@m@h=\dimen178
+\m@mipn@skip=\skip171
+\sidefootins=\insert248
+\sidefootadjust=\skip172
+\sidefootheight=\skip173
+\sidefoothsep=\skip174
+\sidefootvsep=\skip175
+\sidefootwidth=\skip176
+\m@mdownsf=\skip177
+\c@sidefootnote=\count285
+\sidefootmarkwidth=\skip178
+\sidefootmarksep=\skip179
+\sidefootparindent=\skip180
+\c@pagenote=\count286
+\c@pagenoteshadow=\count287
+\mem@pn@lastkern=\skip181
+\every@verbatim=\toks21
+\afterevery@verbatim=\toks22
+\verbatim@line=\toks23
+\tab@position=\count288
+\verbatim@in@stream=\read2
+\verbatimindent=\skip182
+\verbatim@out=\write3
+\bvboxsep=\skip183
+\c@memfbvline=\count289
+\c@bvlinectr=\count290
+\bvnumlength=\skip184
+\fb@frw=\dimen179
+\fb@frh=\dimen180
+\FrameRule=\dimen181
+\FrameSep=\dimen182
+\c@cp@cntr=\count291
+\c@ism@mctr=\count292
+\c@xsm@mctr=\count293
+\c@csm@mctr=\count294
+\c@ksm@mctr=\count295
+\c@xksm@mctr=\count296
+\c@cksm@mctr=\count297
+\c@msm@mctr=\count298
+\c@xmsm@mctr=\count299
+\c@cmsm@mctr=\count300
+\c@bsm@mctr=\count301
+\c@workm@mctr=\count302
+\c@sheetsequence=\count303
+\c@lastsheet=\count304
+\c@lastpage=\count305
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/textcase\textcase.sty
+Package: textcase 2019/09/14 v1.00 Text only upper/lower case changing (DPC)
+)
+\c@figure=\count306
+\c@lofdepth=\count307
+\cftbeforefigureskip=\skip185
+\cftfigureindent=\skip186
+\cftfigurenumwidth=\skip187
+\c@table=\count308
+\c@lotdepth=\count309
+\cftbeforetableskip=\skip188
+\cfttableindent=\skip189
+\cfttablenumwidth=\skip190
+Package abstract [2008/07/23] emulated by memoir.
+Package appendix [2008/07/23] emulated by memoir.
+Package booktabs [2016/05/16] emulated by memoir.
+Package ccaption [2008/07/23] emulated by memoir.
+Package changepage [2008/07/23] emulated by memoir.
+Package chngcntr [2008/07/23] emulated by memoir.
+Package chngpage [2008/07/23] emulated by memoir.
+Package crop emulated by memoir.
+Package enumerate [2008/07/23] emulated by memoir.
+Package epigraph [2008/07/23] emulated by memoir.
+Package ifmtarg [2008/07/23] emulated by memoir.
+Package index [2008/07/23] emulated by memoir.
+Package makeidx [2008/07/23] emulated by memoir.
+Package moreverb [2008/07/23] emulated by memoir.
+Package needspace [2008/07/23] emulated by memoir.
+Package newfile [2008/07/23] emulated by memoir.
+Package nextpage [2008/07/23] emulated by memoir.
+Package pagenote [2008/07/23] emulated by memoir.
+Package parskip [2008/07/23] emulated by memoir.
+Package patchcmd [2008/07/23] emulated by memoir.
+Package setspace [2008/07/23] emulated by memoir.
+Package shortvrb [2008/07/23] emulated by memoir.
+Package showidx [2008/07/23] emulated by memoir.
+Package titleref [2008/07/23] emulated by memoir.
+Package titling [2008/07/23] emulated by memoir.
+Package tocbibind [2008/07/23] emulated by memoir.
+Package tocloft [2008/07/23] emulated by memoir.
+Package tocvsec2 [2008/07/23] emulated by memoir.
+Package verbatim [2008/07/23] emulated by memoir.
+Package verse [2008/07/23] emulated by memoir.
+) (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2022-05-17 v7.00q Hypertext links for LaTeX
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
+\KV@toks@=\toks24
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/kvsetkeys\kvsetkeys.s
+ty
+Package: kvsetkeys 2019/12/15 v1.18 Key value parser (HO)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/letltxmacro\letltxmacro
+.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2022-05-17 v2.50 Cross-referencing by name of section
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2020-10-07 v3.14 Key value format for package options (HO)
+))
+\c@section@level=\count310
+)
+\@linkdim=\dimen183
+\Hy@linkcounter=\count311
+\Hy@pagecounter=\count312
+ (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2022-05-17 v7.00q Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+\Hy@SavedSpaceFactor=\count313
+ (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2022-05-17 v7.00q Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4139.
+Package hyperref Info: Link nesting OFF on input line 4144.
+Package hyperref Info: Hyper index ON on input line 4147.
+Package hyperref Info: Plain pages OFF on input line 4154.
+Package hyperref Info: Backreferencing OFF on input line 4159.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4385.
+\c@Hy@tempcnt=\count314
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip16
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4723.
+\XeTeXLinkMargin=\dimen184
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count315
+\Field@Width=\dimen185
+\Fld@charsize=\dimen186
+Package hyperref Info: Hyper figures OFF on input line 6001.
+Package hyperref Info: Link nesting OFF on input line 6006.
+Package hyperref Info: Hyper index ON on input line 6009.
+Package hyperref Info: backreferencing OFF on input line 6016.
+Package hyperref Info: Link coloring OFF on input line 6021.
+Package hyperref Info: Link coloring with OCG OFF on input line 6026.
+Package hyperref Info: PDF/A mode OFF on input line 6031.
+LaTeX Info: Redefining \ref on input line 6078.
+LaTeX Info: Redefining \pageref on input line 6078.
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/base\atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count316
+\c@Item=\count317
+\c@Hfootnote=\count318
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2022-05-17 v7.00q Hyperref driver for pdfTeX
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count319
+\c@bookmark@seq@number=\count320
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+Package: rerunfilecheck 2019/12/05 v1.9 Rerun checks for auxiliary files (HO)
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+86.
+)
+\Hy@SectionHShift=\skip191
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/memoir\memhfixc.sty
+Package: memhfixc 2021/06/16 v1.19 nameref/hyperref package fixes for memoir cl
+ass
+
+Redoing nameref's sectioning
+Redoing nameref's label
+LaTeX Info: Redefining \nameref on input line 102.
+\c@memhycontfloat=\count321
+\c@Hpagenote=\count322
+) (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bookmark.sty
+Package: bookmark 2020-11-06 v1.29 PDF bookmarks (HO)
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bkm-pdftex.def
+File: bkm-pdftex.def 2020-11-06 v1.29 bookmark driver for pdfTeX (HO)
+\BKM@id=\count323
+)) (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2022/05/22 3.75 The Babel package
+\babel@savecnt=\count324
+\U@D=\dimen187
+\l@unhyphenated=\language79
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read3
+\bbl@dirlevel=\count325
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/babel-english\english.l
+df
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
+(babel)             (\language73). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
+(babel)             (\language73). Reported on input line 108.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/babel-portuges\brazil.l
+df
+Language: portuges 2021/07/09 v1.2t Portuguese support from the babel system
+Package babel Info: Hyphen rules for 'brazil' set to \l@portuguese
+(babel)             (\language56). Reported on input line 111.
+Package babel Info: Making " an active character on input line 143.
+))
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/en\babel
+-english.tex
+Package babel Info: Importing font and identification data for english
+(babel)             from babel-en.ini. Reported on input line 11.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2019/06/20 v3.9 Customized lists
+\labelindent=\skip192
+\enit@outerparindent=\dimen188
+\enit@toks=\toks25
+\enit@inbox=\box55
+\enit@count@id=\count326
+\enitdp@description=\count327
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
+Package: calc 2017/05/25 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count328
+\calc@Bcount=\count329
+\calc@Adimen=\dimen189
+\calc@Bdimen=\dimen190
+\calc@Askip=\skip193
+\calc@Bskip=\skip194
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count330
+\calc@Cskip=\skip195
+)
+
+******************************************************
+Stock height and width: 845.04684pt by 597.50787pt
+Top and edge trims: 0pt and 0pt
+Page height and width: 845.04684pt by 597.50787pt
+Text height and width: 708pt by 455pt
+Spine and edge margins: 85.35826pt and 56.9055pt
+Upper and lower margins: 85.35826pt and 51.68858pt
+Headheight and headsep: 14.5pt and 19.8738pt
+Footskip: 30pt
+Columnsep and columnseprule: 10pt and 0pt
+Marginparsep and marginparwidth: 7pt and 42.9055pt
+Sidecapsep and sidecapwidth: 7pt and 42pt
+Sidebarhsep and sidebarwidth: 7pt and 42pt
+Sidebarvsep and sidebartopsep: 14.5pt and 0pt
+Sidebarheight: 590.14995pt
+Sidefoothsep and sidefootwidth: 7pt and 42pt
+Sidefootvsep and sidefootheight: 14.5pt and 590.14995pt
+******************************************************
+
+\c@abntex@bookmarkcounter=\count331
+\cftlastnumwidth=\skip196
+\chapternamenumlength=\skip197
+\ABNTEXcitacaorecuo=\skip198
+\c@alineasi=\count332
+\c@alineasii=\count333
+\enitdp@alineas=\count334
+\c@subalineasi=\count335
+\enitdp@subalineas=\count336
+\c@incisosi=\count337
+\enitdp@incisos=\count338
+\ABNTEXsignwidth=\skip199
+\ABNTEXsignthickness=\skip256
+\ABNTEXsignskip=\skip257
+) (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\backref.sty
+Package: backref 2021/02/04 v1.41 Bibliographical back referencing
+)
+\c@quadro=\count339
+\c@loqdepth=\count340
+\cftbeforequadroskip=\skip258
+\cftquadroindent=\skip259
+\cftquadronumwidth=\skip260
+)
+
+LaTeX Warning: \include should only be used after \begin{document} on input lin
+e 26.
+
+(configuracoes/pacotes.tex
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/abntex2\abntex2cite.sty
+Package: abntex2cite 2018/11/24 v-1.9.7 abnTeX2
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/abntex2\abntex2abrev.st
+y)
+\minimumbiblabelwidth=\skip261
+\ABCIauxlen=\skip262
+\c@ABCIaux=\count341
+\c@ABCImax=\count342
+ (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifpdf.sty
+Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/relsize\relsize.sty
+Package: relsize 2013/03/29 ver 4.1
+)
+\biblabelsep=\skip263
+LaTeX Info: Redefining \newblock on input line 591.
+LaTeX Info: Redefining \cite on input line 618.
+\ABCItoken=\toks26
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks27
+\inpenc@posthook=\toks28
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\color.sty
+Package: color 2021/12/07 v1.3c Standard LaTeX Color (DPC)
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2020/10/05 v1.2a Graphics/color driver for pdftex
+))
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2020/01/04 v1.0e Color table columns (DPC)
+\everycr=\toks29
+\minrowclearance=\skip264
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count343
+\float@exts=\toks30
+\float@box=\box56
+\@float@everytoks=\toks31
+\@floatcapt=\box57
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2021/03/04 v1.4d Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+)
+\Gin@req@height=\dimen191
+\Gin@req@width=\dimen192
+) (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/was\icomma.sty
+Package: icomma 2002/03/10 v2.0 (WaS)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfirst.sty
+Package: indentfirst 1995/11/23 v1.03 Indent first paragraph (DPC)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+Package: microtype 2022/03/14 v3.0d Micro-typographical refinements (RS)
+\MT@toks=\toks32
+\MT@tempbox=\box58
+\MT@count=\count344
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1027.
+LaTeX Info: Redefining \leftprotrusion on input line 1028.
+LaTeX Info: Redefining \rightprotrusion on input line 1036.
+LaTeX Info: Redefining \textls on input line 1195.
+\MT@outer@kern=\dimen193
+LaTeX Info: Redefining \textmicrotypecontext on input line 1781.
+\MT@listname@count=\count345
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
+tex.def
+File: microtype-pdftex.def 2022/03/14 v3.0d Definitions specific to pdftex (RS)
+
+LaTeX Info: Redefining \lsstyle on input line 900.
+LaTeX Info: Redefining \lslig on input line 900.
+\MT@outer@space=\skip265
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+File: microtype.cfg 2022/03/14 v3.0d microtype main configuration file (RS)
+))
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2021/03/15 v2.8 Span multiple rows of a table
+\multirow@colwidth=\skip266
+\multirow@cntb=\count346
+\multirow@dima=\skip267
+\bigstrutjot=\dimen194
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/subeqnarray\subeqnarray
+.sty
+Package: subeqnarray 2004/04/15 v2.1c subeqnarray package
+\c@subequation=\count347
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/lastpage\lastpage.sty
+Package: lastpage 2021/09/03 v1.2n Refers to last page's name (HMM; JPG)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks33
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2021/10/15 v2.17l AMS math features
+\@mathmargin=\skip268
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks34
+\ex@=\dimen195
+))
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen196
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2021/08/26 v2.02 operator names
+)
+\inf@bad=\count348
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count349
+\leftroot@=\count350
+LaTeX Info: Redefining \overline on input line 399.
+\classnum@=\count351
+\DOTSCASE@=\count352
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box59
+\strutbox@=\box60
+\big@size=\dimen197
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count353
+\c@MaxMatrixCols=\count354
+\dotsspace@=\muskip17
+\c@parentequation=\count355
+\dspbrk@lvl=\count356
+\tag@help=\toks35
+\row@=\count357
+\column@=\count358
+\maxfields@=\count359
+\andhelp@=\toks36
+\eqnshift@=\dimen198
+\alignsep@=\dimen199
+\tagshift@=\dimen256
+\tagwidth@=\dimen257
+\totwidth@=\dimen258
+\lineht@=\dimen259
+\@envbody=\toks37
+\multlinegap=\skip269
+\multlinetaggap=\skip270
+\mathdisplay@stack=\toks38
+LaTeX Info: Redefining \[ on input line 2938.
+LaTeX Info: Redefining \] on input line 2939.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/algorithm2e\algorithm2e
+.sty
+Package: algorithm2e 2017/07/18 v5.2 algorithms environments
+\c@AlgoLine=\count360
+\algocf@hangindent=\skip271
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/ifoddpage\ifoddpage.sty
+Package: ifoddpage 2016/04/23 v1.1 Conditionals for odd/even page detection
+\c@checkoddpage=\count361
+LaTeX Info: Redefining \checkoddpage on input line 45.
+) (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/tools\xspace.sty
+Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
+)
+\skiptotal=\skip272
+\skiplinenumber=\skip273
+\skiprule=\skip274
+\skiphlne=\skip275
+\skiptext=\skip276
+\skiplength=\skip277
+\algomargin=\skip278
+\skipalgocfslide=\skip279
+\algowidth=\dimen260
+\inoutsize=\dimen261
+\inoutindent=\dimen262
+\interspacetitleruled=\dimen263
+\interspacealgoruled=\dimen264
+\interspacetitleboxruled=\dimen265
+\algocf@ruledwidth=\skip280
+\algocf@inoutbox=\box61
+\algocf@inputbox=\box62
+\AlCapSkip=\skip281
+\AlCapHSkip=\skip282
+\algoskipindent=\skip283
+\algocf@nlbox=\box63
+\algocf@hangingbox=\box64
+\algocf@untilbox=\box65
+\algocf@skipuntil=\skip284
+\algocf@capbox=\box66
+\algocf@lcaptionbox=\skip285
+\algoheightruledefault=\skip286
+\algoheightrule=\skip287
+\algotitleheightruledefault=\skip288
+\algotitleheightrule=\skip289
+\c@algocfline=\count362
+\c@algocfproc=\count363
+\c@algocf=\count364
+\algocf@algoframe=\box67
+\algocf@algobox=\box68
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\helvet.sty
+Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/footmisc\footmisc.sty
+Package: footmisc 2022/03/08 v6.0d a miscellany of footnote facilities
+\FN@temptoken=\toks39
+\footnotemargin=\dimen266
+\@outputbox@depth=\dimen267
+Package footmisc Info: Declaring symbol style bringhurst on input line 695.
+Package footmisc Info: Declaring symbol style chicago on input line 703.
+Package footmisc Info: Declaring symbol style wiley on input line 712.
+Package footmisc Info: Declaring symbol style lamport-robust on input line 723.
+
+Package footmisc Info: Declaring symbol style lamport* on input line 743.
+Package footmisc Info: Declaring symbol style lamport*-robust on input line 764
+.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/ae\ae.sty
+Package: ae 2001/02/12 1.3 Almost European Computer Modern
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+))
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/ae\aecompl.sty
+Package: aecompl 1998/07/23 0.9 T1 Complements for AE fonts (D. Roegel)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/base\latexsym.sty
+Package: latexsym 1998/08/17 v2.2e Standard LaTeX package (lasy symbols)
+\symlasy=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `lasy' in version `bold'
+(Font)                  U/lasy/m/n --> U/lasy/b/n on input line 52.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\adjustbox.sty
+Package: adjustbox 2020/08/19 v1.3 Adjusting TeX boxes (trim, clip, ...)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+Package: xkeyval 2020/11/20 v2.8 package option processing (HA)
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+\XKV@toks=\toks40
+\XKV@tempa@toks=\toks41
+)
+\XKV@depth=\count365
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\adjcalc.sty
+Package: adjcalc 2012/05/16 v1.1 Provides advanced setlength with multiple back
+-ends (calc, etex, pgfmath)
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\trimclip.sty
+Package: trimclip 2020/08/19 v1.2 Trim and clip general TeX material
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/collectbox\collectbox.s
+ty
+Package: collectbox 2012/05/17 v0.4b Collect macro arguments as boxes
+\collectedbox=\box69
+)
+\tc@llx=\dimen268
+\tc@lly=\dimen269
+\tc@urx=\dimen270
+\tc@ury=\dimen271
+Package trimclip Info: Using driver 'tc-pdftex.def'.
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\tc-pdftex.def
+File: tc-pdftex.def 2019/01/04 v2.2 Clipping driver for pdftex
+))
+\adjbox@Width=\dimen272
+\adjbox@Height=\dimen273
+\adjbox@Depth=\dimen274
+\adjbox@Totalheight=\dimen275
+\adjbox@pwidth=\dimen276
+\adjbox@pheight=\dimen277
+\adjbox@pdepth=\dimen278
+\adjbox@ptotalheight=\dimen279
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/varwidth\varwidth.sty
+Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
+\@vwid@box=\box70
+\sift@deathcycles=\count366
+\@vwid@loff=\dimen280
+\@vwid@roff=\dimen281
+)) (C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/comment\comment.sty
+\CommentStream=\write4
+
+Excluding comment 'comment')
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
+\lst@mode=\count367
+\lst@gtempboxa=\box71
+\lst@token=\toks42
+\lst@length=\count368
+\lst@currlwidth=\dimen282
+\lst@column=\count369
+\lst@pos=\count370
+\lst@lostspace=\dimen283
+\lst@width=\dimen284
+\lst@newlines=\count371
+\lst@lineno=\count372
+\lst@maxwidth=\dimen285
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2020/03/24 1.8d (Carsten Heinz)
+\c@lstnumber=\count373
+\lst@skipnumbers=\count374
+\lst@framebox=\box72
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+File: listings.cfg 2020/03/24 1.8d listings configuration
+))
+Package: listings 2020/03/24 1.8d (Carsten Heinz)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2020/03/24 1.8d listings language file
+))
+
+LaTeX Warning: \include should only be used after \begin{document} on input lin
+e 27.
+
+(configuracoes/configuracoes-pdf.tex
+Package hyperref Info: Option `colorlinks' set `true' on input line 14.
+Package hyperref Info: Option `breaklinks' set `true' on input line 14.
+Package color Info: Redefining color blue on input line 18.
+\Qualificacao_Paulo_Victor@idxfile=\write5
+\openout5 = `Qualificacao_Paulo_Victor.idx'.
+
+
+Writing index file Qualificacao_Paulo_Victor.idx 
+)
+
+LaTeX Warning: \include should only be used after \begin{document} on input lin
+e 35.
+
+(estrutura/pre-textuais/capa.tex)
+
+LaTeX Warning: \include should only be used after \begin{document} on input lin
+e 36.
+
+(estrutura/pre-textuais/folha-rosto.tex)
+LaTeX Font Info:    Trying to load font information for T1+aess on input line 3
+8.
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/ae\t1aess.fd
+File: t1aess.fd 1997/11/16 Font definitions for T1/aess.
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def
+File: l3backend-pdftex.def 2022-04-20 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count375
+\l__pdf_internal_box=\box73
+) (Qualificacao_Paulo_Victor.aux (estrutura/pre-textuais/resumo.aux)
+(estrutura/pre-textuais/listas/listas-ilustracoes/lista-figuras.aux)
+(estrutura/pre-textuais/listas/lista-tabelas.aux)
+(estrutura/pre-textuais/sumario.aux) (estrutura/textuais/introducao.aux)
+(estrutura/textuais/desenvolvimento/revisao-de-literatura.aux)
+(estrutura/textuais/desenvolvimento/experimentos_centrifuga.aux)
+(estrutura/textuais/desenvolvimento/metodos.aux
+
+LaTeX Warning: Label `fig:remaping_flux_validation_2_dinamic' multiply defined.
+
+
+) (estrutura/textuais/desenvolvimento/resultados.aux))
+\openout1 = `Qualificacao_Paulo_Victor.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+Package hyperref Info: Link coloring ON on input line 38.
+\myptabbox=\box74
+\myptabboxwidth=\skip290
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count376
+\scratchdimen=\dimen286
+\scratchbox=\box75
+\nofMPsegments=\count377
+\nofMParguments=\count378
+\everyMPshowfont=\toks43
+\MPscratchCnt=\count379
+\MPscratchDim=\dimen287
+\MPnumerator=\count380
+\makeMPintoPDFobject=\count381
+\everyMPtoPDFconversion=\toks44
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+LaTeX Info: Redefining \microtypecontext on input line 38.
+Package microtype Info: Applying patch `item' on input line 38.
+Package microtype Info: Applying patch `toc' on input line 38.
+Package microtype Info: Applying patch `eqnum' on input line 38.
+Package microtype Info: Applying patch `footnote' on input line 38.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+LaTeX Info: Redefining \showhyphens on input line 38.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `aess' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package lastpage Info: Please have a look at the pageslts package at
+(lastpage)             https://www.ctan.org/pkg/pageslts
+(lastpage)             ! on input line 38.
+\c@lstlisting=\count382
+LaTeX Font Info:    Font shape `T1/aess/b/n' in size <12> not available
+(Font)              Font shape `T1/aess/bx/n' tried instead on input line 41.
+LaTeX Font Info:    Font shape `T1/aess/b/n' in size <14.4> not available
+(Font)              Font shape `T1/aess/bx/n' tried instead on input line 41.
+ [1
+
+{C:/Users/paulo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msa on input line 42.
+
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 42.
+
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 42
+.
+
+(C:\Users\paulo\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
+File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
+)
+Underfull \hbox (badness 10000) in paragraph at lines 42--42
+[]|\T1/aess/m/n/10.95 (+20) Co-
+ []
+
+
+Overfull \hbox (1.04799pt too wide) in paragraph at lines 42--42
+[][]  
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.42 \imprimirfolhaderosto{}
+                                                                 		   % Coma...
+[2
+
+
+
+]
+\openout2 = `estrutura/pre-textuais/resumo.aux'.
+
+ (estrutura/pre-textuais/resumo.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--9
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--11
+
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.21 \end{resumo}
+                  [3
+
+
+])
+\openout2 = `estrutura/pre-textuais/listas/listas-ilustracoes/lista-figuras.aux
+'.
+
+
+(estrutura/pre-textuais/listas/listas-ilustracoes/lista-figuras.tex
+(Qualificacao_Paulo_Victor.lof
+LaTeX Font Info:    Font shape `T1/aess/m/it' in size <12> not available
+(Font)              Font shape `T1/aess/m/sl' tried instead on input line 8.
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.15 ...tre os passos de tempo.}}{34}{figure.4.12}
+                                                  % [4
+
+
+
+
+]
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.34 ...e \citeonline {santos}.}}{54}{figure.5.31}
+                                                  % [5]
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.50 ...�ão desse experimento.}}{70}{figure.5.47}
+                                                  % [6])
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.5 \cleardoublepage
+                     [7])
+\openout2 = `estrutura/pre-textuais/listas/lista-tabelas.aux'.
+
+ (estrutura/pre-textuais/listas/lista-tabelas.tex
+(Qualificacao_Paulo_Victor.lot)
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.5 \cleardoublepage
+                     [8
+
+
+
+
+])
+\openout2 = `estrutura/pre-textuais/sumario.aux'.
+
+ (estrutura/pre-textuais/sumario.tex
+(Qualificacao_Paulo_Victor.toc
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.39 ...tica de degrau}{40}{subsubsection.4.2.3.3}
+                                                  % [9
+
+
+
+
+])
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.7 \cleardoublepage
+                     [10])
+\openout2 = `estrutura/textuais/introducao.aux'.
+
+ (estrutura/textuais/introducao.tex [1
+
+
+
+
+
+]
+LaTeX Font Info:    Font shape `T1/aess/m/it' in size <10> not available
+(Font)              Font shape `T1/aess/m/sl' tried instead on input line 17.
+ [2] [3])
+[4]
+\openout2 = `estrutura/textuais/desenvolvimento/revisao-de-literatura.aux'.
+
+ (estrutura/textuais/desenvolvimento/revisao-de-literatura.tex
+<dados/figuras/offshore_production.png, id=434, 853.1875pt x 440.64626pt>
+File: dados/figuras/offshore_production.png Graphic file (type png)
+<use dados/figuras/offshore_production.png>
+Package pdftex.def Info: dados/figuras/offshore_production.png  used on input l
+ine 15.
+(pdftex.def)             Requested size: 364.00139pt x 188.0017pt.
+ [5
+
+
+
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.1}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.21 
+      <./dados/figuras/offshore_production.png>]
+Package epstopdf Info: Source file: <dados/figuras/submarine_landslide.eps>
+(epstopdf)                    date: 2021-10-31 12:43:18
+(epstopdf)                    size: 160977 bytes
+(epstopdf)             Output file: <dados/figuras/submarine_landslide-eps-conv
+erted-to.pdf>
+(epstopdf)                    date: 2021-10-31 12:43:51
+(epstopdf)                    size: 143778 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/submar
+ine_landslide-eps-converted-to.pdf dados/figuras/submarine_landslide.eps>
+(epstopdf)             \includegraphics on input line 25.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/submarine_landslide-eps-converte
+d-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> al
+lowed
+<dados/figuras/submarine_landslide-eps-converted-to.pdf, id=444, 396.48125pt x 
+565.11125pt>
+File: dados/figuras/submarine_landslide-eps-converted-to.pdf Graphic file (type
+ pdf)
+<use dados/figuras/submarine_landslide-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/submarine_landslide-eps-converted-to.pdf
+  used on input line 25.
+(pdftex.def)             Requested size: 364.00139pt x 518.8308pt.
+[6
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.2}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.31 
+      <./dados/figuras/submarine_landslide-eps-converted-to.pdf>]
+<dados/figuras/runout_angle.png, id=465, 352.31625pt x 203.5605pt>
+File: dados/figuras/runout_angle.png Graphic file (type png)
+<use dados/figuras/runout_angle.png>
+Package pdftex.def Info: dados/figuras/runout_angle.png  used on input line 35.
+
+(pdftex.def)             Requested size: 364.00139pt x 210.3126pt.
+ [7
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.3}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.46 
+      <./dados/figuras/runout_angle.png>] [8]
+Package epstopdf Info: Source file: <dados/figuras/retrogressive_model.eps>
+(epstopdf)                    date: 2021-10-31 08:30:10
+(epstopdf)                    size: 48813 bytes
+(epstopdf)             Output file: <dados/figuras/retrogressive_model-eps-conv
+erted-to.pdf>
+(epstopdf)                    date: 2021-10-31 12:31:21
+(epstopdf)                    size: 15524 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/retrog
+ressive_model-eps-converted-to.pdf dados/figuras/retrogressive_model.eps>
+(epstopdf)             \includegraphics on input line 81.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/retrogressive_model-eps-converte
+d-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> al
+lowed
+<dados/figuras/retrogressive_model-eps-converted-to.pdf, id=520, 396.48125pt x 
+526.96875pt>
+File: dados/figuras/retrogressive_model-eps-converted-to.pdf Graphic file (type
+ pdf)
+<use dados/figuras/retrogressive_model-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/retrogressive_model-eps-converted-to.pdf
+  used on input line 81.
+(pdftex.def)             Requested size: 273.00278pt x 362.86102pt.
+[9] [10
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.4}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.94 
+      <./dados/figuras/retrogressive_model-eps-converted-to.pdf>] [11]
+LaTeX Font Info:    Trying to load font information for TS1+aess on input line 
+143.
+LaTeX Font Info:    No file TS1aess.fd. on input line 143.
+
+
+LaTeX Font Warning: Font shape `TS1/aess/m/n' undefined
+(Font)              using `TS1/cmr/m/n' instead
+(Font)              for symbol `textbullet' on input line 143.
+
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `aess' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+[12] [13] [14]
+<dados/figuras/rheology.png, id=635, 1207.51125pt x 663.22781pt>
+File: dados/figuras/rheology.png Graphic file (type png)
+<use dados/figuras/rheology.png>
+Package pdftex.def Info: dados/figuras/rheology.png  used on input line 290.
+(pdftex.def)             Requested size: 364.00139pt x 199.92116pt.
+) [15
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.5}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.62 ...ais/desenvolvimento/revisao-de-literatura}
+                                                        % Revisão de Litera...
+ <./dados/figuras/rheology.png>]
+\openout2 = `estrutura/textuais/desenvolvimento/experimentos_centrifuga.aux'.
+
+
+(estrutura/textuais/desenvolvimento/experimentos_centrifuga.tex
+Package epstopdf Info: Source file: <dados/figuras/centrifuge_initial.eps>
+(epstopdf)                    date: 2021-10-31 13:03:48
+(epstopdf)                    size: 71996 bytes
+(epstopdf)             Output file: <dados/figuras/centrifuge_initial-eps-conve
+rted-to.pdf>
+(epstopdf)                    date: 2021-10-31 13:04:17
+(epstopdf)                    size: 51111 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/centri
+fuge_initial-eps-converted-to.pdf dados/figuras/centrifuge_initial.eps>
+(epstopdf)             \includegraphics on input line 17.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/centrifuge_initial-eps-converted
+-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> all
+owed
+<dados/figuras/centrifuge_initial-eps-converted-to.pdf, id=652, 407.5225pt x 29
+6.10625pt>
+File: dados/figuras/centrifuge_initial-eps-converted-to.pdf Graphic file (type 
+pdf)
+<use dados/figuras/centrifuge_initial-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/centrifuge_initial-eps-converted-to.pdf 
+ used on input line 17.
+(pdftex.def)             Requested size: 227.5pt x 165.30328pt.
+[16
+
+
+
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.6}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.23 
+      <./dados/figuras/centrifuge_initial-eps-converted-to.pdf>] [17]
+Overfull \hbox (2.98738pt too wide) in paragraph at lines 67--84
+[][] 
+ []
+
+Package epstopdf Info: Source file: <dados/figuras/prototipoxmodelo.eps>
+(epstopdf)                    date: 2021-10-31 13:00:30
+(epstopdf)                    size: 22595 bytes
+(epstopdf)             Output file: <dados/figuras/prototipoxmodelo-eps-convert
+ed-to.pdf>
+(epstopdf)                    date: 2021-10-31 13:04:18
+(epstopdf)                    size: 10236 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/protot
+ipoxmodelo-eps-converted-to.pdf dados/figuras/prototipoxmodelo.eps>
+(epstopdf)             \includegraphics on input line 91.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/prototipoxmodelo-eps-converted-t
+o.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allow
+ed
+<dados/figuras/prototipoxmodelo-eps-converted-to.pdf, id=696, 258.9675pt x 133.
+49875pt>
+File: dados/figuras/prototipoxmodelo-eps-converted-to.pdf Graphic file (type pd
+f)
+<use dados/figuras/prototipoxmodelo-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/prototipoxmodelo-eps-converted-to.pdf  u
+sed on input line 91.
+(pdftex.def)             Requested size: 364.00139pt x 187.66489pt.
+[18
+pdfTeX warning (ext4): destination with the same identifier (name{table.3.1}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.103 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.7}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.103 
+       <./dados/figuras/prototipoxmodelo-eps-converted-to.pdf>] [19]
+<dados/figuras/bucky.jpg, id=743, 389.455pt x 776.9025pt>
+File: dados/figuras/bucky.jpg Graphic file (type jpg)
+<use dados/figuras/bucky.jpg>
+Package pdftex.def Info: dados/figuras/bucky.jpg  used on input line 171.
+(pdftex.def)             Requested size: 227.5pt x 453.8282pt.
+ [20]
+[21
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.8}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.182 	\item V
+              alidação de métodos numéricos - uma implementação de um ...
+ <./dados/figuras/bucky.jpg>]) [22]
+\openout2 = `estrutura/textuais/desenvolvimento/metodos.aux'.
+
+
+(estrutura/textuais/desenvolvimento/metodos.tex [23
+
+
+
+
+]
+Package epstopdf Info: Source file: <dados/figuras/lag_vs_eul.eps>
+(epstopdf)                    date: 2021-10-31 08:24:20
+(epstopdf)                    size: 21604 bytes
+(epstopdf)             Output file: <dados/figuras/lag_vs_eul-eps-converted-to.
+pdf>
+(epstopdf)                    date: 2021-10-31 08:24:56
+(epstopdf)                    size: 10661 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/lag_vs
+_eul-eps-converted-to.pdf dados/figuras/lag_vs_eul.eps>
+(epstopdf)             \includegraphics on input line 44.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/lag_vs_eul-eps-converted-to.pdf)
+: PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<dados/figuras/lag_vs_eul-eps-converted-to.pdf, id=784, 538.01pt x 209.78375pt>
+
+File: dados/figuras/lag_vs_eul-eps-converted-to.pdf Graphic file (type pdf)
+<use dados/figuras/lag_vs_eul-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/lag_vs_eul-eps-converted-to.pdf  used on
+ input line 44.
+(pdftex.def)             Requested size: 409.49722pt x 159.67416pt.
+Package epstopdf Info: Source file: <dados/figuras/config_inicial_final.eps>
+(epstopdf)                    date: 2021-11-16 12:23:41
+(epstopdf)                    size: 24670 bytes
+(epstopdf)             Output file: <dados/figuras/config_inicial_final-eps-con
+verted-to.pdf>
+(epstopdf)                    date: 2021-11-16 12:31:13
+(epstopdf)                    size: 10255 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/config
+_inicial_final-eps-converted-to.pdf dados/figuras/config_inicial_final.eps>
+(epstopdf)             \includegraphics on input line 74.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/config_inicial_final-eps-convert
+ed-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> a
+llowed
+<dados/figuras/config_inicial_final-eps-converted-to.pdf, id=786, 130.4875pt x 
+101.37875pt>
+File: dados/figuras/config_inicial_final-eps-converted-to.pdf Graphic file (typ
+e pdf)
+<use dados/figuras/config_inicial_final-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/config_inicial_final-eps-converted-to.pd
+f  used on input line 74.
+(pdftex.def)             Requested size: 227.5pt x 176.75337pt.
+[24
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.9}) 
+has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.77 \end{figure}
+                  <./dados/figuras/lag_vs_eul-eps-converted-to.pdf>] [25
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.10})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.107 
+       <./dados/figuras/config_inicial_final-eps-converted-to.pdf>] [26]
+
+LaTeX Warning: Citation `leal2007advanced' on page 27 undefined on input line 1
+55.
+
+[27] [28] Excluding 'comment' comment. [29] [30] [31]
+Package epstopdf Info: Source file: <dados/figuras/1d_Ne.eps>
+(epstopdf)                    date: 2021-11-15 20:05:35
+(epstopdf)                    size: 8624 bytes
+(epstopdf)             Output file: <dados/figuras/1d_Ne-eps-converted-to.pdf>
+(epstopdf)                    date: 2021-11-15 20:06:12
+(epstopdf)                    size: 5429 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/1d_Ne-
+eps-converted-to.pdf dados/figuras/1d_Ne.eps>
+(epstopdf)             \includegraphics on input line 450.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/1d_Ne-eps-converted-to.pdf): PDF
+ inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<dados/figuras/1d_Ne-eps-converted-to.pdf, id=888, 122.4575pt x 46.1725pt>
+File: dados/figuras/1d_Ne-eps-converted-to.pdf Graphic file (type pdf)
+<use dados/figuras/1d_Ne-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/1d_Ne-eps-converted-to.pdf  used on inpu
+t line 450.
+(pdftex.def)             Requested size: 181.99722pt x 68.62375pt.
+[32
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.11})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.493 \end{equation}
+                     <./dados/figuras/1d_Ne-eps-converted-to.pdf>]
+Package epstopdf Info: Source file: <dados/figuras/integration_scheme.eps>
+(epstopdf)                    date: 2021-10-31 08:27:11
+(epstopdf)                    size: 59165 bytes
+(epstopdf)             Output file: <dados/figuras/integration_scheme-eps-conve
+rted-to.pdf>
+(epstopdf)                    date: 2021-10-31 09:55:13
+(epstopdf)                    size: 16134 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/integr
+ation_scheme-eps-converted-to.pdf dados/figuras/integration_scheme.eps>
+(epstopdf)             \includegraphics on input line 524.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/integration_scheme-eps-converted
+-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> all
+owed
+<dados/figuras/integration_scheme-eps-converted-to.pdf, id=906, 326.21875pt x 2
+09.78375pt>
+File: dados/figuras/integration_scheme-eps-converted-to.pdf Graphic file (type 
+pdf)
+<use dados/figuras/integration_scheme-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/integration_scheme-eps-converted-to.pdf 
+ used on input line 524.
+(pdftex.def)             Requested size: 364.00139pt x 234.1015pt.
+[33] [34
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.12})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.562 \end{equation}
+                     <./dados/figuras/integration_scheme-eps-converted-to.pdf>]
+Package epstopdf Info: Source file: <dados/figuras/integration_flowchart.eps>
+(epstopdf)                    date: 2021-10-31 21:58:46
+(epstopdf)                    size: 79644 bytes
+(epstopdf)             Output file: <dados/figuras/integration_flowchart-eps-co
+nverted-to.pdf>
+(epstopdf)                    date: 2021-10-31 22:00:54
+(epstopdf)                    size: 28555 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/integr
+ation_flowchart-eps-converted-to.pdf dados/figuras/integration_flowchart.eps>
+(epstopdf)             \includegraphics on input line 569.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/integration_flowchart-eps-conver
+ted-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> 
+allowed
+<dados/figuras/integration_flowchart-eps-converted-to.pdf, id=938, 307.1475pt x
+ 425.59pt>
+File: dados/figuras/integration_flowchart-eps-converted-to.pdf Graphic file (ty
+pe pdf)
+<use dados/figuras/integration_flowchart-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/integration_flowchart-eps-converted-to.p
+df  used on input line 569.
+(pdftex.def)             Requested size: 273.00278pt x 378.29984pt.
+[35
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.13})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.581 
+       <./dados/figuras/integration_flowchart-eps-converted-to.pdf>]
+<dados/figuras/graph_N(x).png, id=959, 501.875pt x 501.875pt>
+File: dados/figuras/graph_N(x).png Graphic file (type png)
+<use dados/figuras/graph_N(x).png>
+Package pdftex.def Info: dados/figuras/graph_N(x).png  used on input line 595.
+(pdftex.def)             Requested size: 181.99722pt x 181.99968pt.
+<dados/figuras/graph_dN(x).png, id=961, 501.875pt x 501.875pt>
+File: dados/figuras/graph_dN(x).png Graphic file (type png)
+<use dados/figuras/graph_dN(x).png>
+Package pdftex.def Info: dados/figuras/graph_dN(x).png  used on input line 615.
+
+(pdftex.def)             Requested size: 181.99722pt x 181.99968pt.
+ [36
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.14})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.619 
+       <./dados/figuras/graph_N(x).png (PNG copy)>] [37
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.15})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.634 \end{equation}
+                     <./dados/figuras/graph_dN(x).png (PNG copy)>] [38]
+[39] [40]
+<dados/figuras/grafico_funcao_peso.png, id=1026, 501.875pt x 501.875pt>
+File: dados/figuras/grafico_funcao_peso.png Graphic file (type png)
+<use dados/figuras/grafico_funcao_peso.png>
+Package pdftex.def Info: dados/figuras/grafico_funcao_peso.png  used on input l
+ine 846.
+(pdftex.def)             Requested size: 181.99722pt x 181.99968pt.
+ [41]
+<dados/figuras/grafico_derivada_funcao_peso.png, id=1035, 501.875pt x 501.875pt
+>
+File: dados/figuras/grafico_derivada_funcao_peso.png Graphic file (type png)
+<use dados/figuras/grafico_derivada_funcao_peso.png>
+Package pdftex.def Info: dados/figuras/grafico_derivada_funcao_peso.png  used o
+n input line 854.
+(pdftex.def)             Requested size: 181.99722pt x 181.99968pt.
+ [42
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.16})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.869 \end{equation}
+                    
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.17})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.869 \end{equation}
+                     <./dados/figuras/grafico_funcao_peso.png (PNG copy)> <./da
+dos/figuras/grafico_derivada_funcao_peso.png (PNG copy)>]
+Package epstopdf Info: Source file: <dados/figuras/tangential_particles.eps>
+(epstopdf)                    date: 2021-10-31 21:59:29
+(epstopdf)                    size: 30003 bytes
+(epstopdf)             Output file: <dados/figuras/tangential_particles-eps-con
+verted-to.pdf>
+(epstopdf)                    date: 2021-10-31 22:00:55
+(epstopdf)                    size: 12666 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/tangen
+tial_particles-eps-converted-to.pdf dados/figuras/tangential_particles.eps>
+(epstopdf)             \includegraphics on input line 876.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/tangential_particles-eps-convert
+ed-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> a
+llowed
+<dados/figuras/tangential_particles-eps-converted-to.pdf, id=1041, 232.87pt x 4
+63.7325pt>
+File: dados/figuras/tangential_particles-eps-converted-to.pdf Graphic file (typ
+e pdf)
+<use dados/figuras/tangential_particles-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/tangential_particles-eps-converted-to.pd
+f  used on input line 876.
+(pdftex.def)             Requested size: 113.75pt x 226.51624pt.
+Package epstopdf Info: Source file: <dados/figuras/malhas_independentes_globais
+.eps>
+(epstopdf)                    date: 2021-10-31 11:48:56
+(epstopdf)                    size: 27182 bytes
+(epstopdf)             Output file: <dados/figuras/malhas_independentes_globais
+-eps-converted-to.pdf>
+(epstopdf)                    date: 2021-10-31 21:57:10
+(epstopdf)                    size: 4122 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/malhas
+_independentes_globais-eps-converted-to.pdf dados/figuras/malhas_independentes_
+globais.eps>
+(epstopdf)             \includegraphics on input line 888.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/malhas_independentes_globais-eps
+-converted-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version
+ <1.5> allowed
+<dados/figuras/malhas_independentes_globais-eps-converted-to.pdf, id=1050, 279.
+0425pt x 249.93375pt>
+File: dados/figuras/malhas_independentes_globais-eps-converted-to.pdf Graphic f
+ile (type pdf)
+<use dados/figuras/malhas_independentes_globais-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/malhas_independentes_globais-eps-convert
+ed-to.pdf  used on input line 888.
+(pdftex.def)             Requested size: 318.49861pt x 285.2821pt.
+[43
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.18})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.892 
+       <./dados/figuras/tangential_particles-eps-converted-to.pdf>] [44
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.19})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.901 
+       <./dados/figuras/malhas_independentes_globais-eps-converted-to.pdf>]
+Package epstopdf Info: Source file: <dados/figuras/remaping_flux.eps>
+(epstopdf)                    date: 2021-10-31 11:39:59
+(epstopdf)                    size: 159564 bytes
+(epstopdf)             Output file: <dados/figuras/remaping_flux-eps-converted-
+to.pdf>
+(epstopdf)                    date: 2021-10-31 11:58:29
+(epstopdf)                    size: 49923 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/remapi
+ng_flux-eps-converted-to.pdf dados/figuras/remaping_flux.eps>
+(epstopdf)             \includegraphics on input line 931.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/remaping_flux-eps-converted-to.p
+df): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<dados/figuras/remaping_flux-eps-converted-to.pdf, id=1071, 546.04pt x 138.5175
+pt>
+File: dados/figuras/remaping_flux-eps-converted-to.pdf Graphic file (type pdf)
+<use dados/figuras/remaping_flux-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/remaping_flux-eps-converted-to.pdf  used
+ on input line 931.
+(pdftex.def)             Requested size: 455.0pt x 115.4239pt.
+[45]
+Package epstopdf Info: Source file: <dados/figuras/remaping_flux_validation.eps
+>
+(epstopdf)                    date: 2021-10-31 11:38:36
+(epstopdf)                    size: 123188 bytes
+(epstopdf)             Output file: <dados/figuras/remaping_flux_validation-eps
+-converted-to.pdf>
+(epstopdf)                    date: 2021-10-31 11:58:30
+(epstopdf)                    size: 39422 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/remapi
+ng_flux_validation-eps-converted-to.pdf dados/figuras/remaping_flux_validation.
+eps>
+(epstopdf)             \includegraphics on input line 952.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/remaping_flux_validation-eps-con
+verted-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.
+5> allowed
+<dados/figuras/remaping_flux_validation-eps-converted-to.pdf, id=1081, 521.95pt
+ x 145.54375pt>
+File: dados/figuras/remaping_flux_validation-eps-converted-to.pdf Graphic file 
+(type pdf)
+<use dados/figuras/remaping_flux_validation-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/remaping_flux_validation-eps-converted-t
+o.pdf  used on input line 952.
+(pdftex.def)             Requested size: 455.0pt x 126.87741pt.
+[46
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.20})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.956 
+       <./dados/figuras/remaping_flux-eps-converted-to.pdf>]
+<dados/figuras/remaping_validation_1_static.png, id=1092, 885.5484pt x 289.5618
+pt>
+File: dados/figuras/remaping_validation_1_static.png Graphic file (type png)
+<use dados/figuras/remaping_validation_1_static.png>
+Package pdftex.def Info: dados/figuras/remaping_validation_1_static.png  used o
+n input line 962.
+(pdftex.def)             Requested size: 455.0pt x 148.77914pt.
+<dados/figuras/remaping_validation_1_dinamic.png, id=1093, 678.8562pt x 371.949
+6pt>
+File: dados/figuras/remaping_validation_1_dinamic.png Graphic file (type png)
+<use dados/figuras/remaping_validation_1_dinamic.png>
+Package pdftex.def Info: dados/figuras/remaping_validation_1_dinamic.png  used 
+on input line 970.
+(pdftex.def)             Requested size: 455.0pt x 249.29573pt.
+ [47
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.21})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.974 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.22})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.974 
+       <./dados/figuras/remaping_flux_validation-eps-converted-to.pdf> <./dados
+/figuras/remaping_validation_1_static.png>]
+<dados/figuras/remaping_validation_2_static.png, id=1105, 779.0706pt x 432.6564
+pt>
+File: dados/figuras/remaping_validation_2_static.png Graphic file (type png)
+<use dados/figuras/remaping_validation_2_static.png>
+Package pdftex.def Info: dados/figuras/remaping_validation_2_static.png  used o
+n input line 985.
+(pdftex.def)             Requested size: 364.00139pt x 202.147pt.
+ [48
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.23})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.989 
+       <./dados/figuras/remaping_validation_1_dinamic.png>]
+<dados/figuras/remaping_validation_2_dinamic.png, id=1111, 631.158pt x 494.3268
+pt>
+File: dados/figuras/remaping_validation_2_dinamic.png Graphic file (type png)
+<use dados/figuras/remaping_validation_2_dinamic.png>
+Package pdftex.def Info: dados/figuras/remaping_validation_2_dinamic.png  used 
+on input line 993.
+(pdftex.def)             Requested size: 364.00139pt x 285.08803pt.
+<dados/figuras/remaping_validation_2_dinamic_water.png, id=1112, 647.0574pt x 4
+94.3268pt>
+File: dados/figuras/remaping_validation_2_dinamic_water.png Graphic file (type 
+png)
+<use dados/figuras/remaping_validation_2_dinamic_water.png>
+Package pdftex.def Info: dados/figuras/remaping_validation_2_dinamic_water.png 
+ used on input line 1001.
+(pdftex.def)             Requested size: 364.00139pt x 278.0883pt.
+ [49
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.24})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1005 
+       
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.25})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1005 
+        <./dados/figuras/remaping_validation_2_static.png> <./dados/figuras/rem
+aping_validation_2_dinamic.png>]) [50
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.26})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.64 ...strutura/textuais/desenvolvimento/metodos}
+                                                           			% Métodos num...
+ <./dados/figuras/remaping_validation_2_dinamic_water.png>]
+\openout2 = `estrutura/textuais/desenvolvimento/resultados.aux'.
+
+
+(estrutura/textuais/desenvolvimento/resultados.tex
+<dados/figuras/centrifuga_uenf.png, id=1129, 571.38469pt x 320.69812pt>
+File: dados/figuras/centrifuga_uenf.png Graphic file (type png)
+<use dados/figuras/centrifuga_uenf.png>
+Package pdftex.def Info: dados/figuras/centrifuga_uenf.png  used on input line 
+16.
+(pdftex.def)             Requested size: 455.0pt x 255.37462pt.
+ [51
+
+
+
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.27})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.22 
+      <./dados/figuras/centrifuga_uenf.png>]
+<dados/figuras/compartimento_santos.png, id=1139, 972.63374pt x 721.94719pt>
+File: dados/figuras/compartimento_santos.png Graphic file (type png)
+<use dados/figuras/compartimento_santos.png>
+Package pdftex.def Info: dados/figuras/compartimento_santos.png  used on input 
+line 26.
+(pdftex.def)             Requested size: 364.00139pt x 270.17873pt.
+<dados/figuras/duto_santos.png, id=1142, 411.03563pt x 210.03468pt>
+File: dados/figuras/duto_santos.png Graphic file (type png)
+<use dados/figuras/duto_santos.png>
+Package pdftex.def Info: dados/figuras/duto_santos.png  used on input line 34.
+(pdftex.def)             Requested size: 364.00139pt x 186.00085pt.
+ [52
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.28})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.40 
+     
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.29})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.40 
+      <./dados/figuras/compartimento_santos.png> <./dados/figuras/duto_santos.p
+ng>]
+<dados/figuras/teste7_santos.png, id=1154, 488.57532pt x 304.13625pt>
+File: dados/figuras/teste7_santos.png Graphic file (type png)
+<use dados/figuras/teste7_santos.png>
+Package pdftex.def Info: dados/figuras/teste7_santos.png  used on input line 48
+.
+(pdftex.def)             Requested size: 364.00139pt x 226.59337pt.
+ [53
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.30})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.56 
+      <./dados/figuras/teste7_santos.png>]
+<dados/figuras/LCCV_uenf.png, id=1168, 778.40813pt x 569.87906pt>
+File: dados/figuras/LCCV_uenf.png Graphic file (type png)
+<use dados/figuras/LCCV_uenf.png>
+Package pdftex.def Info: dados/figuras/LCCV_uenf.png  used on input line 66.
+(pdftex.def)             Requested size: 364.00139pt x 266.49536pt.
+ [54
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.31})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.72 
+      <./dados/figuras/LCCV_uenf.png>]
+<dados/figuras/centrifuga_hotta.png, id=1192, 1335.48938pt x 654.94687pt>
+File: dados/figuras/centrifuga_hotta.png Graphic file (type png)
+<use dados/figuras/centrifuga_hotta.png>
+Package pdftex.def Info: dados/figuras/centrifuga_hotta.png  used on input line
+ 84.
+(pdftex.def)             Requested size: 364.00139pt x 178.50696pt.
+ [55]
+<dados/figuras/transdutores_hotta.png, id=1200, 439.6425pt x 253.69781pt>
+File: dados/figuras/transdutores_hotta.png Graphic file (type png)
+<use dados/figuras/transdutores_hotta.png>
+Package pdftex.def Info: dados/figuras/transdutores_hotta.png  used on input li
+ne 92.
+(pdftex.def)             Requested size: 364.00139pt x 210.05426pt.
+<dados/figuras/aquaplanagem_hotta.png, id=1216, 337.26pt x 289.83281pt>
+File: dados/figuras/aquaplanagem_hotta.png Graphic file (type png)
+<use dados/figuras/aquaplanagem_hotta.png>
+Package pdftex.def Info: dados/figuras/aquaplanagem_hotta.png  used on input li
+ne 102.
+(pdftex.def)             Requested size: 364.00139pt x 312.82018pt.
+ [56
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.32})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.106 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.33})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.106 
+       <./dados/figuras/centrifuga_hotta.png> <./dados/figuras/transdutores_hot
+ta.png>]
+Package epstopdf Info: Source file: <dados/figuras/fluxograma.eps>
+(epstopdf)                    date: 2021-10-31 11:22:13
+(epstopdf)                    size: 104767 bytes
+(epstopdf)             Output file: <dados/figuras/fluxograma-eps-converted-to.
+pdf>
+(epstopdf)                    date: 2021-10-31 11:58:27
+(epstopdf)                    size: 36837 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/fluxog
+rama-eps-converted-to.pdf dados/figuras/fluxograma.eps>
+(epstopdf)             \includegraphics on input line 112.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/fluxograma-eps-converted-to.pdf)
+: PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<dados/figuras/fluxograma-eps-converted-to.pdf, id=1224, 335.2525pt x 319.1925p
+t>
+File: dados/figuras/fluxograma-eps-converted-to.pdf Graphic file (type pdf)
+<use dados/figuras/fluxograma-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/fluxograma-eps-converted-to.pdf  used on
+ input line 112.
+(pdftex.def)             Requested size: 364.00139pt x 346.5638pt.
+[57
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.34})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.116 
+       <./dados/figuras/aquaplanagem_hotta.png>]
+<dados/figuras/comparativo_hotta.png, id=1233, 620.3175pt x 166.37157pt>
+File: dados/figuras/comparativo_hotta.png Graphic file (type png)
+<use dados/figuras/comparativo_hotta.png>
+Package pdftex.def Info: dados/figuras/comparativo_hotta.png  used on input lin
+e 124.
+(pdftex.def)             Requested size: 455.0pt x 122.03156pt.
+ [58
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.35})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.128 
+       <./dados/figuras/fluxograma-eps-converted-to.pdf>]
+Package epstopdf Info: Source file: <dados/figuras/modelo_hotta_pv.eps>
+(epstopdf)                    date: 2021-10-31 11:10:12
+(epstopdf)                    size: 15132 bytes
+(epstopdf)             Output file: <dados/figuras/modelo_hotta_pv-eps-converte
+d-to.pdf>
+(epstopdf)                    date: 2021-10-31 12:01:14
+(epstopdf)                    size: 8156 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/modelo
+_hotta_pv-eps-converted-to.pdf dados/figuras/modelo_hotta_pv.eps>
+(epstopdf)             \includegraphics on input line 149.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/modelo_hotta_pv-eps-converted-to
+.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowe
+d
+<dados/figuras/modelo_hotta_pv-eps-converted-to.pdf, id=1254, 585.18625pt x 189
+.70876pt>
+File: dados/figuras/modelo_hotta_pv-eps-converted-to.pdf Graphic file (type pdf
+)
+<use dados/figuras/modelo_hotta_pv-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/modelo_hotta_pv-eps-converted-to.pdf  us
+ed on input line 149.
+(pdftex.def)             Requested size: 455.0pt x 147.50906pt.
+[59
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.36})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.155 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{table.5.2}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.155 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.37})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.155 
+       <./dados/figuras/comparativo_hotta.png> <./dados/figuras/modelo_hotta_pv
+-eps-converted-to.pdf>]
+<dados/figuras/w85.png, id=1275, 365.86688pt x 212.29312pt>
+File: dados/figuras/w85.png Graphic file (type png)
+<use dados/figuras/w85.png>
+Package pdftex.def Info: dados/figuras/w85.png  used on input line 178.
+(pdftex.def)             Requested size: 364.00139pt x 211.22038pt.
+<dados/figuras/w90.png, id=1279, 341.02406pt x 239.39438pt>
+File: dados/figuras/w90.png Graphic file (type png)
+<use dados/figuras/w90.png>
+Package pdftex.def Info: dados/figuras/w90.png  used on input line 188.
+(pdftex.def)             Requested size: 364.00139pt x 255.53941pt.
+ [60
+pdfTeX warning (ext4): destination with the same identifier (name{table.5.3}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.192 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.38})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.192 
+       <./dados/figuras/w85.png>]
+<dados/figuras/w100.png, id=1287, 335.75438pt x 239.39438pt>
+File: dados/figuras/w100.png Graphic file (type png)
+<use dados/figuras/w100.png>
+Package pdftex.def Info: dados/figuras/w100.png  used on input line 198.
+(pdftex.def)             Requested size: 364.00139pt x 259.53564pt.
+ [61
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.39})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.202 
+       <./dados/figuras/w90.png>] [62
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.40})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.210 
+       <./dados/figuras/w100.png>]
+<dados/figuras/LCCV_hotta_semagua.png, id=1303, 1068.99374pt x 387.69844pt>
+File: dados/figuras/LCCV_hotta_semagua.png Graphic file (type png)
+<use dados/figuras/LCCV_hotta_semagua.png>
+Package pdftex.def Info: dados/figuras/LCCV_hotta_semagua.png  used on input li
+ne 214.
+(pdftex.def)             Requested size: 364.00139pt x 132.01685pt.
+<dados/figuras/LCCV_hotta.png, id=1309, 877.77937pt x 551.05875pt>
+File: dados/figuras/LCCV_hotta.png Graphic file (type png)
+<use dados/figuras/LCCV_hotta.png>
+Package pdftex.def Info: dados/figuras/LCCV_hotta.png  used on input line 226.
+(pdftex.def)             Requested size: 364.00139pt x 228.51694pt.
+ [63
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.41})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.230 
+       <./dados/figuras/LCCV_hotta_semagua.png>] [64
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.42})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.249 
+       <./dados/figuras/LCCV_hotta.png>]
+Package epstopdf Info: Source file: <dados/figuras/db_esquema.eps>
+(epstopdf)                    date: 2021-10-31 12:21:03
+(epstopdf)                    size: 54881 bytes
+(epstopdf)             Output file: <dados/figuras/db_esquema-eps-converted-to.
+pdf>
+(epstopdf)                    date: 2021-10-31 12:21:59
+(epstopdf)                    size: 21785 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/db_esq
+uema-eps-converted-to.pdf dados/figuras/db_esquema.eps>
+(epstopdf)             \includegraphics on input line 259.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/db_esquema-eps-converted-to.pdf)
+: PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<dados/figuras/db_esquema-eps-converted-to.pdf, id=1346, 355.3275pt x 351.3125p
+t>
+File: dados/figuras/db_esquema-eps-converted-to.pdf Graphic file (type pdf)
+<use dados/figuras/db_esquema-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/db_esquema-eps-converted-to.pdf  used on
+ input line 259.
+(pdftex.def)             Requested size: 318.49861pt x 314.90785pt.
+[65
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.43})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.267 
+       <./dados/figuras/db_esquema-eps-converted-to.pdf>]
+
+LaTeX Warning: Command \' invalid in math mode on input line 307.
+
+Missing character: There is no � in font cmr8!
+[66]
+<dados/figuras/dambreak_comparison.png, id=1379, 914.9382pt x 586.8324pt>
+File: dados/figuras/dambreak_comparison.png Graphic file (type png)
+<use dados/figuras/dambreak_comparison.png>
+Package pdftex.def Info: dados/figuras/dambreak_comparison.png  used on input l
+ine 316.
+(pdftex.def)             Requested size: 455.0pt x 291.83951pt.
+ [67
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.44})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.322 
+       <./dados/figuras/dambreak_comparison.png>]
+<dados/figuras/dambreak_graphs.png, id=1389, 855.195pt x 560.3334pt>
+File: dados/figuras/dambreak_graphs.png Graphic file (type png)
+<use dados/figuras/dambreak_graphs.png>
+Package pdftex.def Info: dados/figuras/dambreak_graphs.png  used on input line 
+326.
+(pdftex.def)             Requested size: 455.0pt x 298.12099pt.
+ [68
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.45})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.340 
+       <./dados/figuras/dambreak_graphs.png>]
+Package epstopdf Info: Source file: <dados/figuras/flex_esquema.eps>
+(epstopdf)                    date: 2021-10-31 12:17:49
+(epstopdf)                    size: 56037 bytes
+(epstopdf)             Output file: <dados/figuras/flex_esquema-eps-converted-t
+o.pdf>
+(epstopdf)                    date: 2021-10-31 12:18:52
+(epstopdf)                    size: 22262 bytes
+(epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/flex_e
+squema-eps-converted-to.pdf dados/figuras/flex_esquema.eps>
+(epstopdf)             \includegraphics on input line 368.
+Package epstopdf Info: Output file is already uptodate.
+
+
+pdfTeX warning: pdflatex (file ./dados/figuras/flex_esquema-eps-converted-to.pd
+f): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<dados/figuras/flex_esquema-eps-converted-to.pdf, id=1410, 472.76625pt x 409.53
+pt>
+File: dados/figuras/flex_esquema-eps-converted-to.pdf Graphic file (type pdf)
+<use dados/figuras/flex_esquema-eps-converted-to.pdf>
+Package pdftex.def Info: dados/figuras/flex_esquema-eps-converted-to.pdf  used 
+on input line 368.
+(pdftex.def)             Requested size: 273.00278pt x 236.49023pt.
+[69
+pdfTeX warning (ext4): destination with the same identifier (name{table.5.4}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.376 
+      
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.46})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.376 
+       <./dados/figuras/flex_esquema-eps-converted-to.pdf>]
+<dados/figuras/flex_comparison.png, id=1436, 798.8244pt x 462.528pt>
+File: dados/figuras/flex_comparison.png Graphic file (type png)
+<use dados/figuras/flex_comparison.png>
+Package pdftex.def Info: dados/figuras/flex_comparison.png  used on input line 
+384.
+(pdftex.def)             Requested size: 364.00139pt x 210.7611pt.
+<dados/figuras/flex_graphs.png, id=1437, 925.056pt x 349.305pt>
+File: dados/figuras/flex_graphs.png Graphic file (type png)
+<use dados/figuras/flex_graphs.png>
+Package pdftex.def Info: dados/figuras/flex_graphs.png  used on input line 392.
+
+(pdftex.def)             Requested size: 455.0pt x 171.81119pt.
+ [70
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.47})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.396 
+       <./dados/figuras/flex_comparison.png>]) [71
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.48})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.65 ...utura/textuais/desenvolvimento/resultados}
+                                                                   % Resultados
+ <./dados/figuras/flex_graphs.png>] (Qualificacao_Paulo_Victor.bbl
+(Qualificacao_Paulo_Victor.brf)
+\tf@brf=\write6
+\openout6 = `Qualificacao_Paulo_Victor.brf'.
+
+
+bibitemlist
+
+Package hyperref Warning: Suppressing empty link on input line 14.
+
+
+Package hyperref Warning: Suppressing empty link on input line 21.
+
+[72
+
+
+
+]
+
+Package hyperref Warning: Suppressing empty link on input line 110.
+
+[73]
+
+Package hyperref Warning: Suppressing empty link on input line 211.
+
+[74]
+
+Package hyperref Warning: Suppressing empty link on input line 323.
+
+
+Package hyperref Warning: Suppressing empty link on input line 363.
+
+[75]
+
+Package hyperref Warning: Suppressing empty link on input line 404.
+
+[76]) 
+AED: lastpage setting LastPage
+[77]
+\tf@lof=\write7
+\openout7 = `Qualificacao_Paulo_Victor.lof'.
+
+\tf@lot=\write8
+\openout8 = `Qualificacao_Paulo_Victor.lot'.
+
+\tf@toc=\write9
+\openout9 = `Qualificacao_Paulo_Victor.toc'.
+
+ (Qualificacao_Paulo_Victor.aux (estrutura/pre-textuais/resumo.aux)
+(estrutura/pre-textuais/listas/listas-ilustracoes/lista-figuras.aux)
+(estrutura/pre-textuais/listas/lista-tabelas.aux)
+(estrutura/pre-textuais/sumario.aux) (estrutura/textuais/introducao.aux)
+(estrutura/textuais/desenvolvimento/revisao-de-literatura.aux)
+(estrutura/textuais/desenvolvimento/experimentos_centrifuga.aux)
+(estrutura/textuais/desenvolvimento/metodos.aux)
+(estrutura/textuais/desenvolvimento/resultados.aux))
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `Qualificacao_Paulo_Victor.brf' has not chang
+ed.
+(rerunfilecheck)             Checksum: 469686A39054C45C629562BA229C8E73;8622.
+ ) 
+Here is how much of TeX's memory you used:
+ 24707 strings out of 478614
+ 421473 string characters out of 2843122
+ 931621 words of memory out of 3000000
+ 41314 multiletter control sequences out of 15000+600000
+ 545848 words of font info for 565 fonts, out of 8000000 for 9000
+ 1143 hyphenation exceptions out of 8191
+ 101i,21n,105p,2212b,590s stack positions out of 10000i,1000n,20000p,200000b,80000s
+ <C:\Users\paulo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm
+1200.pk><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmbx12.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/amsfonts/cm/cmex10.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/amsfonts/cm/cmmi12.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/paulo/AppData/Local/Progra
+ms/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/paulo/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/paulo/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/pau
+lo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Us
+ers/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.p
+fb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
+/cmss12.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmssbx10.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/amsfonts/cm/cmssi10.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/amsfonts/cm/cmssi12.pfb><C:/Users/paulo/AppData/Local/Progra
+ms/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/paulo/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/paulo/App
+Data/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/p
+aulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.p
+fb>
+Output written on Qualificacao_Paulo_Victor.pdf (87 pages, 13661884 bytes).
+PDF statistics:
+ 1920 PDF objects out of 2073 (max. 8388607)
+ 394 named destinations out of 1000 (max. 500000)
+ 79545 words of extra memory for PDF output out of 89155 (max. 10000000)
+
