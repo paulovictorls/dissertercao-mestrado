@@ -310,7 +310,7 @@ Para um estudo mais robusto de materiais da natureza, é necessário que o seu c
 
 De acordo com \citeonline{locat2002submarine}, os deslizamentos submarinos podem ser descritos por três diferentes reologias, são elas: \textit{Bingham}, \textit{Herschel-Bulkley} e reologias bilineares. O uso desses três modelos se dá pelo motivo de que essas reolgias tratam o deslizamento submarino como um fluido. Os principais parâmetros influentes no comportamento do solo são: tensão de escoamento ($\tau_y$) e viscosidade dinâmica ($\mu$). Um fluido começa a se movimentar quando a tensão imposta sobre ele é maior do que a tensão de escoamento, o contrário vale para interromper o movimento do fluido. A viscosidade dinâmica é o ângulo da relação entre a tesão cisalhante e a taxa de deformação \cite{hance2003development}. A seguir serão apresentados os modelos reológicos utilizados no trabalho.
 
-\subsection{Modelo elástico linear}
+\subsection{Elástico linear}
 
 %O Anexo a seguir sobre Teoria da elasticidade tem como referência \citeonline{landau}. 
 
@@ -394,7 +394,41 @@ dV{'} = dV (1 + \varepsilon_{ii}).
 
 Na teoria da elasticidade as forças moleculares tem um pequeno raio de alcance, estendendo-se apenas a sua vizinhança, portanto os elementos de dentro do meio não geram forças entre si (como por exemplo os elementos vermelho e amarelo, na Figura \ref{fig:def}), logo a força que atua sobre o meio pode ser entendida como uma força atuante na superfície do meio. Para fins didáticos, vamos considerar a força total em uma região como a soma de todas as forças que atuam nessa região, podendo ser escrito como $\int FdV$, onde $F$ é a força por unidade de volume e $FdV$ é a força em todo o volume $dV$. A força total pode ser dada como a soma de todas as forças que agem em determinada parte do corpo sólido, portanto essas forças agem na superfície e podem ser representadas como uma integral na superfície do elemento.
 
-\subsection{Reologia de \textit{Bingham}}
+\subsection{Fluido ideal de Euler}
+
+Muitas vezes na física, partimos do perfeito, do ideal, para daí então poder estudar o mundo real. É o que acontece no modelo de fluido ideal de Euler, onde o fluido é considerado não viscoso, incompressível e isotrópico. Para chegar na equação de Euler, utilizaremos a equação de Navier-Stokes:
+
+\begin{equation}
+	\rho(\frac{\partial \vec{v}}{\partial t} + \vec{v} \cdot \nabla \vec{v}) = - \nabla P + \mu \nabla^2\vec{v} + \frac{1}{3}\mu\nabla(\nabla\cdot\vec{v}) + \rho \vec{g},
+\end{equation}
+
+onde $\rho(\frac{\partial \vec{v}}{\partial t} + \vec{v} \cdot \nabla \vec{v})$ são as forças inerciais, $\nabla P$ a força de gradiente de pressão, $\mu \nabla^2\vec{v} + \frac{1}{3}\mu\nabla(\nabla\cdot\vec{v})$ as forças viscosas e $\rho \vec{g}$ a força de campo. Também será utilizada a equação da continuidade, dada por:
+
+\begin{equation}
+	\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \vec{v}) = 0
+\end{equation}
+
+como o fluido é incompressível, a densidade ($\rho$) é constante ao longo do tempo, logo $\frac{\partial \rho}{\partial t} = 0$, portanto a equação da continuidade que nos resta é:
+
+\begin{equation}
+	\rho \nabla \cdot \vec{v} = 0
+\end{equation}
+
+daí nos resta duas opções, ou a densidade do fluido é zero ou o gradiente de velocidade é zero. Como não há consistência física em a densidade ser nula, portanto temos que a equação da continuidade para um fluido incompressível é dada por:
+
+\begin{equation}
+	\nabla \cdot \vec{v} = 0
+\end{equation}
+
+Voltando a equação Y de Navier-Stokes, temos que o termo $\frac{1}{3}\mu\nabla(\nabla\cdot\vec{v})$ será nulo, devido a equação X. Outra consideração a ser feita é que a viscosidade é nula ($\mu = 0$), portanto, aplicando todos esses parâmetros na equação originária de Navier-Stokes, temos a equação de um fluido ideal de Euler, dada por:
+
+\begin{equation}
+	\rho(\frac{\partial \vec{v}}{\partial t} + \vec{v} \cdot \nabla \vec{v}) = - \nabla P + \rho \vec{g}
+\end{equation}
+
+\subsection{Fluido semi incompressível}
+
+\subsection{\textit{Bingham}}
 
 O modelo de Bingham, desenvolvido por \citeonline{bingham1917investigation}, é um modelo linear visco plástico de um fluido, onde o material se comporta como um corpo rígido quando está submetido a baixas tensões, já em altas tensões se comporto como um material viscoso.
 
@@ -416,7 +450,7 @@ De acordo com \citeonline{huang1997perturbation}, a relação entre a tensão de
 
 \noindent onde $\tau$ é a tensão de cisalhamento, $\tau_y$ é a tensão de escoamento, $\dot{\gamma}$ á a taxa de deformação de cisalhamento e $\mu$ é a viscosidade dinâmica.
 
-\subsection{Reologia de \textit{Herschel-Bulkley}}
+\subsection{\textit{Herschel-Bulkley}}
 
 O modelo de \textit{Herschel-Bulkley}, também conhecido como Bingham generalizado, desenvolvido originalmente em \citeonline{herschel1926konsistenzmessungen}, é um modelo reológico de um fluido não linear visco-plástico. O deslizamento, assim como no modelo de Bingham, pode ser dividido como na Figura \ref{fig:submarine_landslide} II, onde na interface entre as duas seções, o material está submetido a tensão de escoamento.
 

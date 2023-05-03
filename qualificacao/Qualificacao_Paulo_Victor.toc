@@ -3,54 +3,56 @@
 \babel@toc {english}{}\relax 
 \babel@toc {brazil}{}\relax 
 \contentsline {chapter}{\chapternumberline {1}INTRODUÇÃO}{1}{chapter.1}%
-\contentsline {chapter}{\chapternumberline {2}MECÂNICA DO CONTÍNUO}{4}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Representação do contínuo}{4}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Equacionamento}{5}{section.2.2}%
-\contentsline {subsection}{\numberline {2.2.1}Cinemática}{6}{subsection.2.2.1}%
-\contentsline {subsection}{\numberline {2.2.2}Conservação de massa}{7}{subsection.2.2.2}%
-\contentsline {subsection}{\numberline {2.2.3}Conservação de momento}{8}{subsection.2.2.3}%
-\contentsline {subsection}{\numberline {2.2.4}Conservação de energia}{8}{subsection.2.2.4}%
-\contentsline {subsection}{\numberline {2.2.5}Relações constitutivas}{9}{subsection.2.2.5}%
-\contentsline {subsection}{\numberline {2.2.6}Condições de contorno}{9}{subsection.2.2.6}%
-\contentsline {section}{\numberline {2.3}Estudo Reológico}{10}{section.2.3}%
-\contentsline {subsection}{\numberline {2.3.1}Modelo elástico linear}{10}{subsection.2.3.1}%
-\contentsline {subsection}{\numberline {2.3.2}Reologia de \textit {Bingham}}{13}{subsection.2.3.2}%
-\contentsline {subsection}{\numberline {2.3.3}Reologia de \textit {Herschel-Bulkley}}{13}{subsection.2.3.3}%
-\contentsline {chapter}{\chapternumberline {3}MÉTODO DOS PONTOS MATERIAIS - MPM}{15}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Resolução da conservação de momento}{15}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Integração temporal}{17}{section.3.2}%
-\contentsline {section}{\numberline {3.3}GIMP - \textit {Generalized Interpolation Material Point Method}}{21}{section.3.3}%
-\contentsline {subsection}{\numberline {3.3.1}ruído de passagem de elemento}{21}{subsection.3.3.1}%
-\contentsline {subsection}{\numberline {3.3.2}GIMP}{22}{subsection.3.3.2}%
-\contentsline {subsection}{\numberline {3.3.3}Função característica de degrau}{25}{subsection.3.3.3}%
-\contentsline {section}{\numberline {3.4}Contato}{27}{section.3.4}%
-\contentsline {chapter}{\chapternumberline {4}ACOMODAÇÃO E REMAPEAMENTO}{30}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Validação 1}{32}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Validação 2}{33}{section.4.2}%
-\contentsline {chapter}{\chapternumberline {5}RESULTADOS PRELIMINARES E DISCUSSÕES}{36}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Experimentos de fluido}{36}{section.5.1}%
-\contentsline {subsection}{\numberline {5.1.1}Dam-Break}{36}{subsection.5.1.1}%
-\contentsline {subsubsection}{\numberline {5.1.1.1}Resultados preliminares}{37}{subsubsection.5.1.1.1}%
-\contentsline {subsection}{\numberline {5.1.2}Comporta flexível}{40}{subsection.5.1.2}%
-\contentsline {subsubsection}{\numberline {5.1.2.1}Validação}{41}{subsubsection.5.1.2.1}%
-\contentsline {chapter}{\chapternumberline {6}DESLIZAMENTOS SUBMARINOS}{44}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Gatilhos de deslizamentos}{46}{section.6.1}%
-\contentsline {subsection}{\numberline {6.1.1}Terremotos}{47}{subsection.6.1.1}%
-\contentsline {subsection}{\numberline {6.1.2}Ondas}{47}{subsection.6.1.2}%
-\contentsline {subsection}{\numberline {6.1.3}Sedimentação rápida}{47}{subsection.6.1.3}%
-\contentsline {subsection}{\numberline {6.1.4}Falhas retrogradantes}{48}{subsection.6.1.4}%
-\contentsline {subsection}{\numberline {6.1.5}Chaminés de gás}{49}{subsection.6.1.5}%
-\contentsline {subsection}{\numberline {6.1.6}Interferência humana}{50}{subsection.6.1.6}%
-\contentsline {section}{\numberline {6.2}Comportamento mecânico de deslizamentos submarinos}{50}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Aquaplanagem}{51}{section.6.3}%
-\contentsline {chapter}{\chapternumberline {7}EXPERIMENTOS DE CENTRÍFUGA}{53}{chapter.7}%
-\contentsline {section}{\numberline {7.1}Leis de Escala}{54}{section.7.1}%
-\contentsline {section}{\numberline {7.2}Experimentos de centrífuga}{57}{section.7.2}%
-\contentsline {section}{\numberline {7.3}Resultados de experimentos numéricos}{59}{section.7.3}%
-\contentsline {subsection}{\numberline {7.3.1}Santos - UENF}{59}{subsection.7.3.1}%
-\contentsline {subsubsection}{\numberline {7.3.1.1}Resultados preliminares}{62}{subsubsection.7.3.1.1}%
-\contentsline {subsection}{\numberline {7.3.2}Hotta - COPPE/UFRJ}{63}{subsection.7.3.2}%
-\contentsline {subsubsection}{\numberline {7.3.2.1}Experimentos numéricos de Hotta}{66}{subsubsection.7.3.2.1}%
-\contentsline {subsubsection}{\numberline {7.3.2.2}Resultados preliminares}{70}{subsubsection.7.3.2.2}%
+\contentsline {chapter}{\chapternumberline {2}MECÂNICA DO CONTÍNUO}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Representação do contínuo}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Equacionamento}{6}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Cinemática}{7}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Conservação de massa}{8}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Conservação de momento}{9}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Conservação de energia}{9}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {2.2.5}Relações constitutivas}{10}{subsection.2.2.5}%
+\contentsline {subsection}{\numberline {2.2.6}Condições de contorno}{10}{subsection.2.2.6}%
+\contentsline {section}{\numberline {2.3}Estudo Reológico}{11}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Elástico linear}{11}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Fluido ideal de Euler}{14}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Fluido semi incompressível}{14}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}\textit {Bingham}}{14}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}\textit {Herschel-Bulkley}}{15}{subsection.2.3.5}%
+\contentsline {chapter}{\chapternumberline {3}MÉTODO DOS PONTOS MATERIAIS - MPM}{17}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Resolução da conservação de momento}{17}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Integração temporal}{19}{section.3.2}%
+\contentsline {section}{\numberline {3.3}GIMP - \textit {Generalized Interpolation Material Point Method}}{23}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}ruído de passagem de elemento}{23}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}GIMP}{24}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Função característica de degrau}{27}{subsection.3.3.3}%
+\contentsline {section}{\numberline {3.4}Contato}{29}{section.3.4}%
+\contentsline {chapter}{\chapternumberline {4}ACOMODAÇÃO E REMAPEAMENTO}{32}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Validação 1}{34}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Validação 2}{35}{section.4.2}%
+\contentsline {chapter}{\chapternumberline {5}RESULTADOS PRELIMINARES E DISCUSSÕES}{38}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Experimentos de fluido}{38}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Dam-Break}{38}{subsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {5.1.1.1}Resultados preliminares}{39}{subsubsection.5.1.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Comporta flexível}{42}{subsection.5.1.2}%
+\contentsline {subsubsection}{\numberline {5.1.2.1}Validação}{43}{subsubsection.5.1.2.1}%
+\contentsline {chapter}{\chapternumberline {6}DESLIZAMENTOS SUBMARINOS}{46}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Gatilhos de deslizamentos}{48}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Terremotos}{49}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Ondas}{49}{subsection.6.1.2}%
+\contentsline {subsection}{\numberline {6.1.3}Sedimentação rápida}{49}{subsection.6.1.3}%
+\contentsline {subsection}{\numberline {6.1.4}Falhas retrogradantes}{50}{subsection.6.1.4}%
+\contentsline {subsection}{\numberline {6.1.5}Chaminés de gás}{51}{subsection.6.1.5}%
+\contentsline {subsection}{\numberline {6.1.6}Interferência humana}{52}{subsection.6.1.6}%
+\contentsline {section}{\numberline {6.2}Comportamento mecânico de deslizamentos submarinos}{52}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Aquaplanagem}{53}{section.6.3}%
+\contentsline {chapter}{\chapternumberline {7}EXPERIMENTOS DE CENTRÍFUGA}{55}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Leis de Escala}{56}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Experimentos de centrífuga}{59}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Resultados de experimentos numéricos}{61}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Santos - UENF}{61}{subsection.7.3.1}%
+\contentsline {subsubsection}{\numberline {7.3.1.1}Resultados preliminares}{64}{subsubsection.7.3.1.1}%
+\contentsline {subsection}{\numberline {7.3.2}Hotta - COPPE/UFRJ}{65}{subsection.7.3.2}%
+\contentsline {subsubsection}{\numberline {7.3.2.1}Experimentos numéricos de Hotta}{68}{subsubsection.7.3.2.1}%
+\contentsline {subsubsection}{\numberline {7.3.2.2}Resultados preliminares}{72}{subsubsection.7.3.2.2}%
 \vspace {\cftbeforepartskip }
-\contentsline {chapter}{Refer\^encias}{73}{chapter*.7}%
+\contentsline {chapter}{Refer\^encias}{75}{chapter*.7}%
