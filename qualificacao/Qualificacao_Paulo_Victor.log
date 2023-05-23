@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 22.3) (preloaded format=pdflatex 2022.6.12)  3 MAY 2023 20:36
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 22.3) (preloaded format=pdflatex 2022.6.12)  23 MAY 2023 08:49
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1004,6 +1004,7 @@ File: l3backend-pdftex.def 2022-04-20 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count375
 \l__pdf_internal_box=\box73
 ) (Qualificacao_Paulo_Victor.aux (estrutura/pre-textuais/resumo.aux)
+(estrutura/pre-textuais/abstract.aux)
 (estrutura/pre-textuais/listas/listas-ilustracoes/lista-figuras.aux)
 (estrutura/pre-textuais/listas/lista-tabelas.aux)
 (estrutura/pre-textuais/sumario.aux) (estrutura/textuais/introducao.aux)
@@ -1152,6 +1153,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 7--9
 
  []
 
+LaTeX Font Info:    Font shape `T1/aess/m/it' in size <12> not available
+(Font)              Font shape `T1/aess/m/sl' tried instead on input line 10.
 
 Underfull \hbox (badness 10000) in paragraph at lines 10--11
 
@@ -1162,8 +1165,32 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
 een already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.21 \end{resumo}
+l.17 \end{resumo}
                   [3
+
+
+])
+\openout2 = `estrutura/pre-textuais/abstract.aux'.
+
+ (estrutura/pre-textuais/abstract.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--9
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--11
+
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.15 \end{resumo}
+                  [4
+
+
 
 
 ])
@@ -1173,15 +1200,12 @@ l.21 \end{resumo}
 
 (estrutura/pre-textuais/listas/listas-ilustracoes/lista-figuras.tex
 (Qualificacao_Paulo_Victor.lof
-LaTeX Font Info:    Font shape `T1/aess/m/it' in size <12> not available
-(Font)              Font shape `T1/aess/m/sl' tried instead on input line 7.
-
 pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
 een already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.21 ...a metodologia proposta.}}{35}{figure.4.18}
-                                                  % [4
+l.21 ... ambas as simulações.}}{34}{figure.4.18}
+                                                  % [5
 
 
 
@@ -1192,19 +1216,19 @@ een already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.34 ...sse esquema de forças.}}{54}{figure.7.31}
-                                                  % [5]
+                                                  % [6]
 pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
 een already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.49 ...ertical da fase aquosa.}}{70}{figure.7.46}
-                                                  % [6])
+                                                  % [7])
 pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
 een already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.5 \cleardoublepage
-                     [7])
+                     [8])
 \openout2 = `estrutura/pre-textuais/listas/lista-tabelas.aux'.
 
  (estrutura/pre-textuais/listas/lista-tabelas.tex
@@ -1214,7 +1238,7 @@ een already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.5 \cleardoublepage
-                     [8
+                     [9
 
 
 
@@ -1228,8 +1252,8 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
 een already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.38 ...e {6.1.1}Terremotos}{48}{subsection.6.1.1}
-                                                  % [9
+l.39 ...6}DESLIZAMENTOS SUBMARINOS}{45}{chapter.6}
+                                                  % [10
 
 
 
@@ -1240,7 +1264,7 @@ een already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.7 \cleardoublepage
-                     [10])
+                     [11])
 \openout2 = `estrutura/textuais/introducao.aux'.
 
  (estrutura/textuais/introducao.tex [1
@@ -1251,8 +1275,8 @@ l.7 \cleardoublepage
 
 ]
 LaTeX Font Info:    Font shape `T1/aess/m/it' in size <10> not available
-(Font)              Font shape `T1/aess/m/sl' tried instead on input line 20.
- [2]) [3]
+(Font)              Font shape `T1/aess/m/sl' tried instead on input line 18.
+ [2] [3])
 [4]
 \openout2 = `estrutura/textuais/desenvolvimento/mecanica_do_continuo.aux'.
 
@@ -1272,7 +1296,7 @@ Package epstopdf Info: Output file is already uptodate.
 
 pdfTeX warning: pdflatex (file ./dados/figuras/lag_vs_eul-eps-converted-to.pdf)
 : PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<dados/figuras/lag_vs_eul-eps-converted-to.pdf, id=429, 538.01pt x 209.78375pt>
+<dados/figuras/lag_vs_eul-eps-converted-to.pdf, id=452, 538.01pt x 209.78375pt>
 
 File: dados/figuras/lag_vs_eul-eps-converted-to.pdf Graphic file (type pdf)
 <use dados/figuras/lag_vs_eul-eps-converted-to.pdf>
@@ -1301,7 +1325,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/config_inicial_final-eps-convert
 ed-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> a
 llowed
-<dados/figuras/config_inicial_final-eps-converted-to.pdf, id=437, 130.4875pt x 
+<dados/figuras/config_inicial_final-eps-converted-to.pdf, id=460, 130.4875pt x 
 101.37875pt>
 File: dados/figuras/config_inicial_final-eps-converted-to.pdf Graphic file (typ
 e pdf)
@@ -1322,37 +1346,19 @@ has been already used, duplicate ignored
                                                   \__shipout_drop_firstpage_...
 l.84 \begin{equation}
                       <./dados/figuras/config_inicial_final-eps-converted-to.pd
-f>] [8]
+f>] [8] [9] [10] Excluding 'comment' comment.
 
-LaTeX Warning: Citation `leal2007advanced' on page 9 undefined on input line 13
-1.
+LaTeX Warning: Citation `navier1823memoire' on page 11 undefined on input line 
+325.
 
-[9] [10] Excluding 'comment' comment.
-<./dados/figuras/AnexoAdef1.png, id=513, 249.5724pt x 140.6856pt>
-File: ./dados/figuras/AnexoAdef1.png Graphic file (type png)
-<use ./dados/figuras/AnexoAdef1.png>
-Package pdftex.def Info: ./dados/figuras/AnexoAdef1.png  used on input line 328
-.
-(pdftex.def)             Requested size: 227.5pt x 128.24733pt.
- [11]
-
-LaTeX Warning: Citation `steinbruch' on page 12 undefined on input line 355.
-
-[12
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.3}) 
-has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.357 \begin{equation}
-                       \label{eq:el4} <./dados/figuras/AnexoAdef1.png>]
-[13] [14]
-<dados/figuras/rheology.png, id=577, 1207.51125pt x 663.22781pt>
+[11] [12] [13]
+<dados/figuras/rheology.png, id=599, 1207.51125pt x 663.22781pt>
 File: dados/figuras/rheology.png Graphic file (type png)
 <use dados/figuras/rheology.png>
-Package pdftex.def Info: dados/figuras/rheology.png  used on input line 478.
+Package pdftex.def Info: dados/figuras/rheology.png  used on input line 417.
 (pdftex.def)             Requested size: 364.00139pt x 199.92116pt.
-) [15] [16
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.4}) 
+) [14
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.3}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
@@ -1362,12 +1368,12 @@ l.63 ...uais/desenvolvimento/mecanica_do_continuo}
 \openout2 = `estrutura/textuais/desenvolvimento/fundamentacao_mpm.aux'.
 
 
-(estrutura/textuais/desenvolvimento/fundamentacao_mpm.tex [17
+(estrutura/textuais/desenvolvimento/fundamentacao_mpm.tex [15
 
 
 
 
-] [18]
+] [16]
 Package epstopdf Info: Source file: <dados/figuras/1d_Ne.eps>
 (epstopdf)                    date: 2021-11-15 20:05:35
 (epstopdf)                    size: 8624 bytes
@@ -1382,19 +1388,19 @@ Package epstopdf Info: Output file is already uptodate.
 
 pdfTeX warning: pdflatex (file ./dados/figuras/1d_Ne-eps-converted-to.pdf): PDF
  inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<dados/figuras/1d_Ne-eps-converted-to.pdf, id=629, 122.4575pt x 46.1725pt>
+<dados/figuras/1d_Ne-eps-converted-to.pdf, id=638, 122.4575pt x 46.1725pt>
 File: dados/figuras/1d_Ne-eps-converted-to.pdf Graphic file (type pdf)
 <use dados/figuras/1d_Ne-eps-converted-to.pdf>
 Package pdftex.def Info: dados/figuras/1d_Ne-eps-converted-to.pdf  used on inpu
 t line 110.
 (pdftex.def)             Requested size: 181.99722pt x 68.62375pt.
-[19
-pdfTeX warning (ext4): destination with the same identifier (name{figure.3.5}) 
+[17
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.4}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.121 \end{equation}
-                     <./dados/figuras/1d_Ne-eps-converted-to.pdf>] [20]
+                     <./dados/figuras/1d_Ne-eps-converted-to.pdf>] [18]
 LaTeX Font Info:    Trying to load font information for TS1+aess on input line 
 171.
 LaTeX Font Info:    No file TS1aess.fd. on input line 171.
@@ -1424,7 +1430,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/integration_scheme-eps-converted
 -to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> all
 owed
-<dados/figuras/integration_scheme-eps-converted-to.pdf, id=659, 326.21875pt x 2
+<dados/figuras/integration_scheme-eps-converted-to.pdf, id=668, 326.21875pt x 2
 09.78375pt>
 File: dados/figuras/integration_scheme-eps-converted-to.pdf Graphic file (type 
 pdf)
@@ -1432,8 +1438,8 @@ pdf)
 Package pdftex.def Info: dados/figuras/integration_scheme-eps-converted-to.pdf 
  used on input line 184.
 (pdftex.def)             Requested size: 364.00139pt x 234.1015pt.
-[21
-pdfTeX warning (ext4): destination with the same identifier (name{figure.3.6}) 
+[19
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.5}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
@@ -1456,7 +1462,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/integration_flowchart-eps-conver
 ted-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> 
 allowed
-<dados/figuras/integration_flowchart-eps-converted-to.pdf, id=679, 307.1475pt x
+<dados/figuras/integration_flowchart-eps-converted-to.pdf, id=687, 307.1475pt x
  425.59pt>
 File: dados/figuras/integration_flowchart-eps-converted-to.pdf Graphic file (ty
 pe pdf)
@@ -1464,60 +1470,60 @@ pe pdf)
 Package pdftex.def Info: dados/figuras/integration_flowchart-eps-converted-to.p
 df  used on input line 229.
 (pdftex.def)             Requested size: 273.00278pt x 378.29984pt.
-[22
-pdfTeX warning (ext4): destination with the same identifier (name{figure.3.7}) 
+[20
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.6}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.237 
        <./dados/figuras/integration_flowchart-eps-converted-to.pdf>]
-<dados/figuras/graph_N(x).png, id=702, 501.875pt x 501.875pt>
+<dados/figuras/graph_N(x).png, id=711, 501.875pt x 501.875pt>
 File: dados/figuras/graph_N(x).png Graphic file (type png)
 <use dados/figuras/graph_N(x).png>
 Package pdftex.def Info: dados/figuras/graph_N(x).png  used on input line 255.
 (pdftex.def)             Requested size: 181.99722pt x 181.99968pt.
-<dados/figuras/graph_dN(x).png, id=704, 501.875pt x 501.875pt>
+<dados/figuras/graph_dN(x).png, id=713, 501.875pt x 501.875pt>
 File: dados/figuras/graph_dN(x).png Graphic file (type png)
 <use dados/figuras/graph_dN(x).png>
 Package pdftex.def Info: dados/figuras/graph_dN(x).png  used on input line 275.
 
 (pdftex.def)             Requested size: 181.99722pt x 181.99968pt.
- [23
-pdfTeX warning (ext4): destination with the same identifier (name{figure.3.8}) 
+ [21
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.7}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.279 
-       <./dados/figuras/graph_N(x).png (PNG copy)>] [24
-pdfTeX warning (ext4): destination with the same identifier (name{figure.3.9}) 
+       <./dados/figuras/graph_N(x).png (PNG copy)>] [22
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.8}) 
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.294 \end{equation}
-                     <./dados/figuras/graph_dN(x).png (PNG copy)>] [25]
-[26] [27]
-<dados/figuras/grafico_funcao_peso.png, id=770, 501.875pt x 501.875pt>
+                     <./dados/figuras/graph_dN(x).png (PNG copy)>] [23]
+[24] [25]
+<dados/figuras/grafico_funcao_peso.png, id=777, 501.875pt x 501.875pt>
 File: dados/figuras/grafico_funcao_peso.png Graphic file (type png)
 <use dados/figuras/grafico_funcao_peso.png>
 Package pdftex.def Info: dados/figuras/grafico_funcao_peso.png  used on input l
 ine 506.
 (pdftex.def)             Requested size: 181.99722pt x 181.99968pt.
- [28]
-<dados/figuras/grafico_derivada_funcao_peso.png, id=780, 501.875pt x 501.875pt>
+ [26]
+<dados/figuras/grafico_derivada_funcao_peso.png, id=787, 501.875pt x 501.875pt>
 
 File: dados/figuras/grafico_derivada_funcao_peso.png Graphic file (type png)
 <use dados/figuras/grafico_derivada_funcao_peso.png>
 Package pdftex.def Info: dados/figuras/grafico_derivada_funcao_peso.png  used o
 n input line 514.
 (pdftex.def)             Requested size: 181.99722pt x 181.99968pt.
- [29
-pdfTeX warning (ext4): destination with the same identifier (name{figure.3.10})
- has been already used, duplicate ignored
+ [27
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.9}) 
+has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.529 \end{equation}
                     
-pdfTeX warning (ext4): destination with the same identifier (name{figure.3.11})
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.10})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
@@ -1540,7 +1546,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/tangential_particles-eps-convert
 ed-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> a
 llowed
-<dados/figuras/tangential_particles-eps-converted-to.pdf, id=786, 232.87pt x 46
+<dados/figuras/tangential_particles-eps-converted-to.pdf, id=793, 232.87pt x 46
 3.7325pt>
 File: dados/figuras/tangential_particles-eps-converted-to.pdf Graphic file (typ
 e pdf)
@@ -1566,7 +1572,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/malhas_independentes_globais-eps
 -converted-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version
  <1.5> allowed
-<dados/figuras/malhas_independentes_globais-eps-converted-to.pdf, id=795, 279.0
+<dados/figuras/malhas_independentes_globais-eps-converted-to.pdf, id=802, 279.0
 425pt x 249.93375pt>
 File: dados/figuras/malhas_independentes_globais-eps-converted-to.pdf Graphic f
 ile (type pdf)
@@ -1574,15 +1580,15 @@ ile (type pdf)
 Package pdftex.def Info: dados/figuras/malhas_independentes_globais-eps-convert
 ed-to.pdf  used on input line 548.
 (pdftex.def)             Requested size: 318.49861pt x 285.2821pt.
-) [30
-pdfTeX warning (ext4): destination with the same identifier (name{figure.3.12})
+) [28
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.11})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.64 ...extuais/desenvolvimento/fundamentacao_mpm}
                                                            	% Fundamentaçã...
- <./dados/figuras/tangential_particles-eps-converted-to.pdf>] [31
-pdfTeX warning (ext4): destination with the same identifier (name{figure.3.13})
+ <./dados/figuras/tangential_particles-eps-converted-to.pdf>] [29
+pdfTeX warning (ext4): destination with the same identifier (name{figure.3.12})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
@@ -1592,7 +1598,7 @@ l.64 ...extuais/desenvolvimento/fundamentacao_mpm}
 \openout2 = `estrutura/textuais/desenvolvimento/acomodacao_e_remapeamento.aux'.
 
 
-(estrutura/textuais/desenvolvimento/acomodacao_e_remapeamento.tex [32
+(estrutura/textuais/desenvolvimento/acomodacao_e_remapeamento.tex [30
 
 
 
@@ -1613,15 +1619,15 @@ Package epstopdf Info: Output file is already uptodate.
 
 pdfTeX warning: pdflatex (file ./dados/figuras/remaping_flux-eps-converted-to.p
 df): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<dados/figuras/remaping_flux-eps-converted-to.pdf, id=820, 546.04pt x 138.5175p
+<dados/figuras/remaping_flux-eps-converted-to.pdf, id=827, 546.04pt x 138.5175p
 t>
 File: dados/figuras/remaping_flux-eps-converted-to.pdf Graphic file (type pdf)
 <use dados/figuras/remaping_flux-eps-converted-to.pdf>
 Package pdftex.def Info: dados/figuras/remaping_flux-eps-converted-to.pdf  used
  on input line 41.
 (pdftex.def)             Requested size: 455.0pt x 115.4239pt.
-[33
-pdfTeX warning (ext4): destination with the same identifier (name{figure.4.14})
+[31
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.13})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
@@ -1645,7 +1651,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/remaping_flux_validation-eps-con
 verted-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.
 5> allowed
-<dados/figuras/remaping_flux_validation-eps-converted-to.pdf, id=836, 521.95pt 
+<dados/figuras/remaping_flux_validation-eps-converted-to.pdf, id=842, 521.95pt 
 x 145.54375pt>
 File: dados/figuras/remaping_flux_validation-eps-converted-to.pdf Graphic file 
 (type pdf)
@@ -1653,56 +1659,56 @@ File: dados/figuras/remaping_flux_validation-eps-converted-to.pdf Graphic file
 Package pdftex.def Info: dados/figuras/remaping_flux_validation-eps-converted-t
 o.pdf  used on input line 62.
 (pdftex.def)             Requested size: 455.0pt x 126.87741pt.
-<dados/figuras/remaping_validation_1_static.png, id=837, 885.5484pt x 289.5618p
+<dados/figuras/remaping_validation_1_static.png, id=843, 885.5484pt x 289.5618p
 t>
 File: dados/figuras/remaping_validation_1_static.png Graphic file (type png)
 <use dados/figuras/remaping_validation_1_static.png>
 Package pdftex.def Info: dados/figuras/remaping_validation_1_static.png  used o
 n input line 72.
 (pdftex.def)             Requested size: 455.0pt x 148.77914pt.
-<dados/figuras/remaping_validation_1_dinamic.png, id=838, 678.8562pt x 371.9496
+<dados/figuras/remaping_validation_1_dinamic.png, id=844, 678.8562pt x 371.9496
 pt>
 File: dados/figuras/remaping_validation_1_dinamic.png Graphic file (type png)
 <use dados/figuras/remaping_validation_1_dinamic.png>
 Package pdftex.def Info: dados/figuras/remaping_validation_1_dinamic.png  used 
 on input line 80.
 (pdftex.def)             Requested size: 455.0pt x 249.29573pt.
-[34
-pdfTeX warning (ext4): destination with the same identifier (name{figure.4.15})
+[32
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.14})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.84 
      
-pdfTeX warning (ext4): destination with the same identifier (name{figure.4.16})
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.15})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.84 
       <./dados/figuras/remaping_flux_validation-eps-converted-to.pdf> <./dados/
 figuras/remaping_validation_1_static.png>]
-<dados/figuras/remaping_validation_2_static.png, id=850, 779.0706pt x 432.6564p
+<dados/figuras/remaping_validation_2_static.png, id=857, 779.0706pt x 432.6564p
 t>
 File: dados/figuras/remaping_validation_2_static.png Graphic file (type png)
 <use dados/figuras/remaping_validation_2_static.png>
 Package pdftex.def Info: dados/figuras/remaping_validation_2_static.png  used o
 n input line 95.
 (pdftex.def)             Requested size: 364.00139pt x 202.147pt.
- [35
-pdfTeX warning (ext4): destination with the same identifier (name{figure.4.17})
+ [33
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.16})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.99 
       <./dados/figuras/remaping_validation_1_dinamic.png>]
-<dados/figuras/remaping_validation_2_dinamic.png, id=856, 631.158pt x 494.3268p
+<dados/figuras/remaping_validation_2_dinamic.png, id=863, 631.158pt x 494.3268p
 t>
 File: dados/figuras/remaping_validation_2_dinamic.png Graphic file (type png)
 <use dados/figuras/remaping_validation_2_dinamic.png>
 Package pdftex.def Info: dados/figuras/remaping_validation_2_dinamic.png  used 
 on input line 103.
 (pdftex.def)             Requested size: 364.00139pt x 285.08803pt.
-<dados/figuras/remaping_validation_2_dinamic_water.png, id=857, 647.0574pt x 49
+<dados/figuras/remaping_validation_2_dinamic_water.png, id=864, 647.0574pt x 49
 4.3268pt>
 File: dados/figuras/remaping_validation_2_dinamic_water.png Graphic file (type 
 png)
@@ -1710,21 +1716,21 @@ png)
 Package pdftex.def Info: dados/figuras/remaping_validation_2_dinamic_water.png 
  used on input line 111.
 (pdftex.def)             Requested size: 364.00139pt x 278.0883pt.
- [36
-pdfTeX warning (ext4): destination with the same identifier (name{figure.4.18})
+ [34
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.17})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.115 
       
-pdfTeX warning (ext4): destination with the same identifier (name{figure.4.19})
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.18})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.115 
        <./dados/figuras/remaping_validation_2_static.png> <./dados/figuras/rema
-ping_validation_2_dinamic.png>]) [37
-pdfTeX warning (ext4): destination with the same identifier (name{figure.4.20})
+ping_validation_2_dinamic.png>]) [35
+pdfTeX warning (ext4): destination with the same identifier (name{figure.4.19})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
@@ -1734,12 +1740,22 @@ l.65 ...desenvolvimento/acomodacao_e_remapeamento}
 \openout2 = `estrutura/textuais/desenvolvimento/resultados.aux'.
 
 
-(estrutura/textuais/desenvolvimento/resultados.tex [38
+(estrutura/textuais/desenvolvimento/resultados.tex [36
 
 
 
 
 ]
+
+LaTeX Warning: Command \' invalid in math mode on input line 45.
+
+Missing character: There is no � in font cmr8!
+<dados/figuras/pressao_piscina.png, id=900, 956.82469pt x 469.755pt>
+File: dados/figuras/pressao_piscina.png Graphic file (type png)
+<use dados/figuras/pressao_piscina.png>
+Package pdftex.def Info: dados/figuras/pressao_piscina.png  used on input line 
+54.
+(pdftex.def)             Requested size: 318.49861pt x 156.36719pt.
 Package epstopdf Info: Source file: <dados/figuras/db_esquema.eps>
 (epstopdf)                    date: 2021-10-31 12:21:03
 (epstopdf)                    size: 54881 bytes
@@ -1749,55 +1765,61 @@ pdf>
 (epstopdf)                    size: 21785 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/db_esq
 uema-eps-converted-to.pdf dados/figuras/db_esquema.eps>
-(epstopdf)             \includegraphics on input line 34.
+(epstopdf)             \includegraphics on input line 68.
 Package epstopdf Info: Output file is already uptodate.
 
 
 pdfTeX warning: pdflatex (file ./dados/figuras/db_esquema-eps-converted-to.pdf)
 : PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<dados/figuras/db_esquema-eps-converted-to.pdf, id=900, 355.3275pt x 351.3125pt
+<dados/figuras/db_esquema-eps-converted-to.pdf, id=908, 355.3275pt x 351.3125pt
 >
 File: dados/figuras/db_esquema-eps-converted-to.pdf Graphic file (type pdf)
 <use dados/figuras/db_esquema-eps-converted-to.pdf>
 Package pdftex.def Info: dados/figuras/db_esquema-eps-converted-to.pdf  used on
- input line 34.
+ input line 68.
 (pdftex.def)             Requested size: 318.49861pt x 314.90785pt.
-[39
+[37
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.20})
+ has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.71 \end{figure}
+                  <./dados/figuras/pressao_piscina.png>] [38
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.21})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.50 \begin{equation}
-                      <./dados/figuras/db_esquema-eps-converted-to.pdf>]
+l.90 \end{equation}
+                    <./dados/figuras/db_esquema-eps-converted-to.pdf>]
 
-LaTeX Warning: Command \' invalid in math mode on input line 82.
+LaTeX Warning: Command \' invalid in math mode on input line 116.
 
 Missing character: There is no � in font cmr8!
-<dados/figuras/dambreak_comparison.png, id=929, 914.9382pt x 586.8324pt>
+<dados/figuras/dambreak_comparison.png, id=943, 914.9382pt x 586.8324pt>
 File: dados/figuras/dambreak_comparison.png Graphic file (type png)
 <use dados/figuras/dambreak_comparison.png>
 Package pdftex.def Info: dados/figuras/dambreak_comparison.png  used on input l
-ine 91.
+ine 125.
 (pdftex.def)             Requested size: 455.0pt x 291.83951pt.
-[40]
-<dados/figuras/dambreak_graphs.png, id=942, 855.195pt x 560.3334pt>
+[39]
+<dados/figuras/dambreak_graphs.png, id=953, 855.195pt x 560.3334pt>
 File: dados/figuras/dambreak_graphs.png Graphic file (type png)
 <use dados/figuras/dambreak_graphs.png>
 Package pdftex.def Info: dados/figuras/dambreak_graphs.png  used on input line 
-101.
+135.
 (pdftex.def)             Requested size: 455.0pt x 298.12099pt.
- [41
+ [40
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.22})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.105 
-       <./dados/figuras/dambreak_comparison.png>] [42
+l.139 
+       <./dados/figuras/dambreak_comparison.png>] [41
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.23})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.139 
+l.173 
        <./dados/figuras/dambreak_graphs.png>]
 Package epstopdf Info: Source file: <dados/figuras/flex_esquema.eps>
 (epstopdf)                    date: 2021-10-31 12:17:49
@@ -1808,53 +1830,53 @@ o.pdf>
 (epstopdf)                    size: 22262 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=dados/figuras/flex_e
 squema-eps-converted-to.pdf dados/figuras/flex_esquema.eps>
-(epstopdf)             \includegraphics on input line 143.
+(epstopdf)             \includegraphics on input line 177.
 Package epstopdf Info: Output file is already uptodate.
 
 
 pdfTeX warning: pdflatex (file ./dados/figuras/flex_esquema-eps-converted-to.pd
 f): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<dados/figuras/flex_esquema-eps-converted-to.pdf, id=968, 472.76625pt x 409.53p
+<dados/figuras/flex_esquema-eps-converted-to.pdf, id=979, 472.76625pt x 409.53p
 t>
 File: dados/figuras/flex_esquema-eps-converted-to.pdf Graphic file (type pdf)
 <use dados/figuras/flex_esquema-eps-converted-to.pdf>
 Package pdftex.def Info: dados/figuras/flex_esquema-eps-converted-to.pdf  used 
-on input line 143.
+on input line 177.
 (pdftex.def)             Requested size: 273.00278pt x 236.49023pt.
-[43
+[42
 pdfTeX warning (ext4): destination with the same identifier (name{table.5.1}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.152 A
+l.186 A
         coluna de água é colocada em pressão hidrostática e então liber...
 
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.24})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.152 A
+l.186 A
         coluna de água é colocada em pressão hidrostática e então liber...
  <./dados/figuras/flex_esquema-eps-converted-to.pdf>]
-<dados/figuras/flex_comparison.png, id=993, 798.8244pt x 462.528pt>
+<dados/figuras/flex_comparison.png, id=1004, 798.8244pt x 462.528pt>
 File: dados/figuras/flex_comparison.png Graphic file (type png)
 <use dados/figuras/flex_comparison.png>
 Package pdftex.def Info: dados/figuras/flex_comparison.png  used on input line 
-159.
+193.
 (pdftex.def)             Requested size: 364.00139pt x 210.7611pt.
-<dados/figuras/flex_graphs.png, id=994, 925.056pt x 349.305pt>
+<dados/figuras/flex_graphs.png, id=1005, 925.056pt x 349.305pt>
 File: dados/figuras/flex_graphs.png Graphic file (type png)
 <use dados/figuras/flex_graphs.png>
-Package pdftex.def Info: dados/figuras/flex_graphs.png  used on input line 167.
+Package pdftex.def Info: dados/figuras/flex_graphs.png  used on input line 201.
 
 (pdftex.def)             Requested size: 455.0pt x 171.81119pt.
- [44
+ [43
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.25})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.171 
-       <./dados/figuras/flex_comparison.png>]) [45
+l.205 
+       <./dados/figuras/flex_comparison.png>]) [44
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5.26})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -1866,7 +1888,7 @@ l.66 ...utura/textuais/desenvolvimento/resultados}
 
 
 (estrutura/textuais/desenvolvimento/geologia.tex
-<dados/figuras/offshore_production.png, id=1009, 853.1875pt x 440.64626pt>
+<dados/figuras/offshore_production.png, id=1020, 853.1875pt x 440.64626pt>
 File: dados/figuras/offshore_production.png Graphic file (type png)
 <use dados/figuras/offshore_production.png>
 Package pdftex.def Info: dados/figuras/offshore_production.png  used on input l
@@ -1888,7 +1910,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/submarine_landslide-eps-converte
 d-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> al
 lowed
-<dados/figuras/submarine_landslide-eps-converted-to.pdf, id=1013, 396.48125pt x
+<dados/figuras/submarine_landslide-eps-converted-to.pdf, id=1024, 396.48125pt x
  565.11125pt>
 File: dados/figuras/submarine_landslide-eps-converted-to.pdf Graphic file (type
  pdf)
@@ -1896,7 +1918,7 @@ File: dados/figuras/submarine_landslide-eps-converted-to.pdf Graphic file (type
 Package pdftex.def Info: dados/figuras/submarine_landslide-eps-converted-to.pdf
   used on input line 23.
 (pdftex.def)             Requested size: 364.00139pt x 518.8308pt.
-[46
+[45
 
 
 
@@ -1907,26 +1929,26 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.6.27})
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.27 
-      <./dados/figuras/offshore_production.png>] [47
+      <./dados/figuras/offshore_production.png>] [46
 pdfTeX warning (ext4): destination with the same identifier (name{figure.6.28})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.29 
       <./dados/figuras/submarine_landslide-eps-converted-to.pdf>]
-<dados/figuras/runout_angle.png, id=1040, 352.31625pt x 203.5605pt>
+<dados/figuras/runout_angle.png, id=1051, 352.31625pt x 203.5605pt>
 File: dados/figuras/runout_angle.png Graphic file (type png)
 <use dados/figuras/runout_angle.png>
 Package pdftex.def Info: dados/figuras/runout_angle.png  used on input line 33.
 
 (pdftex.def)             Requested size: 364.00139pt x 210.3126pt.
- [48
+ [47
 pdfTeX warning (ext4): destination with the same identifier (name{figure.6.29})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.44 
-      <./dados/figuras/runout_angle.png>] [49]
+      <./dados/figuras/runout_angle.png>] [48]
 Package epstopdf Info: Source file: <dados/figuras/retrogressive_model.eps>
 (epstopdf)                    date: 2021-10-31 08:30:10
 (epstopdf)                    size: 48813 bytes
@@ -1943,7 +1965,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/retrogressive_model-eps-converte
 d-to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> al
 lowed
-<dados/figuras/retrogressive_model-eps-converted-to.pdf, id=1093, 396.48125pt x
+<dados/figuras/retrogressive_model-eps-converted-to.pdf, id=1104, 396.48125pt x
  526.96875pt>
 File: dados/figuras/retrogressive_model-eps-converted-to.pdf Graphic file (type
  pdf)
@@ -1951,14 +1973,14 @@ File: dados/figuras/retrogressive_model-eps-converted-to.pdf Graphic file (type
 Package pdftex.def Info: dados/figuras/retrogressive_model-eps-converted-to.pdf
   used on input line 79.
 (pdftex.def)             Requested size: 273.00278pt x 362.86102pt.
-[50] [51
+[49] [50
 pdfTeX warning (ext4): destination with the same identifier (name{figure.6.30})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.92 
-      <./dados/figuras/retrogressive_model-eps-converted-to.pdf>] [52] [53])
-[54]
+      <./dados/figuras/retrogressive_model-eps-converted-to.pdf>] [51] [52])
+[53]
 \openout2 = `estrutura/textuais/desenvolvimento/experimentos_centrifuga.aux'.
 
  (estrutura/textuais/desenvolvimento/experimentos_centrifuga.tex
@@ -1978,7 +2000,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/centrifuge_initial-eps-converted
 -to.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> all
 owed
-<dados/figuras/centrifuge_initial-eps-converted-to.pdf, id=1177, 407.5225pt x 2
+<dados/figuras/centrifuge_initial-eps-converted-to.pdf, id=1186, 407.5225pt x 2
 96.10625pt>
 File: dados/figuras/centrifuge_initial-eps-converted-to.pdf Graphic file (type 
 pdf)
@@ -1986,7 +2008,7 @@ pdf)
 Package pdftex.def Info: dados/figuras/centrifuge_initial-eps-converted-to.pdf 
  used on input line 17.
 (pdftex.def)             Requested size: 227.5pt x 165.30328pt.
-[55
+[54
 
 
 
@@ -1997,7 +2019,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.31})
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.23 
-      <./dados/figuras/centrifuge_initial-eps-converted-to.pdf>] [56]
+      <./dados/figuras/centrifuge_initial-eps-converted-to.pdf>] [55]
 Overfull \hbox (2.98738pt too wide) in paragraph at lines 67--84
 [][] 
  []
@@ -2018,7 +2040,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/prototipoxmodelo-eps-converted-t
 o.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allow
 ed
-<dados/figuras/prototipoxmodelo-eps-converted-to.pdf, id=1221, 258.9675pt x 133
+<dados/figuras/prototipoxmodelo-eps-converted-to.pdf, id=1230, 258.9675pt x 133
 .49875pt>
 File: dados/figuras/prototipoxmodelo-eps-converted-to.pdf Graphic file (type pd
 f)
@@ -2026,7 +2048,7 @@ f)
 Package pdftex.def Info: dados/figuras/prototipoxmodelo-eps-converted-to.pdf  u
 sed on input line 91.
 (pdftex.def)             Requested size: 364.00139pt x 187.66489pt.
-[57
+[56
 pdfTeX warning (ext4): destination with the same identifier (name{table.7.2}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2039,13 +2061,13 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.32})
                                                   \__shipout_drop_firstpage_...
 l.100 \end{equation}
                      <./dados/figuras/prototipoxmodelo-eps-converted-to.pdf>]
-[58]
-<dados/figuras/bucky.jpg, id=1271, 389.455pt x 776.9025pt>
+[57]
+<dados/figuras/bucky.jpg, id=1278, 389.455pt x 776.9025pt>
 File: dados/figuras/bucky.jpg Graphic file (type jpg)
 <use dados/figuras/bucky.jpg>
 Package pdftex.def Info: dados/figuras/bucky.jpg  used on input line 171.
 (pdftex.def)             Requested size: 227.5pt x 453.8282pt.
- [59] [60
+ [58] [59
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.33})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2053,32 +2075,32 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.33})
 l.182 	\item V
               alidação de métodos numéricos - uma implementação de um ...
  <./dados/figuras/bucky.jpg>]
-<dados/figuras/centrifuga_uenf.png, id=1304, 571.38469pt x 320.69812pt>
+<dados/figuras/centrifuga_uenf.png, id=1310, 571.38469pt x 320.69812pt>
 File: dados/figuras/centrifuga_uenf.png Graphic file (type png)
 <use dados/figuras/centrifuga_uenf.png>
 Package pdftex.def Info: dados/figuras/centrifuga_uenf.png  used on input line 
 194.
 (pdftex.def)             Requested size: 455.0pt x 255.37462pt.
- [61
+ [60
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.34})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.200 
        <./dados/figuras/centrifuga_uenf.png>]
-<dados/figuras/compartimento_santos.png, id=1314, 972.63374pt x 721.94719pt>
+<dados/figuras/compartimento_santos.png, id=1320, 972.63374pt x 721.94719pt>
 File: dados/figuras/compartimento_santos.png Graphic file (type png)
 <use dados/figuras/compartimento_santos.png>
 Package pdftex.def Info: dados/figuras/compartimento_santos.png  used on input 
 line 204.
 (pdftex.def)             Requested size: 364.00139pt x 270.17873pt.
-<dados/figuras/duto_santos.png, id=1317, 411.03563pt x 210.03468pt>
+<dados/figuras/duto_santos.png, id=1323, 411.03563pt x 210.03468pt>
 File: dados/figuras/duto_santos.png Graphic file (type png)
 <use dados/figuras/duto_santos.png>
 Package pdftex.def Info: dados/figuras/duto_santos.png  used on input line 212.
 
 (pdftex.def)             Requested size: 364.00139pt x 186.00085pt.
- [62
+ [61
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.35})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2092,51 +2114,51 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.36})
 l.218 
        <./dados/figuras/compartimento_santos.png> <./dados/figuras/duto_santos.
 png>]
-<dados/figuras/teste7_santos.png, id=1329, 488.57532pt x 304.13625pt>
+<dados/figuras/teste7_santos.png, id=1335, 488.57532pt x 304.13625pt>
 File: dados/figuras/teste7_santos.png Graphic file (type png)
 <use dados/figuras/teste7_santos.png>
 Package pdftex.def Info: dados/figuras/teste7_santos.png  used on input line 22
 6.
 (pdftex.def)             Requested size: 364.00139pt x 226.59337pt.
- [63
+ [62
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.37})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.234 
        <./dados/figuras/teste7_santos.png>]
-<dados/figuras/LCCV_uenf.png, id=1344, 778.40813pt x 569.87906pt>
+<dados/figuras/LCCV_uenf.png, id=1350, 778.40813pt x 569.87906pt>
 File: dados/figuras/LCCV_uenf.png Graphic file (type png)
 <use dados/figuras/LCCV_uenf.png>
 Package pdftex.def Info: dados/figuras/LCCV_uenf.png  used on input line 244.
 (pdftex.def)             Requested size: 364.00139pt x 266.49536pt.
- [64
+ [63
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.38})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.250 
        <./dados/figuras/LCCV_uenf.png>]
-<dados/figuras/centrifuga_hotta.png, id=1368, 1335.48938pt x 654.94687pt>
+<dados/figuras/centrifuga_hotta.png, id=1374, 1335.48938pt x 654.94687pt>
 File: dados/figuras/centrifuga_hotta.png Graphic file (type png)
 <use dados/figuras/centrifuga_hotta.png>
 Package pdftex.def Info: dados/figuras/centrifuga_hotta.png  used on input line
  262.
 (pdftex.def)             Requested size: 364.00139pt x 178.50696pt.
- [65]
-<dados/figuras/transdutores_hotta.png, id=1376, 439.6425pt x 253.69781pt>
+ [64]
+<dados/figuras/transdutores_hotta.png, id=1382, 439.6425pt x 253.69781pt>
 File: dados/figuras/transdutores_hotta.png Graphic file (type png)
 <use dados/figuras/transdutores_hotta.png>
 Package pdftex.def Info: dados/figuras/transdutores_hotta.png  used on input li
 ne 270.
 (pdftex.def)             Requested size: 364.00139pt x 210.05426pt.
-<dados/figuras/aquaplanagem_hotta.png, id=1392, 337.26pt x 289.83281pt>
+<dados/figuras/aquaplanagem_hotta.png, id=1398, 337.26pt x 289.83281pt>
 File: dados/figuras/aquaplanagem_hotta.png Graphic file (type png)
 <use dados/figuras/aquaplanagem_hotta.png>
 Package pdftex.def Info: dados/figuras/aquaplanagem_hotta.png  used on input li
 ne 280.
 (pdftex.def)             Requested size: 364.00139pt x 312.82018pt.
- [66
+ [65
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.39})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2165,27 +2187,27 @@ Package epstopdf Info: Output file is already uptodate.
 
 pdfTeX warning: pdflatex (file ./dados/figuras/fluxograma-eps-converted-to.pdf)
 : PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<dados/figuras/fluxograma-eps-converted-to.pdf, id=1400, 335.2525pt x 319.1925p
+<dados/figuras/fluxograma-eps-converted-to.pdf, id=1406, 335.2525pt x 319.1925p
 t>
 File: dados/figuras/fluxograma-eps-converted-to.pdf Graphic file (type pdf)
 <use dados/figuras/fluxograma-eps-converted-to.pdf>
 Package pdftex.def Info: dados/figuras/fluxograma-eps-converted-to.pdf  used on
  input line 290.
 (pdftex.def)             Requested size: 364.00139pt x 346.5638pt.
-[67
+[66
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.41})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.294 
        <./dados/figuras/aquaplanagem_hotta.png>]
-<dados/figuras/comparativo_hotta.png, id=1408, 620.3175pt x 166.37157pt>
+<dados/figuras/comparativo_hotta.png, id=1414, 620.3175pt x 166.37157pt>
 File: dados/figuras/comparativo_hotta.png Graphic file (type png)
 <use dados/figuras/comparativo_hotta.png>
 Package pdftex.def Info: dados/figuras/comparativo_hotta.png  used on input lin
 e 302.
 (pdftex.def)             Requested size: 455.0pt x 122.03156pt.
- [68
+ [67
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.42})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2208,7 +2230,7 @@ Package epstopdf Info: Output file is already uptodate.
 pdfTeX warning: pdflatex (file ./dados/figuras/modelo_hotta_pv-eps-converted-to
 .pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowe
 d
-<dados/figuras/modelo_hotta_pv-eps-converted-to.pdf, id=1429, 585.18625pt x 189
+<dados/figuras/modelo_hotta_pv-eps-converted-to.pdf, id=1435, 585.18625pt x 189
 .70876pt>
 File: dados/figuras/modelo_hotta_pv-eps-converted-to.pdf Graphic file (type pdf
 )
@@ -2216,7 +2238,7 @@ File: dados/figuras/modelo_hotta_pv-eps-converted-to.pdf Graphic file (type pdf
 Package pdftex.def Info: dados/figuras/modelo_hotta_pv-eps-converted-to.pdf  us
 ed on input line 327.
 (pdftex.def)             Requested size: 455.0pt x 147.50906pt.
-[69
+[68
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.43})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2236,17 +2258,17 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.44})
 l.333 
        <./dados/figuras/comparativo_hotta.png> <./dados/figuras/modelo_hotta_pv
 -eps-converted-to.pdf>]
-<dados/figuras/w85.png, id=1451, 365.86688pt x 212.29312pt>
+<dados/figuras/w85.png, id=1457, 365.86688pt x 212.29312pt>
 File: dados/figuras/w85.png Graphic file (type png)
 <use dados/figuras/w85.png>
 Package pdftex.def Info: dados/figuras/w85.png  used on input line 356.
 (pdftex.def)             Requested size: 364.00139pt x 211.22038pt.
-<dados/figuras/w90.png, id=1455, 341.02406pt x 239.39438pt>
+<dados/figuras/w90.png, id=1461, 341.02406pt x 239.39438pt>
 File: dados/figuras/w90.png Graphic file (type png)
 <use dados/figuras/w90.png>
 Package pdftex.def Info: dados/figuras/w90.png  used on input line 366.
 (pdftex.def)             Requested size: 364.00139pt x 255.53941pt.
- [70
+ [69
 pdfTeX warning (ext4): destination with the same identifier (name{table.7.4}) h
 as been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2259,43 +2281,43 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.7.45})
                                                   \__shipout_drop_firstpage_...
 l.370 
        <./dados/figuras/w85.png>]
-<dados/figuras/w100.png, id=1463, 335.75438pt x 239.39438pt>
+<dados/figuras/w100.png, id=1469, 335.75438pt x 239.39438pt>
 File: dados/figuras/w100.png Graphic file (type png)
 <use dados/figuras/w100.png>
 Package pdftex.def Info: dados/figuras/w100.png  used on input line 376.
 (pdftex.def)             Requested size: 364.00139pt x 259.53564pt.
- [71
+ [70
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.46})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.380 
-       <./dados/figuras/w90.png>] [72
+       <./dados/figuras/w90.png>] [71
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.47})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.388 
        <./dados/figuras/w100.png>]
-<dados/figuras/LCCV_hotta_semagua.png, id=1479, 1068.99374pt x 387.69844pt>
+<dados/figuras/LCCV_hotta_semagua.png, id=1485, 1068.99374pt x 387.69844pt>
 File: dados/figuras/LCCV_hotta_semagua.png Graphic file (type png)
 <use dados/figuras/LCCV_hotta_semagua.png>
 Package pdftex.def Info: dados/figuras/LCCV_hotta_semagua.png  used on input li
 ne 392.
 (pdftex.def)             Requested size: 364.00139pt x 132.01685pt.
-<dados/figuras/LCCV_hotta.png, id=1485, 877.77937pt x 551.05875pt>
+<dados/figuras/LCCV_hotta.png, id=1491, 877.77937pt x 551.05875pt>
 File: dados/figuras/LCCV_hotta.png Graphic file (type png)
 <use dados/figuras/LCCV_hotta.png>
 Package pdftex.def Info: dados/figuras/LCCV_hotta.png  used on input line 404.
 (pdftex.def)             Requested size: 364.00139pt x 228.51694pt.
-) [73
+) [72
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.48})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.68 ...s/desenvolvimento/experimentos_centrifuga}
                                                       % Experimentos de cent...
- <./dados/figuras/LCCV_hotta_semagua.png>] [74
+ <./dados/figuras/LCCV_hotta_semagua.png>] [73
 pdfTeX warning (ext4): destination with the same identifier (name{figure.7.49})
  has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
@@ -2315,7 +2337,7 @@ Package hyperref Warning: Suppressing empty link on input line 14.
 
 Package hyperref Warning: Suppressing empty link on input line 21.
 
-[75
+[74
 
 
 
@@ -2323,24 +2345,24 @@ Package hyperref Warning: Suppressing empty link on input line 21.
 
 Package hyperref Warning: Suppressing empty link on input line 110.
 
+[75]
+
+Package hyperref Warning: Suppressing empty link on input line 210.
+
 [76]
 
-Package hyperref Warning: Suppressing empty link on input line 211.
+Package hyperref Warning: Suppressing empty link on input line 329.
+
+
+Package hyperref Warning: Suppressing empty link on input line 369.
 
 [77]
 
-Package hyperref Warning: Suppressing empty link on input line 323.
+Package hyperref Warning: Suppressing empty link on input line 410.
 
-
-Package hyperref Warning: Suppressing empty link on input line 363.
-
-[78]
-
-Package hyperref Warning: Suppressing empty link on input line 404.
-
-[79]) 
+[78]) 
 AED: lastpage setting LastPage
-[80]
+[79]
 \tf@lof=\write7
 \openout7 = `Qualificacao_Paulo_Victor.lof'.
 
@@ -2351,6 +2373,7 @@ AED: lastpage setting LastPage
 \openout9 = `Qualificacao_Paulo_Victor.toc'.
 
  (Qualificacao_Paulo_Victor.aux (estrutura/pre-textuais/resumo.aux)
+(estrutura/pre-textuais/abstract.aux)
 (estrutura/pre-textuais/listas/listas-ilustracoes/lista-figuras.aux)
 (estrutura/pre-textuais/listas/lista-tabelas.aux)
 (estrutura/pre-textuais/sumario.aux) (estrutura/textuais/introducao.aux)
@@ -2369,95 +2392,42 @@ LaTeX Warning: There were undefined references.
 
 LaTeX Warning: There were multiply-defined labels.
 
-
-Package rerunfilecheck Warning: File `Qualificacao_Paulo_Victor.brf' has change
-d.
-(rerunfilecheck)                Rerun to get bibliographical references right.
-
-Package rerunfilecheck Info: Checksums for `Qualificacao_Paulo_Victor.brf':
-(rerunfilecheck)             Before: E8FA654B0AB87FF4F51E0C26FC9A1CB5;8446
-(rerunfilecheck)             After:  EB91106E233295473548E25213DE7160;8446.
+Package rerunfilecheck Info: File `Qualificacao_Paulo_Victor.brf' has not chang
+ed.
+(rerunfilecheck)             Checksum: 388F6BF258EE7FA884B73457841DC4FB;8763.
  ) 
 Here is how much of TeX's memory you used:
- 24815 strings out of 478614
- 428095 string characters out of 2843122
+ 24840 strings out of 478614
+ 429630 string characters out of 2843122
  931621 words of memory out of 3000000
- 41379 multiletter control sequences out of 15000+600000
- 545707 words of font info for 564 fonts, out of 8000000 for 9000
+ 41408 multiletter control sequences out of 15000+600000
+ 545917 words of font info for 566 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
  101i,21n,105p,2361b,636s stack positions out of 10000i,1000n,20000p,200000b,80000s
-
-pdfTeX warning (dest): name{equation.7.1.99} has been referenced but does not e
-xist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.7.1.102} has been referenced but does not 
-exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.7.1.101} has been referenced but does not 
-exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.6.3.93} has been referenced but does not e
-xist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.6.2.90} has been referenced but does not e
-xist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.5.1.89} has been referenced but does not e
-xist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.5.1.88} has been referenced but does not e
-xist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.5.1.87} has been referenced but does not e
-xist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.3.3.55} has been referenced but does not e
-xist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.3.3.59} has been referenced but does not e
-xist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.3.1.35} has been referenced but does not e
-xist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{equation.3.1.32} has been referenced but does not e
-xist, replaced by a fixed one
-
- <C:\Users\paulo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm12
-00.pk><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
-/cm/cmbx12.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public
-/amsfonts/cm/cmex10.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/typ
-e1/public/amsfonts/cm/cmmi12.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/
-fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/paulo/AppData/Local/Programs
-/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/paulo/AppData/Local/
-Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/paulo/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/paulo
-/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/User
-s/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb
-><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/c
-mss12.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsf
-onts/cm/cmssbx10.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/
-public/amsfonts/cm/cmssi10.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fo
-nts/type1/public/amsfonts/cm/cmssi12.pfb><C:/Users/paulo/AppData/Local/Programs
-/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/paulo/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/paulo/AppDa
-ta/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/pau
-lo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb
->
-Output written on Qualificacao_Paulo_Victor.pdf (90 pages, 13708640 bytes).
+ <C:\Users\paulo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm
+1200.pk><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmbx12.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/amsfonts/cm/cmex10.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/amsfonts/cm/cmmi12.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/paulo/AppData/Local/Progra
+ms/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/paulo/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/paulo/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/pau
+lo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Us
+ers/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.p
+fb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
+/cmss12.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmssbx10.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/amsfonts/cm/cmssi10.pfb><C:/Users/paulo/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/amsfonts/cm/cmssi12.pfb><C:/Users/paulo/AppData/Local/Progra
+ms/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/paulo/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/paulo/App
+Data/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/p
+aulo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.p
+fb>
+Output written on Qualificacao_Paulo_Victor.pdf (90 pages, 13709849 bytes).
 PDF statistics:
- 1974 PDF objects out of 2073 (max. 8388607)
- 423 named destinations out of 1000 (max. 500000)
- 79558 words of extra memory for PDF output out of 89155 (max. 10000000)
+ 1986 PDF objects out of 2073 (max. 8388607)
+ 410 named destinations out of 1000 (max. 500000)
+ 79574 words of extra memory for PDF output out of 89155 (max. 10000000)
 

@@ -312,121 +312,60 @@ De acordo com \citeonline{locat2002submarine}, os deslizamentos submarinos podem
 
 \subsection{Elástico linear}
 
-%O Anexo a seguir sobre Teoria da elasticidade tem como referência \citeonline{landau}. 
-
-%Nessa subseção será utilizada a notação indicial, introduzida por Einstein, que nada mais é que uma forma mais compacta de representar manipulações de sistemas de equações. Tomemos como exemplo um vetor qualquer de velocidades $v$, onde $v = (v_x, v_y, v_z)$, ao se utilizar da notação indicial pode-se representar qualquer um de seus elementos por um sobrescrito ou subscrito $i$, onde $i = x, y, z$, logo o vetor de velocidade pode ser escrito simplesmente como $v_i$. Portanto, quando usamos esse tipo de notação simplificamos a demonstração de operações matemáticas, como o produto escalar entre dois vetores, onde $v . v = v_x v_x + v_y v_y + v_z v_z$, toda essa expressão pode ser escrita como um somatório $\sum_{i=1}^3 v_i v_i$, que, através da notação indicial, pode ser reduzido a $v_{ii}$.
-
-Corpos sólidos exibem deformação quando submetidos a forças externas, podendo alterar sua forma e volume. Portanto, essa deformação que foi causada por forças externas pode ser descrita matematicamente ao se comparar as posições de elementos do corpo sólido antes e depois da aplicação da força. Tomando como análise a Figura \ref{fig:def}, temos que a posição da esfera vermelha no instante arbitrário $t$ pode ser definida por um vetor posição $x_i$ (com as componentes $x_1, x_2$ e $x_3$). Quando o corpo sólido sofre uma deformação, a posição da esfera vermelha é alterada, seu novo vetor de posição é chamado de $x_i^{'}$. O deslocamento do elemento devido a deformação é dado pelo vetor $u_i$.
-
-\begin{equation} \label{eq:el1}
-u_i = x_i^{'} - x_i.
-\end{equation}
-
-\begin{figure}[htb!]
-\centering
-\caption{Representação da deformação em um corpo sólido.}
-\includegraphics[width=.5\textwidth]{./dados/figuras/AnexoAdef1.png} 
-\fonte{Elaborada pelo autor}
-\label{fig:def}
-\end{figure}
-
-Como o vetor $u_i$ é uma função de $x_i$, portanto a deformação do corpo pode ser determinada matematicamente. A diferença entre a posição na direção $i$ entre elementos distintos antes e depois da deformação é dada por $dx_i$. Quando um corpo é deformado a distância entre os pontos também é alterada, essa distância é dada por $dl = (dx_1, dx_2, dx_3)$ no primeiro instante, já no segundo ela é dada por $dl^{'} =  (dx_1^{'}, dx_2^{'}, dx_3^{'})$. Tomando como exemplo os dois elementos pequenos mostrados na Figura \ref{fig:def}, temos que $dl = \sqrt{{dx_1}^2 + {dx_2}^2 + {dx_3}^2}$ é a distância entre os elementos antes da deformação e após a deformação a distância entre os mesmos dois elementos é dada por $dl^{'} =  \sqrt{{dx_1^{'}}^2 + {dx_2^{'}}^2 + {dx_3^{'}}^2}$. Partindo da Equação \ref{eq:el1}, podemos reescrever os termos da seguinte maneira, $dl^2 = dx_i^2$, ${dl^{'}}^2 = {dl^{'}}^2 = (dx_i + du_i)^2$. Substituindo $du_i = (\partial u_i / \partial x_k) dx_k$, ${dl^{'}}^2$ pode ser reescrito como:
-
-\begin{equation} \label{eq:el2}
-\begin{aligned}
-{dl^{'}}^2 = dl^2 + 2 \frac{\partial u_i}{\partial x_k} dx_i dx_k + \frac{\partial u_i}{\partial x_k} \frac{\partial u_i}{\partial x_l} dx_l dx_k \;  \Rightarrow 
-\\
-{dl^{'}}^2 = dl^2 + (\frac{\partial u_i}{\partial x_k} + \frac{\partial u_i}{\partial x_k})dx_i dx_k + \frac{\partial u_i}{\partial x_k} \frac{\partial u_i}{\partial x_l} dx_l dx_k \;  \Rightarrow 
-\\
-{dl^{'}}^2 = dl^2 + (\frac{\partial u_i}{\partial x_k} + \frac{\partial u_k}{\partial x_i})dx_i dx_k + \frac{\partial u_i}{\partial x_k} \frac{\partial u_k}{\partial x_i} dx_i dx_k \;  \Rightarrow 
-\\
-{dl^{'}}^2 = dl^2 + 2 u_{ik} dx_i dx_k.
-\end{aligned}
-\end{equation}
-
-Uma vez que utiliza-se a notação indicial, pode-se substituir, na parte da esquerda da Equação \ref{eq:el2}, os sufixos $i$ e $k$ no segundo termo, além dessa alteração, troca-se os sufixos $i$ e $l$ do terceiro termo. O tensor de deformações é definido por:
-
-\begin{equation} \label{eq:el3}
-\varepsilon_{ik} = \frac{1}{2} (\frac{\partial u_i}{\partial dx_k} + \frac{\partial u_k}{\partial dx_i} + \frac{\partial u_l}{\partial dx_i} \frac{\partial u_l}{\partial dx_k}) \;  \Rightarrow \;\varepsilon_{ik} = \frac{1}{2} (\frac{\partial u_i}{\partial dx_k} + \frac{\partial u_k}{\partial dx_i}).
-\end{equation}
-
-Em quase todos os casos estudados têm-se deformações pequenas. Como essas deformações são pequenas, $\frac{\partial u_i}{\partial dx_k}$, variação do deslocamento com a posição, também é pequeno. Portanto, a multiplicação de dois termos pequenos ($\frac{\partial u_l}{\partial dx_i} \frac{\partial u_l}{\partial dx_k}$) é muito menor do que $\frac{\partial u_i}{\partial dx_k}$, logo, pode ser removido da Equação \ref{eq:el3}.
-
-Por análise da Equação \ref{eq:el3}, com o uso da notação indicial, podemos trocar os subscritos $i$ por $k$ sem mudar o significado da equação, portanto o tensor $\varepsilon_{ik}$ é simétrico ($\varepsilon_{ik} = \varepsilon_{ki}$), portanto pode ser diagonalizado. A partir dessa condição, é possível alterar os eixos de coordenadas, fazendo com que as tensões ocorram apenas nos eixos principais. Como todo tensor simétrico pode ser diagonalizado \cite{steinbruch} o tensor de tensões é diagonalizável, a Equação \ref{eq:el2} é reescrita apenas com os termos $dx_i dx_i$:
-
-\begin{equation} \label{eq:el4}
-\begin{aligned}
-{dl^{'}}^2 = (\delta_{ik} + 2 \varepsilon_{ik}) dx_i dx_k \;  \Rightarrow 
-\\
-{dl^{'}}^2 = (\delta_{11} + 2 \varepsilon_{11} + \delta_{22} + 2 \varepsilon_{22} + \delta_{33} + 2 \varepsilon_{33}) dx_i dx_k \;  \Rightarrow
-\\
-{dl^{'}}^2 = (1 + 2\varepsilon^{(1)}){dx_1}^2 + (1 + 2\varepsilon^{(2)}){dx_2}^2 + (1 + 2\varepsilon^{(3)}){dx_3}^2.
-\end{aligned}
-\end{equation}
-
-Se o tensor $\varepsilon_{ik}$ for diagonalizado, $\varepsilon_{ik} = 0$, se $i \ne k$, portanto esses termos podem ser removidos da Equação \ref{eq:el4}. $\delta_{ik}$ é o delta de kronecker, onde:
+O modelo de elasticidade linear caracteriza o comportamento mecânico do material quando submetido a deformações dentro do seu limite elástico. Esse modelo é baseado na lei de Hooke, do físico britânico Robert Hooke. A lei de Hooke diz que a tensão aplicada no material é diretamente proporcional a deformação do mesmo. A equação que representa esse modelo pode ser expressa por:
 
 \begin{equation}
-\begin{aligned}
-\delta_{ik} = 1, \; se i=k;
-\\
-\delta_{ik} = 0, \; se i \ne k.
-\end{aligned}
+	\sigma = E \varepsilon,
 \end{equation}
 
-Pode-se observar pela Equação \ref{eq:el4}, que a deformação é uma soma de 3 termos independentes. Isso significa que a tensão em qualquer região do elemento pode ser descrita como um composto de 3 termos independetes mutualmente perpendiculares, nomeados de eixos principais do tensor de deformações. Cada um desses termos pode ser definido como uma simples deformação em sua direção correspondente. Para o primeiro termo, podemos escrevê-lo como ${dx_1^{'}} = \sqrt{1+2\varepsilon^{(1)}}$, os outros 2 termos são escritos de maneira análoga. De uma maneira geral, podemos considerar que $(dx_i^{'} - dx_i)/dx_i = \sqrt{1+2\varepsilon^{(i)}} - 1$.
+\noindent onde $\sigma$ representa a tensão, $E$ representa o módulo de elasticidade do material e $\varepsilon$ a deformação.
 
-Para o cálculo do volume $dV^{'}$ (volume após a deformação), é preciso definir o valor do volume infinitesimal $dV$ que é definido pelo produto entre $dx_1, dx_2$ e $dx_3$. Enquanto $dV^{'}$ é, de maneira análoga, definido pelo produto entre $dx_1^{'}, dx_2^{'}$ e $dx_3^{'}$. O valor de $dx_i$ após a elongação é dado por ${dx_i}^{'} = (1+\varepsilon^{(i)})dx_i$.
+\subsection{Fluido viscoso semi incompressível}
 
-\begin{equation}\label{eqq}
-\begin{aligned}
-dV^{'} = [(1+\varepsilon^{(1)})dx_1] [(1+\varepsilon^{(2)})dx_2] [(1+\varepsilon^{(3)})dx_3] \; \Rightarrow
-\\
-dV^{'} = (1 + \varepsilon^{(1)}) + (1 + \varepsilon^{(2)}) + (1 + \varepsilon^{(3)}) = (1 + \varepsilon^{(1)} + \varepsilon^{(2)} + \varepsilon^{(3)}).
-\end{aligned}
-\end{equation}
-
-Como $dx_i$ é um valor muito pequeno $dx_i dx_i$ é um valor bem menor, portanto pode ser removido da equação, isso ocorre na passagem da primeira para a segunda linha na Equação \ref{eqq}. A soma de $\varepsilon^{(1)} + \varepsilon^{(2)} + \varepsilon^{(3)}$ pode ser substituída pela soma dos elementos da diagonal principal $\varepsilon_{ii} = \varepsilon_{11} + \varepsilon_{22} + \varepsilon_{33}$, portanto, $dV^{'}$ pode ser escrito como:
-
-\begin{equation} \label{eq:el5}
-dV{'} = dV (1 + \varepsilon_{ii}).
-\end{equation}
-
-Na teoria da elasticidade as forças moleculares tem um pequeno raio de alcance, estendendo-se apenas a sua vizinhança, portanto os elementos de dentro do meio não geram forças entre si (como por exemplo os elementos vermelho e amarelo, na Figura \ref{fig:def}), logo a força que atua sobre o meio pode ser entendida como uma força atuante na superfície do meio. Para fins didáticos, vamos considerar a força total em uma região como a soma de todas as forças que atuam nessa região, podendo ser escrito como $\int FdV$, onde $F$ é a força por unidade de volume e $FdV$ é a força em todo o volume $dV$. A força total pode ser dada como a soma de todas as forças que agem em determinada parte do corpo sólido, portanto essas forças agem na superfície e podem ser representadas como uma integral na superfície do elemento.
-
-\subsection{Fluido ideal de Euler}
-
-Muitas vezes na física, partimos do perfeito, do ideal, para daí então poder estudar o mundo real. É o que acontece no modelo de fluido ideal de Euler, onde o fluido é considerado não viscoso, incompressível e isotrópico. Para chegar na equação de Euler, utilizaremos a equação de Navier-Stokes:
+Algumas vezes na física, partimos do perfeito, do ideal, para daí então poder estudar o mundo real. É o que acontece no modelo de fluido de fluido viscoso semi incompressível, onde o mesmo é considerado viscoso, semi incompressível e isotrópico. Para chegar na equação que dita o comportamento desse modelo de fluido, partiremos da equação de Navier-Stokes (desenvolvida em \citeonline{navier1823memoire} e \citeonline{stokes1845theories}) e da equação de continuidade, dadas respectivamente por:
 
 \begin{equation}
 	\rho(\frac{\partial \vec{v}}{\partial t} + \vec{v} \cdot \nabla \vec{v}) = - \nabla P + \mu \nabla^2\vec{v} + \frac{1}{3}\mu\nabla(\nabla\cdot\vec{v}) + \rho \vec{g},
+	\label{eq:navier_stokes}
 \end{equation}
-
-onde $\rho(\frac{\partial \vec{v}}{\partial t} + \vec{v} \cdot \nabla \vec{v})$ são as forças inerciais, $\nabla P$ a força de gradiente de pressão, $\mu \nabla^2\vec{v} + \frac{1}{3}\mu\nabla(\nabla\cdot\vec{v})$ as forças viscosas e $\rho \vec{g}$ a força de campo. Também será utilizada a equação da continuidade, dada por:
 
 \begin{equation}
 	\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \vec{v}) = 0
+	\label{eq:continuidade_fluido}
 \end{equation}
 
-como o fluido é incompressível, a densidade ($\rho$) é constante ao longo do tempo, logo $\frac{\partial \rho}{\partial t} = 0$, portanto a equação da continuidade que nos resta é:
+\noindent na equação \ref{eq:navier_stokes} temos que: $\rho(\frac{\partial \vec{v}}{\partial t} + \vec{v} \cdot \nabla \vec{v})$ são as forças inerciais, $\nabla P$ a força de gradiente de pressão, $\mu \nabla^2\vec{v} + \frac{1}{3}\mu\nabla(\nabla\cdot\vec{v})$ as forças viscosas e $\rho \vec{g}$ a força de campo. Já na equação \ref{eq:continuidade_fluido} temos que: $\frac{\partial \rho}{\partial t}$ é a variação da densidade ao longo do tempo e que $\nabla \cdot (\rho \vec{v})$ refere-se ao fluxo de massa que entra ou sai de um ponto no espaço.
+
+Tendo que o fluido é semi incompressível, a densidade ($\rho$) tende a ser constante ao longo do tempo, logo $\frac{\partial \rho}{\partial t} = 0$, portanto a equação da continuidade é dada por:
 
 \begin{equation}
 	\rho \nabla \cdot \vec{v} = 0
+	\label{eq:continuidade_fluido_incompressivel}
 \end{equation}
 
-daí nos resta duas opções, ou a densidade do fluido é zero ou o gradiente de velocidade é zero. Como não há consistência física em a densidade ser nula, portanto temos que a equação da continuidade para um fluido incompressível é dada por:
+Para resolver a equação \ref{eq:continuidade_fluido_incompressivel} tempos duas opções, ou a densidade do fluido é zero ou o gradiente de velocidade é zero. Como não há consistência física em a densidade ser nula, portanto temos que a equação da continuidade para um fluido incompressível é dada por:
 
 \begin{equation}
 	\nabla \cdot \vec{v} = 0
 \end{equation}
 
-Voltando a equação Y de Navier-Stokes, temos que o termo $\frac{1}{3}\mu\nabla(\nabla\cdot\vec{v})$ será nulo, devido a equação X. Outra consideração a ser feita é que a viscosidade é nula ($\mu = 0$), portanto, aplicando todos esses parâmetros na equação originária de Navier-Stokes, temos a equação de um fluido ideal de Euler, dada por:
+Aplicando esses parâmetros na equação \ref{eq:navier_stokes}, temos que a equação de um fluido viscoso semi incompressível é dado por:
+
+\begin{equation}
+	\rho(\frac{\partial \vec{v}}{\partial t} + \vec{v} \cdot \nabla \vec{v}) = - \nabla P + \mu \nabla^2\vec{v} + \rho \vec{g}
+	\label{eq:fluido_semi_incompressivel}
+\end{equation}
+
+\subsection{Fluido ideal de Euler}
+
+Em \citeonline{euler1757principes}, Leonhard Euler publicou sobre a equação de fluido ideal, um fluido que é considerado não viscoso, incompressível e isotrópico. Para chegar na equação de Euler, utilizou a equação de Navier-Stokes (\ref{eq:navier_stokes}) e a da continuidade (\ref{eq:continuidade_fluido}).
+
+Fazendo as mesmas considerações do fluido viscoso semi incompressível, o mesmo se distingue do fluido ideal de Euler no uso da viscosidade para solução da equação. Uma vez que na equação do fluido ideal, a viscosidade é nula ($\mu = 0$). Aplicando essa característica na equação \ref{eq:fluido_semi_incompressivel}, temos que a equação original de Navier-Stokes, zeramos o termo $\mu \nabla^2\vec{v}$. Portanto para o fluido ideal de Euler a equação é dada por:
 
 \begin{equation}
 	\rho(\frac{\partial \vec{v}}{\partial t} + \vec{v} \cdot \nabla \vec{v}) = - \nabla P + \rho \vec{g}
+	\label{eq:fluido_euler}
 \end{equation}
-
-\subsection{Fluido semi incompressível}
 
 \subsection{\textit{Bingham}}
 

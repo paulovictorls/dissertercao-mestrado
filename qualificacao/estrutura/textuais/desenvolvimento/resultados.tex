@@ -22,6 +22,40 @@ Para simulação dinâmica de fluidos, foi utilizada a equação de estado de Co
 
 \noindent onde $c$ é a velocidade do som atribuida ao fluido. Um ponto importante a ser falado é o fato de que a velocidade do som utilizada não é a real, isso se dá pelo fato de que quanto maior for a velocidade do som, maior será o módulo volumétrico e consequentemente menor deverá ser o incremento de tempo para que a simulação seja estável, então para contornar esse problema é necessário que usemos um valor de velocidade do som menor, mas que mantenha características similares ao valor real de $c = 340,29 m/s$.
 
+\subsection{Pressâo no fundo de uma piscina}
+
+O experimento realizado tem o intuito de aferir a pressão no fundo de uma piscina 2D de dimensões: $2 m$ de base e $1.1 m$ de altura (com a água na altura de $1 m$). Esperava-se que o após a acomodação do fluido, a sua pressão pudesse ser representada pela equação:
+
+\begin{equation}
+	P = \rho g h,
+\end{equation}
+
+\noindent onde $P$ é a pressão do fluido, $\rho$ a densidade, $g$ a gravidade e $h$ a altura do fluido. A simulação foi feita com os seguintes parâmetros: 
+
+\begin{table}[H]
+\centering
+\begin{tabular}{c|c}
+\hline
+\textbf{Dado}                  & \textbf{Valor}               \\ \hline
+$\rho_{agua}$         & $1000 \; kg/m^3$    \\ \hline
+$g$                   & $9.81 \; m/s^2$    \\ \hline
+$h$                   & $1.0 \; m$               \\ \hline
+$L_{elemento}$        & $0.025 \; m$                \\ \hline
+\textit{Quantidade de partículas por elemento} & $9$  \\ \hline
+$\Delta t_{crítico}$     & $0.2$       \\ \hline    
+\end{tabular}
+\end{table}
+
+Portanto a pressão no fluido deve seguir aumentando gradualmente ao longo de toda a extensão vertical até chegar ao valor final de $P = 9.81*1000*1 = 9180 Pa$. O resultado da simulação foi eficaz em mostrar o aumento gradual da pressão, assim como o seu valor correto ao final da extensão do líquido como pode ser visto na figura abaixo.
+
+\begin{figure}[H]
+	\centering
+	\caption{Resultado da simulação de acomodação de água em uma piscina.}
+	\includegraphics[width=0.7\textwidth]{dados/figuras/pressao_piscina.png}
+	\fonte{Autor}
+	\label{pressao_piscina}
+\end{figure}
+
 \subsection{Dam-Break}
 
 O experimento de Dam-Break da água foi baseado em \citeonline{cruchaga}. Na referência foram utilizadas experimentações físicas e numéricas para calibrar o parâmetro de fluidos. Foram realizadas simulações de água e shampoo, para variar a viscosidade do fluido, entretanto o presente trabalho se ateve a simulação de água.

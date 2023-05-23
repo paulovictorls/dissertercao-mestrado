@@ -11,14 +11,18 @@ Reallocating 'name_of_file' (item size: 1) to 35 items.
 A level-1 auxiliary file: estrutura/pre-textuais/sumario.aux
 Reallocating 'name_of_file' (item size: 1) to 34 items.
 A level-1 auxiliary file: estrutura/textuais/introducao.aux
-Reallocating 'name_of_file' (item size: 1) to 61 items.
-A level-1 auxiliary file: estrutura/textuais/desenvolvimento/revisao-de-literatura.aux
-Reallocating 'name_of_file' (item size: 1) to 63 items.
-A level-1 auxiliary file: estrutura/textuais/desenvolvimento/experimentos_centrifuga.aux
-Reallocating 'name_of_file' (item size: 1) to 47 items.
-A level-1 auxiliary file: estrutura/textuais/desenvolvimento/metodos.aux
+Reallocating 'name_of_file' (item size: 1) to 60 items.
+A level-1 auxiliary file: estrutura/textuais/desenvolvimento/mecanica_do_continuo.aux
+Reallocating 'name_of_file' (item size: 1) to 57 items.
+A level-1 auxiliary file: estrutura/textuais/desenvolvimento/fundamentacao_mpm.aux
+Reallocating 'name_of_file' (item size: 1) to 65 items.
+A level-1 auxiliary file: estrutura/textuais/desenvolvimento/acomodacao_e_remapeamento.aux
 Reallocating 'name_of_file' (item size: 1) to 50 items.
 A level-1 auxiliary file: estrutura/textuais/desenvolvimento/resultados.aux
+Reallocating 'name_of_file' (item size: 1) to 48 items.
+A level-1 auxiliary file: estrutura/textuais/desenvolvimento/geologia.aux
+Reallocating 'name_of_file' (item size: 1) to 63 items.
+A level-1 auxiliary file: estrutura/textuais/desenvolvimento/experimentos_centrifuga.aux
 Reallocating 'name_of_file' (item size: 1) to 12 items.
 The style file: abntex2-alf.bst
 Reallocating 'name_of_file' (item size: 1) to 16 items.
@@ -32,13 +36,15 @@ Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'wiz_functions' (item size: 4) to 9000 items.
-Reallocating 'field_info' (item size: 4) to 10451 items.
+Reallocating 'field_info' (item size: 4) to 10658 items.
 Database file #1: abntex2-options.bib
 Database file #2: ./base-referencias.bib
 Repeated entry---line 178 of file ./base-referencias.bib
  : @article{bardenhagen2004generalized
  :                                    ,
 I'm skipping whatever remains of this entry
+Warning--I didn't find a database entry for "steinbruch"
+Warning--I didn't find a database entry for "navier1822memoire"
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'glb_str_end' (item size: 4) to 20 items.
 Reallocating 'glb_str_ptr' (item size: 4) to 20 items.
@@ -48,45 +54,45 @@ Reallocating 'global_strs' (item size: 1) to 4000000 items.
 | Em caso de dúvidas ou problemas com este estilo procure |
 | http://www.abntex.net.br/                               |
 +---------------------------------------------------------+
-You've used 79 entries,
+You've used 80 entries,
             6714 wiz_defined-function locations,
-            1649 strings with 23031 characters,
-and the built_in function-call counts, 62472 in all, are:
-= -- 4606
-> -- 2242
-< -- 178
-+ -- 878
-- -- 673
-* -- 4651
-:= -- 8250
-add.period$ -- 236
-call.type$ -- 80
-change.case$ -- 780
-chr.to.int$ -- 224
-cite$ -- 73
-duplicate$ -- 3099
-empty$ -- 4640
-format.name$ -- 3195
-if$ -- 14754
+            1657 strings with 23244 characters,
+and the built_in function-call counts, 62830 in all, are:
+= -- 4637
+> -- 2213
+< -- 181
++ -- 864
+- -- 666
+* -- 4650
+:= -- 8300
+add.period$ -- 240
+call.type$ -- 81
+change.case$ -- 776
+chr.to.int$ -- 228
+cite$ -- 74
+duplicate$ -- 3138
+empty$ -- 4700
+format.name$ -- 3157
+if$ -- 14838
 int.to.chr$ -- 5
 int.to.str$ -- 3
-missing$ -- 1356
-newline$ -- 368
-num.names$ -- 365
-pop$ -- 1577
+missing$ -- 1371
+newline$ -- 373
+num.names$ -- 370
+pop$ -- 1591
 preamble$ -- 1
 purify$ -- 307
 quote$ -- 0
-skip$ -- 3463
+skip$ -- 3495
 stack$ -- 1
-substring$ -- 2898
-swap$ -- 1612
-text.length$ -- 129
+substring$ -- 2955
+swap$ -- 1632
+text.length$ -- 131
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 29
 warning$ -- 0
-while$ -- 584
+while$ -- 593
 width$ -- 0
-write$ -- 1215
+write$ -- 1230
 (There was 1 error message)
